@@ -1,0 +1,214 @@
+- generic [active] [ref=f61e1]:
+  - navigation "Primary" [ref=f61e2]:
+    - link "AAA Global Foods home" [ref=f61e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f61e4]:
+        - strong [ref=f61e5]: AAA Global Foods
+        - generic [ref=f61e6]: Importer · Distributor · SG
+    - list [ref=f61e7]:
+      - link "Home" [ref=f61e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f61e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f61e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f61e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f61e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f61e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f61e14]:
+      - button "Search (coming soon)" [ref=f61e15] [cursor=pointer]:
+        - generic [ref=f61e19]: ⌘K
+      - link "WhatsApp" [ref=f61e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f61e23]:
+    - generic [ref=f61e24]:
+      - generic [ref=f61e27]:
+        - generic [ref=f61e28]: About Us
+        - heading "Premium ingredients. Reliable supply." [level=1] [ref=f61e29]: Premium ingredients.Reliable supply.
+        - paragraph [ref=f61e30]: AAA Global Foods Pte. Ltd. is a Singapore-based importer, exporter, and distributor of premium food ingredients and branded consumer products. Incorporated in 2003 (formerly AAA Exports), the company operates from its headquarters at Ubi Techpark, Singapore, with manufacturing for its flagship brand AAA Foods located in Noida, India.
+      - region [ref=f61e31]:
+        - generic [ref=f61e32]:
+          - heading "Our Story" [level=2] [ref=f61e34]
+          - generic [ref=f61e35]:
+            - article [ref=f61e36]:
+              - 'heading "2021: A gap in the market" [level=3] [ref=f61e37]'
+              - paragraph [ref=f61e38]: In 2021, we discovered a shortage of high-quality cooking ingredients and ready-to-serve products. The existing frozen and retort options were not healthy and lacked sufficient flavour.
+              - paragraph [ref=f61e39]:
+                - text: So we developed
+                - strong [ref=f61e40]: AAA Foods
+                - text: — a brand offering exceptional cooking ingredients and ready-to-serve products as
+                - strong [ref=f61e41]: health-conscious alternatives
+                - text: .
+              - paragraph [ref=f61e42]:
+                - text: How did we achieve this? Through
+                - strong [ref=f61e43]: Freshontec
+                - text: ", our unique food technology utilises minimal processing"
+                - strong [ref=f61e44]: without heat or preservatives
+                - text: to keep our products fresh, flavourful, and nutritious.
+            - complementary [ref=f61e45]:
+              - generic [ref=f61e46]: Timeline Visualisation2003 → 2021 → 2023 → 2024 → 2025
+      - region [ref=f61e48]:
+        - generic [ref=f61e49]:
+          - heading "Milestones" [level=2] [ref=f61e51]
+          - list [ref=f61e52]:
+            - generic [ref=f61e53]:
+              - term [ref=f61e54]: "2003"
+              - definition [ref=f61e55]: Incorporated as AAA Exports Pte. Ltd. (UEN 200309786E)
+            - generic [ref=f61e56]:
+              - term [ref=f61e57]: "2021"
+              - definition [ref=f61e58]: Launched AAA Foods brand with Freshontec technology
+            - generic [ref=f61e59]:
+              - term [ref=f61e60]: "2022"
+              - definition [ref=f61e61]: "Expanded trade lanes: Brazil coffee imports, Bangladesh exports"
+            - generic [ref=f61e62]:
+              - term [ref=f61e63]: "2023"
+              - definition [ref=f61e64]: Achieved Halal (MUIS), HACCP, ISO 22000 for AAA Foods
+            - generic [ref=f61e65]:
+              - term [ref=f61e66]: "2024"
+              - definition [ref=f61e67]: Singapore hub expansion at Ubi Techpark — +40% capacity
+            - generic [ref=f61e68]:
+              - term [ref=f61e69]: "2025"
+              - definition [ref=f61e70]: Exhibited at Gulfood 2025, Dubai World Trade Centre
+      - region [ref=f61e71]:
+        - generic [ref=f61e72]:
+          - generic [ref=f61e73]:
+            - heading "Freshontec Technology" [level=2] [ref=f61e74]
+            - paragraph [ref=f61e75]: Minimal processing. No heat. No preservatives. Maximum freshness.
+          - list [ref=f61e76]:
+            - article [ref=f61e77]:
+              - generic [ref=f61e78]: 🌿
+              - heading "No Heat" [level=3] [ref=f61e80]
+              - paragraph [ref=f61e81]: Ingredients never exceed 40°C
+            - article [ref=f61e82]:
+              - generic [ref=f61e83]: 🌿
+              - heading "No Preservatives" [level=3] [ref=f61e85]
+              - paragraph [ref=f61e86]: Clean label — no E-numbers
+            - article [ref=f61e87]:
+              - generic [ref=f61e88]: 🌿
+              - heading "Nutrient Retention" [level=3] [ref=f61e90]
+              - paragraph [ref=f61e91]: Vitamins, enzymes, antioxidants preserved
+            - article [ref=f61e92]:
+              - generic [ref=f61e93]: 🌿
+              - heading "Natural Colour" [level=3] [ref=f61e95]
+              - paragraph [ref=f61e96]: No browning, no artificial colours
+          - link "See Freshontec Products" [ref=f61e98] [cursor=pointer]:
+            - /url: /our-products
+      - region [ref=f61e101]:
+        - generic [ref=f61e102]:
+          - generic [ref=f61e103]:
+            - heading "Certifications" [level=2] [ref=f61e104]
+            - paragraph [ref=f61e105]: Independently verified standards for food safety, religious compliance, and quality management.
+          - list [ref=f61e106]:
+            - article [ref=f61e107]:
+              - heading "Halal" [level=3] [ref=f61e109]
+              - paragraph [ref=f61e110]: MUIS (Majlis Ugama Islam Singapura)
+              - paragraph [ref=f61e111]: Full AAA Foods range
+            - article [ref=f61e112]:
+              - heading "HACCP" [level=3] [ref=f61e114]
+              - paragraph [ref=f61e115]: Accredited certification body
+              - paragraph [ref=f61e116]: AAA Foods manufacturing facility (Noida)
+            - article [ref=f61e117]:
+              - heading "ISO 22000" [level=3] [ref=f61e119]
+              - paragraph [ref=f61e120]: Accredited certification body
+              - paragraph [ref=f61e121]: Food safety management system
+            - article [ref=f61e122]:
+              - heading "ACRA Registered" [level=3] [ref=f61e124]
+              - paragraph [ref=f61e125]: Accounting and Corporate Regulatory Authority (Singapore)
+              - paragraph [ref=f61e126]: UEN 200309786E, Live Company
+      - region [ref=f61e127]:
+        - generic [ref=f61e128]:
+          - heading "Leadership" [level=2] [ref=f61e130]
+          - list [ref=f61e131]:
+            - article [ref=f61e132]:
+              - generic [ref=f61e133]:
+                - generic [ref=f61e134]: H
+                - generic [ref=f61e136]:
+                  - heading "HM N." [level=3] [ref=f61e137]
+                  - paragraph [ref=f61e138]: Director
+                  - paragraph [ref=f61e139]: Director at AAA Global Foods Pte Ltd. Marketing, Import Export, Wholesaler of brand name foodstuffs. Bridges critical trade corridors for high-demand consumer goods. Active at Gulfood 2025.
+                  - link "LinkedIn" [ref=f61e141] [cursor=pointer]:
+                    - /url: https://linkedin.com/in/aaagf
+      - generic [ref=f61e145]:
+        - heading "Want to work with us?" [level=2] [ref=f61e146]
+        - paragraph [ref=f61e147]: Import & export · Distribution · Private label · Supply chain. One conversation starts it all.
+        - generic [ref=f61e148]:
+          - link "Chat on WhatsApp" [ref=f61e149] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+          - link "Send an Enquiry" [ref=f61e150] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f61e153]:
+    - generic [ref=f61e154]:
+      - generic [ref=f61e155]:
+        - generic [ref=f61e156]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f61e157] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f61e158]:
+              - strong [ref=f61e159]: AAA Global Foods
+              - generic [ref=f61e160]: Importer · Distributor · SG
+          - paragraph [ref=f61e161]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f61e162]:
+          - heading "Company & Resources" [level=4] [ref=f61e163]
+          - list [ref=f61e164]:
+            - listitem [ref=f61e165]:
+              - link "About Us" [ref=f61e166] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f61e167]:
+              - link "Our Brands" [ref=f61e168] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f61e169]:
+              - link "Our Products" [ref=f61e170] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f61e171]:
+              - link "Our Services" [ref=f61e172] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f61e173]:
+              - link "Product Catalogue" [ref=f61e174] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f61e175]:
+              - link "Technical Data Sheets" [ref=f61e176] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f61e177]:
+              - link "Certifications" [ref=f61e178] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f61e179]:
+              - link "Freshontec Technology" [ref=f61e180] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f61e181]:
+              - link "FAQ" [ref=f61e182] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f61e183]:
+          - heading "Partnerships & Legal" [level=4] [ref=f61e184]
+          - list [ref=f61e185]:
+            - listitem [ref=f61e186]:
+              - link "Become a Supplier" [ref=f61e187] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f61e188]:
+              - link "Distribution Enquiry" [ref=f61e189] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f61e190]:
+              - link "Private Label" [ref=f61e191] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f61e192]:
+              - link "Food Service" [ref=f61e193] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f61e194]:
+              - link "Retail Listing" [ref=f61e195] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f61e196]:
+              - link "Privacy Policy" [ref=f61e197] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f61e198]:
+              - link "Terms of Use" [ref=f61e199] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f61e200]:
+              - link "Cookie Policy" [ref=f61e201] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f61e202]:
+              - link "Accessibility" [ref=f61e203] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f61e204]:
+        - generic [ref=f61e205]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f61e206]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

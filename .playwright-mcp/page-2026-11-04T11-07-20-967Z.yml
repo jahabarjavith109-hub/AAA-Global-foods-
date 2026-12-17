@@ -1,0 +1,190 @@
+- generic [active] [ref=f65e1]:
+  - navigation "Primary" [ref=f65e2]:
+    - link "AAA Global Foods home" [ref=f65e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f65e4]:
+        - strong [ref=f65e5]: AAA Global Foods
+        - generic [ref=f65e6]: Importer · Distributor · SG
+    - list [ref=f65e7]:
+      - link "Home" [ref=f65e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f65e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f65e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f65e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f65e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f65e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f65e14]:
+      - button "Search (coming soon)" [ref=f65e15] [cursor=pointer]:
+        - generic [ref=f65e19]: ⌘K
+      - link "WhatsApp" [ref=f65e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f65e23]:
+    - generic [ref=f65e24]:
+      - navigation "Breadcrumb" [ref=f65e25]:
+        - generic [ref=f65e26]:
+          - link "Home" [ref=f65e27] [cursor=pointer]:
+            - /url: /
+          - link "Products" [ref=f65e30] [cursor=pointer]:
+            - /url: /our-products
+          - link "Quaker Oats" [ref=f65e33] [cursor=pointer]:
+            - /url: /our-products?brand=quaker-oats
+          - link "Breakfast & Grains" [ref=f65e36] [cursor=pointer]:
+            - /url: /our-products?family=breakfast
+          - generic [ref=f65e39]: Quaker Oats 500g Tin
+      - region [ref=f65e40]:
+        - generic [ref=f65e42]:
+          - generic [ref=f65e44]:
+            - img "Quaker Oats 500g Tin" [ref=f65e45]
+            - generic [ref=f65e46]: Distributed
+          - generic [ref=f65e48]:
+            - list "Product tags" [ref=f65e49]:
+              - link "Quaker Oats" [ref=f65e50] [cursor=pointer]:
+                - /url: /our-products?brand=quaker-oats
+              - link "Breakfast & Grains" [ref=f65e51] [cursor=pointer]:
+                - /url: /our-products?family=breakfast
+              - generic [ref=f65e52]: Breakfast
+            - heading "Quaker Oats 500g Tin" [level=1] [ref=f65e53]
+            - paragraph [ref=f65e54]: 100% whole grain oats in a 500g resealable tin. Versatile for porridge, overnight oats, baking, smoothies, and savoury cooking. High in beta-glucan fibre.
+            - list "Quick specifications" [ref=f65e55]:
+              - term [ref=f65e56]: Pack Sizes
+              - definition [ref=f65e57]: 500g tin
+              - term [ref=f65e58]: Origin
+              - definition [ref=f65e59]: Multiple origins
+              - term [ref=f65e60]: Manufacturer
+              - definition [ref=f65e61]: PepsiCo (Quaker)
+            - generic [ref=f65e62]:
+              - link "Enquire on WhatsApp" [ref=f65e63] [cursor=pointer]:
+                - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Quaker%20Oats%20500g%20Tin%20(Breakfast).
+              - link "Request Spec Sheet" [ref=f65e65] [cursor=pointer]:
+                - /url: /contact-us?product=quaker-oats-500g
+      - region [ref=f65e68]:
+        - generic [ref=f65e69]:
+          - generic [ref=f65e70]:
+            - heading "Specifications" [level=2] [ref=f65e71]
+            - paragraph [ref=f65e72]: Technical details for procurement, quality, and regulatory teams. "Available on request" = contact us for current data.
+          - generic [ref=f65e73]:
+            - article [ref=f65e74]:
+              - heading "Physical & Packaging" [level=3] [ref=f65e76]
+              - list [ref=f65e77]:
+                - generic [ref=f65e78]:
+                  - term [ref=f65e79]: Pack Sizes
+                  - definition [ref=f65e80]: 500g tin
+                - generic [ref=f65e81]:
+                  - term [ref=f65e82]: Shelf Life
+                  - definition [ref=f65e83]: Available on request
+                - generic [ref=f65e84]:
+                  - term [ref=f65e85]: Storage Conditions
+                  - definition [ref=f65e86]: Store in a cool, dry place
+                - generic [ref=f65e87]:
+                  - term [ref=f65e88]: Origin
+                  - definition [ref=f65e89]: Multiple origins
+                - generic [ref=f65e90]:
+                  - term [ref=f65e91]: Manufacturer
+                  - definition [ref=f65e92]: PepsiCo (Quaker)
+            - article [ref=f65e93]:
+              - heading "Compliance & Quality" [level=3] [ref=f65e95]
+              - list [ref=f65e96]:
+                - generic [ref=f65e97]:
+                  - term [ref=f65e98]: Certifications
+                  - definition [ref=f65e99]:
+                    - generic [ref=f65e100]: Available on request
+                - generic [ref=f65e101]:
+                  - term [ref=f65e102]: Processing
+                  - definition [ref=f65e103]: Per manufacturer specification
+                - generic [ref=f65e104]:
+                  - term [ref=f65e105]: Allergens
+                  - definition [ref=f65e106]: Available on request
+                - generic [ref=f65e107]:
+                  - term [ref=f65e108]: Nutritional Info
+                  - definition [ref=f65e109]: Available on request
+                - generic [ref=f65e110]:
+                  - term [ref=f65e111]: Regulatory Docs
+                  - definition [ref=f65e112]: Available on request (CoA, spec sheet, Halal cert, etc.)
+          - link "Request Full Technical Data Sheet" [ref=f65e114] [cursor=pointer]:
+            - /url: /contact-us?product=quaker-oats-500g&type=spec-sheet
+      - generic [ref=f65e118]:
+        - heading "Ready to order or need specs?" [level=2] [ref=f65e119]
+        - paragraph [ref=f65e120]: Pack sizes, shelf life, certifications, nutritional data — available on request. One message gets you the full technical data sheet.
+        - generic [ref=f65e121]:
+          - link "Chat on WhatsApp" [ref=f65e122] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Quaker%20Oats%20500g%20Tin%20(Breakfast).
+          - link "Request Spec Sheet" [ref=f65e123] [cursor=pointer]:
+            - /url: /contact-us?product=quaker-oats-500g
+  - contentinfo [ref=f65e126]:
+    - generic [ref=f65e127]:
+      - generic [ref=f65e128]:
+        - generic [ref=f65e129]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f65e130] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f65e131]:
+              - strong [ref=f65e132]: AAA Global Foods
+              - generic [ref=f65e133]: Importer · Distributor · SG
+          - paragraph [ref=f65e134]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f65e135]:
+          - heading "Company & Resources" [level=4] [ref=f65e136]
+          - list [ref=f65e137]:
+            - listitem [ref=f65e138]:
+              - link "About Us" [ref=f65e139] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f65e140]:
+              - link "Our Brands" [ref=f65e141] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f65e142]:
+              - link "Our Products" [ref=f65e143] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f65e144]:
+              - link "Our Services" [ref=f65e145] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f65e146]:
+              - link "Product Catalogue" [ref=f65e147] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f65e148]:
+              - link "Technical Data Sheets" [ref=f65e149] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f65e150]:
+              - link "Certifications" [ref=f65e151] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f65e152]:
+              - link "Freshontec Technology" [ref=f65e153] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f65e154]:
+              - link "FAQ" [ref=f65e155] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f65e156]:
+          - heading "Partnerships & Legal" [level=4] [ref=f65e157]
+          - list [ref=f65e158]:
+            - listitem [ref=f65e159]:
+              - link "Become a Supplier" [ref=f65e160] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f65e161]:
+              - link "Distribution Enquiry" [ref=f65e162] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f65e163]:
+              - link "Private Label" [ref=f65e164] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f65e165]:
+              - link "Food Service" [ref=f65e166] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f65e167]:
+              - link "Retail Listing" [ref=f65e168] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f65e169]:
+              - link "Privacy Policy" [ref=f65e170] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f65e171]:
+              - link "Terms of Use" [ref=f65e172] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f65e173]:
+              - link "Cookie Policy" [ref=f65e174] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f65e175]:
+              - link "Accessibility" [ref=f65e176] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f65e177]:
+        - generic [ref=f65e178]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f65e179]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

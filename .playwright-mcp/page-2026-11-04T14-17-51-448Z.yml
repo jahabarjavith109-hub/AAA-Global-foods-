@@ -1,0 +1,254 @@
+- generic [active] [ref=f39e1]:
+  - navigation "Primary" [ref=f39e2]:
+    - link "AAA Global Foods home" [ref=f39e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f39e4]:
+        - strong [ref=f39e5]: AAA Global Foods
+        - generic [ref=f39e6]: Importer · Distributor · SG
+    - list [ref=f39e7]:
+      - link "Home" [ref=f39e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f39e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f39e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f39e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f39e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f39e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f39e14]:
+      - button "Search (coming soon)" [ref=f39e15] [cursor=pointer]:
+        - generic [ref=f39e19]: ⌘K
+      - link "WhatsApp" [ref=f39e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f39e23]:
+    - generic [ref=f39e24]:
+      - generic [ref=f39e27]:
+        - generic [ref=f39e28]: Our Services
+        - heading "Three capabilities. One accountable partner." [level=1] [ref=f39e30]: Three capabilities.One accountable partner.
+        - paragraph [ref=f39e31]: Import & export management · B2B distribution across every channel · Integrated supply chain. Singapore HQ, verified lanes to GCC, Southeast Asia and Bangladesh.
+      - region [ref=f39e32]:
+        - generic [ref=f39e33]:
+          - generic [ref=f39e34]:
+            - generic [ref=f39e35]: What We Do
+            - heading "Services" [level=2] [ref=f39e36]
+          - list [ref=f39e37]:
+            - article [ref=f39e38]:
+              - heading "Import & Export" [level=3] [ref=f39e44]
+              - paragraph [ref=f39e45]: Full-cycle import/export — sourcing, docs, customs, freight, compliance.
+              - list [ref=f39e46]:
+                - listitem [ref=f39e47]:
+                  - generic [ref=f39e49]: Multi-origin sourcing (Nestlé, Mars, Mondelez, PepsiCo, Bragg)
+                - listitem [ref=f39e50]:
+                  - generic [ref=f39e52]: Customs brokerage (Singapore, Brazil, Bangladesh, Jordan, GCC)
+                - listitem [ref=f39e53]:
+                  - generic [ref=f39e55]: Freight management (ocean, air, land — FCL/LCL)
+                - listitem [ref=f39e56]:
+                  - generic [ref=f39e58]: +3 more
+              - link "Enquire about Import & Export" [ref=f39e59] [cursor=pointer]:
+                - /url: /contact-us#import-export
+            - article [ref=f39e61]:
+              - heading "Distribution & Wholesale" [level=3] [ref=f39e68]
+              - paragraph [ref=f39e69]: B2B distribution — warehousing, modern/general trade, HORECA, e-com.
+              - list [ref=f39e70]:
+                - listitem [ref=f39e71]:
+                  - generic [ref=f39e73]: Temperature-controlled warehousing (ambient, chilled, frozen)
+                - listitem [ref=f39e74]:
+                  - generic [ref=f39e76]: "Modern trade: FairPrice, Cold Storage, Giant, Sheng Siong"
+                - listitem [ref=f39e77]:
+                  - generic [ref=f39e79]: "General trade: provision shops, mini-marts, wet markets"
+                - listitem [ref=f39e80]:
+                  - generic [ref=f39e82]: +3 more
+              - link "Enquire about Distribution & Wholesale" [ref=f39e83] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - article [ref=f39e85]:
+              - heading "Supply Chain Solutions" [level=3] [ref=f39e92]
+              - paragraph [ref=f39e93]: Supply chain control tower — planning, inventory, vendors, logistics.
+              - list [ref=f39e94]:
+                - listitem [ref=f39e95]:
+                  - generic [ref=f39e97]: Demand forecasting & S&OP facilitation
+                - listitem [ref=f39e98]:
+                  - generic [ref=f39e100]: Multi-origin vendor qualification & management
+                - listitem [ref=f39e101]:
+                  - generic [ref=f39e103]: Quality assurance (incoming, in-process, outgoing)
+                - listitem [ref=f39e104]:
+                  - generic [ref=f39e106]: +3 more
+              - link "Enquire about Supply Chain Solutions" [ref=f39e107] [cursor=pointer]:
+                - /url: /contact-us#supply-chain
+      - region [ref=f39e109]:
+        - generic [ref=f39e110]:
+          - generic [ref=f39e111]:
+            - generic [ref=f39e112]: Details
+            - heading "Service Details" [level=2] [ref=f39e113]
+          - generic [ref=f39e114]:
+            - article [ref=f39e115]:
+              - generic [ref=f39e116]:
+                - text: import export
+                - heading "Import & Export" [level=3] [ref=f39e117]
+                - paragraph [ref=f39e118]: End-to-end import and export management for food and beverage products. We handle sourcing, documentation, customs clearance, freight forwarding, and regulatory compliance across Singapore, Brazil, Bangladesh, Jordan, and the GCC.
+                - list [ref=f39e119]:
+                  - listitem [ref=f39e120]:
+                    - generic [ref=f39e122]: Multi-origin sourcing (Nestlé, Mars, Mondelez, PepsiCo, Bragg)
+                  - listitem [ref=f39e123]:
+                    - generic [ref=f39e125]: Customs brokerage (Singapore, Brazil, Bangladesh, Jordan, GCC)
+                  - listitem [ref=f39e126]:
+                    - generic [ref=f39e128]: Freight management (ocean, air, land — FCL/LCL)
+                  - listitem [ref=f39e129]:
+                    - generic [ref=f39e131]: Regulatory compliance (SFA, FSSAI, FDA, Halal, GCC standards)
+                  - listitem [ref=f39e132]:
+                    - generic [ref=f39e134]: Trade finance coordination (LCs, documentary collections)
+                  - listitem [ref=f39e135]:
+                    - generic [ref=f39e137]: Risk management (currency, quality, logistics)
+                - link "Start an Enquiry" [ref=f39e138] [cursor=pointer]:
+                  - /url: /contact-us#import-export
+            - article [ref=f39e141]:
+              - generic [ref=f39e142]:
+                - text: distribution
+                - heading "Distribution & Wholesale" [level=3] [ref=f39e143]
+                - paragraph [ref=f39e144]: B2B distribution network across Singapore and regional markets. Warehousing at Ubi Techpark, last-mile delivery, modern trade (supermarkets, hypermarkets), general trade (traditional retailers), food service (HORECA), and e-commerce fulfilment.
+                - list [ref=f39e145]:
+                  - listitem [ref=f39e146]:
+                    - generic [ref=f39e148]: Temperature-controlled warehousing (ambient, chilled, frozen)
+                  - listitem [ref=f39e149]:
+                    - generic [ref=f39e151]: "Modern trade: FairPrice, Cold Storage, Giant, Sheng Siong"
+                  - listitem [ref=f39e152]:
+                    - generic [ref=f39e154]: "General trade: provision shops, mini-marts, wet markets"
+                  - listitem [ref=f39e155]:
+                    - generic [ref=f39e157]: "Food service: hotels, restaurants, cafés, catering, airlines"
+                  - listitem [ref=f39e158]:
+                    - generic [ref=f39e160]: "E-commerce fulfilment: Lazada, Shopee, RedMart"
+                  - listitem [ref=f39e161]:
+                    - generic [ref=f39e163]: Inventory management & demand forecasting
+                - link "Start an Enquiry" [ref=f39e164] [cursor=pointer]:
+                  - /url: /contact-us#distribution
+            - article [ref=f39e167]:
+              - generic [ref=f39e168]:
+                - text: supply chain
+                - heading "Supply Chain Solutions" [level=3] [ref=f39e169]
+                - paragraph [ref=f39e170]: Integrated supply chain management — demand planning, inventory optimisation, vendor management, quality assurance, and logistics orchestration. Your Singapore-based supply chain control tower for multi-origin, multi-market food operations.
+                - list [ref=f39e171]:
+                  - listitem [ref=f39e172]:
+                    - generic [ref=f39e174]: Demand forecasting & S&OP facilitation
+                  - listitem [ref=f39e175]:
+                    - generic [ref=f39e177]: Multi-origin vendor qualification & management
+                  - listitem [ref=f39e178]:
+                    - generic [ref=f39e180]: Quality assurance (incoming, in-process, outgoing)
+                  - listitem [ref=f39e181]:
+                    - generic [ref=f39e183]: Logistics optimisation (route, mode, consolidation)
+                  - listitem [ref=f39e184]:
+                    - generic [ref=f39e186]: Track & trace visibility (origin to shelf)
+                  - listitem [ref=f39e187]:
+                    - generic [ref=f39e189]: Contingency planning & supply resilience
+                - link "Start an Enquiry" [ref=f39e190] [cursor=pointer]:
+                  - /url: /contact-us#supply-chain
+      - region [ref=f39e193]:
+        - generic [ref=f39e194]:
+          - generic [ref=f39e195]:
+            - generic [ref=f39e196]: How We Work
+            - heading "The path to first shipment" [level=2] [ref=f39e197]
+            - paragraph [ref=f39e198]: From first conversation to steady-state supply — structured, transparent, accountable.
+          - list [ref=f39e199]:
+            - article [ref=f39e200]:
+              - generic [ref=f39e201]: "01"
+              - heading "Discover" [level=3] [ref=f39e202]
+              - paragraph [ref=f39e203]: Needs assessment, category analysis, market fit evaluation
+            - article [ref=f39e204]:
+              - generic [ref=f39e205]: "02"
+              - heading "Propose" [level=3] [ref=f39e206]
+              - paragraph [ref=f39e207]: Customised solution, commercial terms, timeline, compliance check
+            - article [ref=f39e208]:
+              - generic [ref=f39e209]: "03"
+              - heading "Execute" [level=3] [ref=f39e210]
+              - paragraph [ref=f39e211]: Onboarding, documentation, first shipment, quality validation
+            - article [ref=f39e212]:
+              - generic [ref=f39e213]: "04"
+              - heading "Optimise" [level=3] [ref=f39e214]
+              - paragraph [ref=f39e215]: Performance review, demand forecasting, continuous improvement
+      - generic [ref=f39e217]:
+        - heading "Which service fits your need?" [level=2] [ref=f39e218]
+        - paragraph [ref=f39e219]: Import & export · Distribution · Supply chain. One conversation starts it all.
+        - generic [ref=f39e220]:
+          - link "Chat on WhatsApp" [ref=f39e221] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20discuss%20your%20services.
+          - link "Send an Enquiry" [ref=f39e224] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f39e227]:
+    - generic [ref=f39e228]:
+      - generic [ref=f39e229]:
+        - generic [ref=f39e230]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f39e231] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f39e232]:
+              - strong [ref=f39e233]: AAA Global Foods
+              - generic [ref=f39e234]: Importer · Distributor · SG
+          - paragraph [ref=f39e235]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f39e236]:
+          - heading "Company & Resources" [level=4] [ref=f39e237]
+          - list [ref=f39e238]:
+            - listitem [ref=f39e239]:
+              - link "About Us" [ref=f39e240] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f39e241]:
+              - link "Our Brands" [ref=f39e242] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f39e243]:
+              - link "Catalogue" [ref=f39e244] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f39e245]:
+              - link "Our Services" [ref=f39e246] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f39e247]:
+              - link "Chocolates & Confectionery" [ref=f39e248] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f39e249]:
+              - link "Coffee & Beverages" [ref=f39e250] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f39e251]:
+              - link "Food & Cooking" [ref=f39e252] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f39e253]:
+              - link "Snacks & Chewing Gum" [ref=f39e254] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f39e255]:
+              - link "Natural Food Products" [ref=f39e256] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f39e257]:
+          - heading "Partnerships & Legal" [level=4] [ref=f39e258]
+          - list [ref=f39e259]:
+            - listitem [ref=f39e260]:
+              - link "Import & Export" [ref=f39e261] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f39e262]:
+              - link "Distribution Enquiry" [ref=f39e263] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f39e264]:
+              - link "Supply Chain" [ref=f39e265] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f39e266]:
+              - link "Become a Supplier" [ref=f39e267] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f39e268]:
+              - link "Brand Enquiry" [ref=f39e269] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f39e270]:
+              - link "Privacy Policy" [ref=f39e271] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f39e272]:
+              - link "Terms of Use" [ref=f39e273] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f39e274]:
+              - link "Cookie Policy" [ref=f39e275] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f39e276]:
+              - link "Accessibility" [ref=f39e277] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f39e278]:
+        - generic [ref=f39e279]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f39e280]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f39e281]:
+    - generic [ref=f39e286]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f39e287] [cursor=pointer]
+  - alert [ref=f39e291]

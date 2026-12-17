@@ -1,0 +1,198 @@
+- generic [active] [ref=f36e1]:
+  - navigation "Primary" [ref=f36e2]:
+    - link "AAA Global Foods home" [ref=f36e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f36e4]:
+        - strong [ref=f36e5]: AAA Global Foods
+        - generic [ref=f36e6]: Importer · Distributor · SG
+    - list [ref=f36e7]:
+      - link "Home" [ref=f36e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f36e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f36e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f36e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f36e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f36e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f36e14]:
+      - button "Search (coming soon)" [ref=f36e15] [cursor=pointer]:
+        - generic [ref=f36e19]: ⌘K
+      - link "WhatsApp" [ref=f36e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f36e23]:
+    - generic [ref=f36e24]:
+      - navigation "Breadcrumb" [ref=f36e25]:
+        - generic [ref=f36e26]:
+          - link "Home" [ref=f36e27] [cursor=pointer]:
+            - /url: /
+          - link "Products" [ref=f36e30] [cursor=pointer]:
+            - /url: /our-products
+          - link "Bragg Apple Cider Vinegar" [ref=f36e33] [cursor=pointer]:
+            - /url: /our-products?brand=bragg
+          - link "Natural Food Products" [ref=f36e36] [cursor=pointer]:
+            - /url: /our-products?group=natural
+          - generic [ref=f36e39]: Bragg — Apple Cider Vinegar
+      - region [ref=f36e40]:
+        - generic [ref=f36e42]:
+          - generic [ref=f36e44]:
+            - img "Bragg — Apple Cider Vinegar" [ref=f36e45]
+            - generic [ref=f36e46]: Distributed
+          - generic [ref=f36e48]:
+            - list "Product tags" [ref=f36e49]:
+              - link "Bragg Apple Cider Vinegar" [ref=f36e50] [cursor=pointer]:
+                - /url: /our-products?brand=bragg
+              - link "Natural Food Products" [ref=f36e51] [cursor=pointer]:
+                - /url: /our-products?group=natural
+              - generic [ref=f36e52]: Natural Food Products
+            - heading "Bragg — Apple Cider Vinegar" [level=1] [ref=f36e53]
+            - paragraph [ref=f36e54]: Bragg Apple Cider Vinegar — raw, unfiltered, with “The Mother”. Certified organic, non-GMO, gluten-free. Wellness staple since 1912.
+            - list "Quick specifications" [ref=f36e55]:
+              - term [ref=f36e56]: Pack Sizes
+              - definition [ref=f36e57]: 473ml bottles
+              - term [ref=f36e58]: Origin
+              - definition [ref=f36e59]: USA
+              - term [ref=f36e60]: Certifications
+              - definition [ref=f36e61]: USDA Organic, Non-GMO, Gluten-free, Kosher
+            - generic [ref=f36e62]:
+              - link "Enquire on WhatsApp" [ref=f36e63] [cursor=pointer]:
+                - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Bragg%20%E2%80%94%20Apple%20Cider%20Vinegar%20(Natural%20Food%20Products).
+              - link "Request Spec Sheet" [ref=f36e65] [cursor=pointer]:
+                - /url: /contact-us?product=bragg-acv
+      - region [ref=f36e68]:
+        - generic [ref=f36e69]:
+          - generic [ref=f36e70]:
+            - heading "Specifications" [level=2] [ref=f36e71]
+            - paragraph [ref=f36e72]: Technical details for procurement, quality, and regulatory teams. "Available on request" = contact us for current data.
+          - generic [ref=f36e73]:
+            - article [ref=f36e74]:
+              - heading "Physical & Packaging" [level=3] [ref=f36e76]
+              - list [ref=f36e77]:
+                - generic [ref=f36e78]:
+                  - term [ref=f36e79]: Pack Sizes
+                  - definition [ref=f36e80]: 473ml bottles
+                - generic [ref=f36e81]:
+                  - term [ref=f36e82]: Shelf Life
+                  - definition [ref=f36e83]: Available on request
+                - generic [ref=f36e84]:
+                  - term [ref=f36e85]: Storage Conditions
+                  - definition [ref=f36e86]: Cool, dry place away from direct sunlight
+                - generic [ref=f36e87]:
+                  - term [ref=f36e88]: Origin
+                  - definition [ref=f36e89]: USA
+                - generic [ref=f36e90]:
+                  - term [ref=f36e91]: Manufacturer
+                  - definition [ref=f36e92]: Available on request
+            - article [ref=f36e93]:
+              - heading "Compliance & Quality" [level=3] [ref=f36e95]
+              - list [ref=f36e96]:
+                - generic [ref=f36e97]:
+                  - term [ref=f36e98]: Certifications
+                  - definition [ref=f36e99]:
+                    - generic [ref=f36e100]: USDA Organic
+                    - generic [ref=f36e101]: Non-GMO
+                    - generic [ref=f36e102]: Gluten-free
+                    - generic [ref=f36e103]: Kosher
+                - generic [ref=f36e104]:
+                  - term [ref=f36e105]: Processing
+                  - definition [ref=f36e106]: Per manufacturer specification
+                - generic [ref=f36e107]:
+                  - term [ref=f36e108]: Allergens
+                  - definition [ref=f36e109]: Available on request
+                - generic [ref=f36e110]:
+                  - term [ref=f36e111]: Nutritional Info
+                  - definition [ref=f36e112]: Available on request
+                - generic [ref=f36e113]:
+                  - term [ref=f36e114]: Regulatory Docs
+                  - definition [ref=f36e115]: Available on request (CoA, spec sheet, Halal cert, etc.)
+          - link "Request Full Technical Data Sheet" [ref=f36e117] [cursor=pointer]:
+            - /url: /contact-us?product=bragg-acv&type=spec-sheet
+      - generic [ref=f36e121]:
+        - heading "Ready to order or need specs?" [level=2] [ref=f36e122]
+        - paragraph [ref=f36e123]: Pack sizes, shelf life, certifications, nutritional data — available on request. One message gets you the full technical data sheet.
+        - generic [ref=f36e124]:
+          - link "Chat on WhatsApp" [ref=f36e125] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Bragg%20%E2%80%94%20Apple%20Cider%20Vinegar%20(Natural%20Food%20Products).
+          - link "Request Spec Sheet" [ref=f36e126] [cursor=pointer]:
+            - /url: /contact-us?product=bragg-acv
+  - contentinfo [ref=f36e129]:
+    - generic [ref=f36e130]:
+      - generic [ref=f36e131]:
+        - generic [ref=f36e132]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f36e133] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f36e134]:
+              - strong [ref=f36e135]: AAA Global Foods
+              - generic [ref=f36e136]: Importer · Distributor · SG
+          - paragraph [ref=f36e137]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f36e138]:
+          - heading "Company & Resources" [level=4] [ref=f36e139]
+          - list [ref=f36e140]:
+            - listitem [ref=f36e141]:
+              - link "About Us" [ref=f36e142] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f36e143]:
+              - link "Our Brands" [ref=f36e144] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f36e145]:
+              - link "Catalogue" [ref=f36e146] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f36e147]:
+              - link "Our Services" [ref=f36e148] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f36e149]:
+              - link "Chocolates & Confectionery" [ref=f36e150] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f36e151]:
+              - link "Coffee & Beverages" [ref=f36e152] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f36e153]:
+              - link "Food & Cooking" [ref=f36e154] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f36e155]:
+              - link "Snacks & Chewing Gum" [ref=f36e156] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f36e157]:
+              - link "Natural Food Products" [ref=f36e158] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f36e159]:
+          - heading "Partnerships & Legal" [level=4] [ref=f36e160]
+          - list [ref=f36e161]:
+            - listitem [ref=f36e162]:
+              - link "Import & Export" [ref=f36e163] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f36e164]:
+              - link "Distribution Enquiry" [ref=f36e165] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f36e166]:
+              - link "Supply Chain" [ref=f36e167] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f36e168]:
+              - link "Become a Supplier" [ref=f36e169] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f36e170]:
+              - link "Brand Enquiry" [ref=f36e171] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f36e172]:
+              - link "Privacy Policy" [ref=f36e173] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f36e174]:
+              - link "Terms of Use" [ref=f36e175] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f36e176]:
+              - link "Cookie Policy" [ref=f36e177] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f36e178]:
+              - link "Accessibility" [ref=f36e179] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f36e180]:
+        - generic [ref=f36e181]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f36e182]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f36e183]:
+    - generic [ref=f36e188]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f36e189] [cursor=pointer]
+  - alert [ref=f36e193]

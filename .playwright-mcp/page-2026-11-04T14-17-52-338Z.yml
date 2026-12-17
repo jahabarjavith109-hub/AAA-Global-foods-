@@ -1,0 +1,297 @@
+- generic [active] [ref=f40e1]:
+  - navigation "Primary" [ref=f40e2]:
+    - link "AAA Global Foods home" [ref=f40e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f40e4]:
+        - strong [ref=f40e5]: AAA Global Foods
+        - generic [ref=f40e6]: Importer · Distributor · SG
+    - list [ref=f40e7]:
+      - link "Home" [ref=f40e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f40e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f40e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f40e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f40e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f40e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f40e14]:
+      - button "Search (coming soon)" [ref=f40e15] [cursor=pointer]:
+        - generic [ref=f40e19]: ⌘K
+      - link "WhatsApp" [ref=f40e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f40e23]:
+    - generic [ref=f40e24]:
+      - generic [ref=f40e27]:
+        - generic [ref=f40e28]: Contact Us
+        - heading "Let's start a conversation." [level=1] [ref=f40e29]: Let's starta conversation.
+        - paragraph [ref=f40e30]: Import & export · Distribution · Supply chain. WhatsApp, email, or form — we typically respond within a few hours during business hours.
+      - region [ref=f40e31]:
+        - generic [ref=f40e33]:
+          - complementary [ref=f40e34]:
+            - generic [ref=f40e35]:
+              - heading "Quick Contact" [level=3] [ref=f40e36]
+              - generic [ref=f40e37]:
+                - link "Chat on WhatsApp" [ref=f40e38] [cursor=pointer]:
+                  - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+                - link "+65 8910 3786" [ref=f40e45] [cursor=pointer]:
+                  - /url: tel:+6589103786
+                - link "info@aaagf.sg" [ref=f40e50] [cursor=pointer]:
+                  - /url: mailto:info@aaagf.sg
+                - generic [ref=f40e51]: "10 Ubi Crescent, #06-51 Lobby CUbi Techpark, Singapore 408564"
+            - generic [ref=f40e56]:
+              - heading "Business Hours" [level=3] [ref=f40e57]
+              - list [ref=f40e58]:
+                - generic [ref=f40e59]:
+                  - term [ref=f40e60]: Monday – Friday
+                  - definition [ref=f40e61]: 9:00 AM – 6:00 PM (SGT)
+                - generic [ref=f40e62]:
+                  - term [ref=f40e63]: Saturday
+                  - definition [ref=f40e64]: 9:00 AM – 1:00 PM (SGT)
+                - generic [ref=f40e65]:
+                  - term [ref=f40e66]: Sunday
+                  - definition [ref=f40e67]: Closed
+                - generic [ref=f40e68]:
+                  - term [ref=f40e69]: Public Holidays
+                  - definition [ref=f40e70]: Closed
+            - generic [ref=f40e71]:
+              - heading "Company Details" [level=3] [ref=f40e72]
+              - list [ref=f40e73]:
+                - generic [ref=f40e74]:
+                  - term [ref=f40e75]: Legal Name
+                  - definition [ref=f40e76]: AAA Global Foods Pte. Ltd.
+                - generic [ref=f40e77]:
+                  - term [ref=f40e78]: UEN
+                  - definition [ref=f40e79]: 200309786E
+                - generic [ref=f40e80]:
+                  - term [ref=f40e81]: Incorporated
+                  - definition [ref=f40e82]: 1 October 2003
+                - generic [ref=f40e83]:
+                  - term [ref=f40e84]: Former Name
+                  - definition [ref=f40e85]: AAA Exports
+                - generic [ref=f40e86]:
+                  - term [ref=f40e87]: Entity Type
+                  - definition [ref=f40e88]: Exempt Private Company Limited by Shares
+          - generic [ref=f40e90]:
+            - generic [ref=f40e91]:
+              - heading "Send an Enquiry" [level=2] [ref=f40e92]
+              - paragraph [ref=f40e93]: Select the enquiry type that best matches your need. We'll route it to the right team.
+            - group "Enquiry Type *" [ref=f40e94]:
+              - radiogroup "Enquiry type" [ref=f40e96]:
+                - generic [ref=f40e97] [cursor=pointer]:
+                  - radio "Import & Export Sourcing, customs, freight, compliance" [ref=f40e98]
+                  - generic [ref=f40e99]:
+                    - generic [ref=f40e100]: Import & Export
+                    - paragraph [ref=f40e107]: Sourcing, customs, freight, compliance
+                - generic [ref=f40e108] [cursor=pointer]:
+                  - radio "Distribution Modern trade, HORECA, e-com, general trade" [ref=f40e109]
+                  - generic [ref=f40e110]:
+                    - generic [ref=f40e111]: Distribution
+                    - paragraph [ref=f40e119]: Modern trade, HORECA, e-com, general trade
+                - generic [ref=f40e120] [cursor=pointer]:
+                  - radio "Supply Chain Planning, vendors, quality, logistics" [ref=f40e121]
+                  - generic [ref=f40e122]:
+                    - generic [ref=f40e123]: Supply Chain
+                    - paragraph [ref=f40e131]: Planning, vendors, quality, logistics
+                - generic [ref=f40e132] [cursor=pointer]:
+                  - radio "Brand Enquiry List your principal in our network" [ref=f40e133]
+                  - generic [ref=f40e134]:
+                    - generic [ref=f40e135]: Brand Enquiry
+                    - paragraph [ref=f40e141]: List your principal in our network
+                - generic [ref=f40e142] [cursor=pointer]:
+                  - radio "Retail Listing Supermarket, convenience, specialty placement" [ref=f40e143]
+                  - generic [ref=f40e144]:
+                    - generic [ref=f40e145]: Retail Listing
+                    - paragraph [ref=f40e152]: Supermarket, convenience, specialty placement
+                - generic [ref=f40e153] [cursor=pointer]:
+                  - radio "General Media, careers, partnerships, other" [checked] [ref=f40e154]
+                  - generic [ref=f40e155]:
+                    - generic [ref=f40e156]: General
+                    - paragraph [ref=f40e162]: Media, careers, partnerships, other
+            - generic [ref=f40e163]:
+              - generic [ref=f40e164]:
+                - text: Company Name *
+                - textbox "Company Name *" [ref=f40e165]:
+                  - /placeholder: Your company name
+              - generic [ref=f40e166]:
+                - text: Contact Name *
+                - textbox "Contact Name *" [ref=f40e167]:
+                  - /placeholder: Your name
+            - generic [ref=f40e168]:
+              - generic [ref=f40e169]:
+                - text: Email *
+                - textbox "Email *" [ref=f40e170]:
+                  - /placeholder: you@company.com
+              - generic [ref=f40e171]:
+                - text: Phone
+                - textbox "Phone" [ref=f40e172]:
+                  - /placeholder: +65 8910 3786
+            - generic [ref=f40e173]:
+              - text: Country *
+              - combobox "Country *" [ref=f40e174]:
+                - option "Select country"
+                - option "Singapore" [selected]
+                - option "Malaysia"
+                - option "Indonesia"
+                - option "Thailand"
+                - option "Vietnam"
+                - option "Philippines"
+                - option "Bangladesh"
+                - option "India"
+                - option "United Arab Emirates"
+                - option "Saudi Arabia"
+                - option "Qatar"
+                - option "Kuwait"
+                - option "Oman"
+                - option "Bahrain"
+                - option "Jordan"
+                - option "Brazil"
+                - option "Other"
+            - generic [ref=f40e175]:
+              - text: Message *
+              - textbox "Message *" [ref=f40e176]:
+                - /placeholder: Describe your requirement — products of interest, volumes, timelines, markets, certifications needed...
+            - generic [ref=f40e177]:
+              - text: Products of Interest (optional)
+              - textbox "Products of Interest (optional)" [ref=f40e178]:
+                - /placeholder: e.g., KitKat, Nescafé Classic, Maggi Noodles, Pringles, Quaker Oats 500g
+              - paragraph [ref=f40e179]: Comma-separated product names or SKUs
+            - group "Preferred Contact Method" [ref=f40e180]:
+              - radiogroup "Preferred contact method" [ref=f40e182]:
+                - generic [ref=f40e183] [cursor=pointer]:
+                  - radio "WhatsApp (fastest)" [checked] [ref=f40e184]
+                  - generic [ref=f40e185]: WhatsApp (fastest)
+                - generic [ref=f40e186] [cursor=pointer]:
+                  - radio "Email" [ref=f40e187]
+                  - generic [ref=f40e188]: Email
+                - generic [ref=f40e189] [cursor=pointer]:
+                  - radio "Phone" [ref=f40e190]
+                  - generic [ref=f40e191]: Phone
+            - generic [ref=f40e192]:
+              - checkbox "I consent to AAA Global Foods Pte. Ltd. collecting and processing my data to respond to this enquiry, in accordance with the Privacy Policy.*" [ref=f40e193]
+              - generic [ref=f40e194]:
+                - text: I consent to AAA Global Foods Pte. Ltd. collecting and processing my data to respond to this enquiry, in accordance with the
+                - link "Privacy Policy" [ref=f40e195] [cursor=pointer]:
+                  - /url: /privacy
+                - text: .*
+            - button "Send Enquiry" [ref=f40e196] [cursor=pointer]
+            - paragraph [ref=f40e201]:
+              - text: By submitting, you agree to our
+              - link "Privacy Policy" [ref=f40e202] [cursor=pointer]:
+                - /url: /privacy
+              - text: and
+              - link "Terms of Use" [ref=f40e203] [cursor=pointer]:
+                - /url: /terms
+              - text: .
+      - region [ref=f40e204]:
+        - generic [ref=f40e205]:
+          - generic [ref=f40e206]:
+            - heading "Service-Specific Enquiries" [level=2] [ref=f40e207]
+            - paragraph [ref=f40e208]: Jump directly to the right form section for your need.
+          - list [ref=f40e209]:
+            - article [ref=f40e210]:
+              - heading "Import & Export" [level=3] [ref=f40e216]
+              - paragraph [ref=f40e217]: Full-cycle import/export — sourcing, docs, customs, freight, compliance.
+              - link "Enquire about Import & Export" [ref=f40e218] [cursor=pointer]:
+                - /url: /contact-us#import-export
+            - article [ref=f40e221]:
+              - heading "Distribution & Wholesale" [level=3] [ref=f40e228]
+              - paragraph [ref=f40e229]: B2B distribution — warehousing, modern/general trade, HORECA, e-com.
+              - link "Enquire about Distribution & Wholesale" [ref=f40e230] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - article [ref=f40e232]:
+              - heading "Supply Chain Solutions" [level=3] [ref=f40e239]
+              - paragraph [ref=f40e240]: Supply chain control tower — planning, inventory, vendors, logistics.
+              - link "Enquire about Supply Chain Solutions" [ref=f40e241] [cursor=pointer]:
+                - /url: /contact-us#supply-chain
+            - article [ref=f40e243]:
+              - heading "Retail Listing" [level=3] [ref=f40e249]
+              - paragraph [ref=f40e250]: Supermarket, convenience, specialty placement in Singapore and SEA
+              - link "Enquire about Retail" [ref=f40e251] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - article [ref=f40e254]:
+              - heading "General Enquiry" [level=3] [ref=f40e259]
+              - paragraph [ref=f40e260]: Media, careers, partnerships, investor relations, other
+              - link "General Enquiry" [ref=f40e261] [cursor=pointer]:
+                - /url: /contact-us#general
+      - generic [ref=f40e265]:
+        - heading "Prefer WhatsApp?" [level=2] [ref=f40e266]
+        - paragraph [ref=f40e267]: Fastest response. Direct to the right person. Available Mon–Fri 9am–6pm, Sat 9am–1pm (SGT).
+        - link "Chat on WhatsApp Now" [ref=f40e268] [cursor=pointer]:
+          - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+  - contentinfo [ref=f40e272]:
+    - generic [ref=f40e273]:
+      - generic [ref=f40e274]:
+        - generic [ref=f40e275]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f40e276] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f40e277]:
+              - strong [ref=f40e278]: AAA Global Foods
+              - generic [ref=f40e279]: Importer · Distributor · SG
+          - paragraph [ref=f40e280]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f40e281]:
+          - heading "Company & Resources" [level=4] [ref=f40e282]
+          - list [ref=f40e283]:
+            - listitem [ref=f40e284]:
+              - link "About Us" [ref=f40e285] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f40e286]:
+              - link "Our Brands" [ref=f40e287] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f40e288]:
+              - link "Catalogue" [ref=f40e289] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f40e290]:
+              - link "Our Services" [ref=f40e291] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f40e292]:
+              - link "Chocolates & Confectionery" [ref=f40e293] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f40e294]:
+              - link "Coffee & Beverages" [ref=f40e295] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f40e296]:
+              - link "Food & Cooking" [ref=f40e297] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f40e298]:
+              - link "Snacks & Chewing Gum" [ref=f40e299] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f40e300]:
+              - link "Natural Food Products" [ref=f40e301] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f40e302]:
+          - heading "Partnerships & Legal" [level=4] [ref=f40e303]
+          - list [ref=f40e304]:
+            - listitem [ref=f40e305]:
+              - link "Import & Export" [ref=f40e306] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f40e307]:
+              - link "Distribution Enquiry" [ref=f40e308] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f40e309]:
+              - link "Supply Chain" [ref=f40e310] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f40e311]:
+              - link "Become a Supplier" [ref=f40e312] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f40e313]:
+              - link "Brand Enquiry" [ref=f40e314] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f40e315]:
+              - link "Privacy Policy" [ref=f40e316] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f40e317]:
+              - link "Terms of Use" [ref=f40e318] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f40e319]:
+              - link "Cookie Policy" [ref=f40e320] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f40e321]:
+              - link "Accessibility" [ref=f40e322] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f40e323]:
+        - generic [ref=f40e324]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f40e325]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

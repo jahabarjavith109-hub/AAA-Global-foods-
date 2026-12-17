@@ -1,0 +1,332 @@
+- generic [active] [ref=f1e1]:
+  - navigation "Primary" [ref=f1e2]:
+    - link "AAA Global Foods home" [ref=f1e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f1e4]:
+        - strong [ref=f1e5]: AAA Global Foods
+        - generic [ref=f1e6]: Importer · Distributor · SG
+    - list [ref=f1e7]:
+      - link "Home" [ref=f1e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f1e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f1e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f1e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f1e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f1e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f1e14]:
+      - button "Search (coming soon)" [ref=f1e15] [cursor=pointer]:
+        - generic [ref=f1e19]: ⌘K
+      - link "WhatsApp" [ref=f1e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f1e23]:
+    - generic [ref=f1e24]:
+      - generic [ref=f1e27]:
+        - generic [ref=f1e28]: Our Brands
+        - heading "We deal in brand-name foodstuffs." [level=1] [ref=f1e30]: We deal inbrand-name foodstuffs.
+        - paragraph [ref=f1e31]: AAA Global Foods is Singapore’s import-export and wholesale dealer in brand-name foodstuffs — Nestlé, Mars, Mondelez, PepsiCo and Bragg. Chocolates, coffee, culinary staples, snacks and natural food products, across retail, food service and export markets.
+        - generic [ref=f1e32]:
+          - link "View the catalogue" [ref=f1e33] [cursor=pointer]:
+            - /url: "#catalogue"
+          - link "Request a quote" [ref=f1e36] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20a%20quote
+      - generic [ref=f1e41]:
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: "20"
+          - generic [ref=f1e44]: Brand lines
+        - generic [ref=f1e45]:
+          - generic [ref=f1e46]: "5"
+          - generic [ref=f1e47]: Catalogue categories
+        - generic [ref=f1e48]:
+          - generic [ref=f1e49]: 6+
+          - generic [ref=f1e50]: Active markets
+        - generic [ref=f1e51]:
+          - generic [ref=f1e52]: 23+
+          - generic [ref=f1e53]: Years in trade
+      - region [ref=f1e54]:
+        - paragraph [ref=f1e56]: Brands we deal in
+      - region [ref=f1e86]:
+        - generic [ref=f1e87]:
+          - generic [ref=f1e88]:
+            - generic [ref=f1e89]: Catalogue
+            - heading "Five categories. One partner." [level=2] [ref=f1e90]
+            - paragraph [ref=f1e91]: Every line we deal in, grouped by category. Click a brand card to see the exact products we move.
+          - generic [ref=f1e92]:
+            - generic [ref=f1e93]:
+              - generic [ref=f1e94]:
+                - generic [ref=f1e95]: "01"
+                - generic [ref=f1e96]:
+                  - heading "Chocolates & Confectionery" [level=3] [ref=f1e97]
+                  - paragraph [ref=f1e98]: Premium chocolate bars and confectionery — retail, impulse, and duty-free formats.
+              - generic [ref=f1e99]:
+                - button "View products for KitKat" [ref=f1e100] [cursor=pointer]:
+                  - img "KitKat" [ref=f1e101]
+                  - generic [ref=f1e102]:
+                    - heading "KitKat" [level=4] [ref=f1e103]
+                    - paragraph [ref=f1e104]: Nestlé
+                    - paragraph [ref=f1e105]: Have a break, have a KitKat
+                    - generic [ref=f1e106]: 1 product
+                - button "View products for Snickers" [ref=f1e109] [cursor=pointer]:
+                  - img "Snickers" [ref=f1e110]
+                  - generic [ref=f1e111]:
+                    - heading "Snickers" [level=4] [ref=f1e112]
+                    - paragraph [ref=f1e113]: Mars
+                    - paragraph [ref=f1e114]: You’re not you when you’re hungry
+                    - generic [ref=f1e115]: 1 product
+                - button "View products for Bounty" [ref=f1e118] [cursor=pointer]:
+                  - img "Bounty" [ref=f1e119]
+                  - generic [ref=f1e120]:
+                    - heading "Bounty" [level=4] [ref=f1e121]
+                    - paragraph [ref=f1e122]: Mars
+                    - paragraph [ref=f1e123]: A taste of paradise
+                    - generic [ref=f1e124]: 1 product
+                - button "View products for Toblerone" [ref=f1e127] [cursor=pointer]:
+                  - img "Toblerone" [ref=f1e128]
+                  - generic [ref=f1e129]:
+                    - heading "Toblerone" [level=4] [ref=f1e130]
+                    - paragraph [ref=f1e131]: Mondelez
+                    - paragraph [ref=f1e132]: The 2lb triangle
+                    - generic [ref=f1e133]: 1 product
+            - generic [ref=f1e136]:
+              - generic [ref=f1e137]:
+                - generic [ref=f1e138]: "02"
+                - generic [ref=f1e139]:
+                  - heading "Coffee, Beverages & Drink Mixes" [level=3] [ref=f1e140]
+                  - paragraph [ref=f1e141]: Nescafé instant coffee, 3-in-1 sachets, RTD coffee, Milo and Coffee-Mate — the complete coffee-mate range for retail and food service.
+              - generic [ref=f1e142]:
+                - button "View products for Nescafé" [ref=f1e143] [cursor=pointer]:
+                  - img "Nescafé" [ref=f1e144]
+                  - generic [ref=f1e145]:
+                    - heading "Nescafé" [level=4] [ref=f1e146]
+                    - paragraph [ref=f1e147]: Nestlé
+                    - paragraph [ref=f1e148]: Start every day the right way
+                    - generic [ref=f1e149]: 6 products
+                - button "View products for Milo" [ref=f1e152] [cursor=pointer]:
+                  - img "Milo" [ref=f1e153]
+                  - generic [ref=f1e154]:
+                    - heading "Milo" [level=4] [ref=f1e155]
+                    - paragraph [ref=f1e156]: Nestlé
+                    - paragraph [ref=f1e157]: Champion of play
+                    - generic [ref=f1e158]: 2 products
+                - button "View products for Coffee-mate" [ref=f1e161] [cursor=pointer]:
+                  - img "Coffee-mate" [ref=f1e162]
+                  - generic [ref=f1e163]:
+                    - heading "Coffee-mate" [level=4] [ref=f1e164]
+                    - paragraph [ref=f1e165]: Nestlé (Carnation)
+                    - paragraph [ref=f1e166]: Every cup, made better
+                    - generic [ref=f1e167]: 1 product
+            - generic [ref=f1e170]:
+              - generic [ref=f1e171]:
+                - generic [ref=f1e172]: "03"
+                - generic [ref=f1e173]:
+                  - heading "Food & Cooking Products" [level=3] [ref=f1e174]
+                  - paragraph [ref=f1e175]: Maggi instant noodles and culinary range; Quaker Oats 500g tins for home kitchens and retail.
+              - generic [ref=f1e176]:
+                - button "View products for Maggi" [ref=f1e177] [cursor=pointer]:
+                  - img "Maggi" [ref=f1e178]
+                  - generic [ref=f1e179]:
+                    - heading "Maggi" [level=4] [ref=f1e180]
+                    - paragraph [ref=f1e181]: Nestlé
+                    - paragraph [ref=f1e182]: With a little Maggi, magic happens
+                    - generic [ref=f1e183]: 1 product
+                - button "View products for Quaker Oats" [ref=f1e186] [cursor=pointer]:
+                  - img "Quaker Oats" [ref=f1e187]
+                  - generic [ref=f1e188]:
+                    - heading "Quaker Oats" [level=4] [ref=f1e189]
+                    - paragraph [ref=f1e190]: PepsiCo
+                    - paragraph [ref=f1e191]: Goodness the Quaker way
+                    - generic [ref=f1e192]: 1 product
+            - generic [ref=f1e195]:
+              - generic [ref=f1e196]:
+                - generic [ref=f1e197]: "04"
+                - generic [ref=f1e198]:
+                  - heading "Snacks & Chewing Gum" [level=3] [ref=f1e199]
+                  - paragraph [ref=f1e200]: Pringles potato chips and Marte’s sugar-free gum portfolio — Five Gum, Orbit and Extra.
+              - generic [ref=f1e201]:
+                - button "View products for Pringles" [ref=f1e202] [cursor=pointer]:
+                  - img "Pringles" [ref=f1e203]
+                  - generic [ref=f1e204]:
+                    - heading "Pringles" [level=4] [ref=f1e205]
+                    - paragraph [ref=f1e206]: Mars
+                    - paragraph [ref=f1e207]: Once you pop, you can’t stop
+                    - generic [ref=f1e208]: 1 product
+                - button "View products for 5 Gum" [ref=f1e211] [cursor=pointer]:
+                  - img "5 Gum" [ref=f1e212]
+                  - generic [ref=f1e213]:
+                    - heading "5 Gum" [level=4] [ref=f1e214]
+                    - paragraph [ref=f1e215]: Mars
+                    - paragraph [ref=f1e216]: Bold, long-lasting flavour
+                    - generic [ref=f1e217]: 1 product
+                - button "View products for Orbit" [ref=f1e220] [cursor=pointer]:
+                  - img "Orbit" [ref=f1e221]
+                  - generic [ref=f1e222]:
+                    - heading "Orbit" [level=4] [ref=f1e223]
+                    - paragraph [ref=f1e224]: Mars
+                    - paragraph [ref=f1e225]: Fresh breath, always
+                    - generic [ref=f1e226]: 1 product
+                - button "View products for Extra" [ref=f1e229] [cursor=pointer]:
+                  - img "Extra" [ref=f1e230]
+                  - generic [ref=f1e231]:
+                    - heading "Extra" [level=4] [ref=f1e232]
+                    - paragraph [ref=f1e233]: Mars
+                    - paragraph [ref=f1e234]: Longer lasting flavour
+                    - generic [ref=f1e235]: 1 product
+            - generic [ref=f1e238]:
+              - generic [ref=f1e239]:
+                - generic [ref=f1e240]: "05"
+                - generic [ref=f1e241]:
+                  - heading "Natural Food Products" [level=3] [ref=f1e242]
+                  - paragraph [ref=f1e243]: Bragg raw, organic apple cider vinegar with “The Mother” — wellness from the shelf to the table.
+              - button "View products for Bragg Apple Cider Vinegar" [ref=f1e245] [cursor=pointer]:
+                - img "Bragg Apple Cider Vinegar" [ref=f1e246]
+                - generic [ref=f1e247]:
+                  - heading "Bragg Apple Cider Vinegar" [level=4] [ref=f1e248]
+                  - paragraph [ref=f1e249]: Bragg Live Food Products
+                  - paragraph [ref=f1e250]: Since 1912
+                  - generic [ref=f1e251]: 1 product
+      - region [ref=f1e254]:
+        - generic [ref=f1e255]:
+          - generic [ref=f1e256]:
+            - generic [ref=f1e257]: Digital Showroom
+            - heading "Pick a brand. See the products." [level=2] [ref=f1e258]
+            - paragraph [ref=f1e259]: Every product we move under each brand — images, formats and specifications where published.
+          - tablist "Select a brand" [ref=f1e261]:
+            - tab "KitKat" [selected] [ref=f1e262] [cursor=pointer]
+            - tab "Snickers" [ref=f1e265] [cursor=pointer]
+            - tab "Bounty" [ref=f1e268] [cursor=pointer]
+            - tab "Toblerone" [ref=f1e271] [cursor=pointer]
+            - tab "Nescafé" [ref=f1e274] [cursor=pointer]
+            - tab "Milo" [ref=f1e277] [cursor=pointer]
+            - tab "Coffee-mate" [ref=f1e280] [cursor=pointer]
+            - tab "Maggi" [ref=f1e283] [cursor=pointer]
+            - tab "Quaker Oats" [ref=f1e286] [cursor=pointer]
+            - tab "Pringles" [ref=f1e289] [cursor=pointer]
+            - tab "5 Gum" [ref=f1e292] [cursor=pointer]
+            - tab "Orbit" [ref=f1e295] [cursor=pointer]
+            - tab "Extra" [ref=f1e298] [cursor=pointer]
+            - tab "Bragg Apple Cider Vinegar" [ref=f1e301] [cursor=pointer]
+          - generic [ref=f1e304]:
+            - img "KitKat logo" [ref=f1e305]
+            - generic [ref=f1e306]:
+              - paragraph [ref=f1e307]: Chocolates & Confectionery · Nestlé
+              - heading "KitKat" [level=3] [ref=f1e308]
+              - paragraph [ref=f1e309]: The original chocolate-wafer bar. Distributed for retail, impulse, duty-free and food service.
+            - link "Request quote" [ref=f1e310] [cursor=pointer]:
+              - /url: /contact-us?brand=kitkat
+          - list "KitKat products" [ref=f1e313]:
+            - article [ref=f1e314]:
+              - generic [ref=f1e315]:
+                - img "KitKat — Chocolate Wafer Bars" [ref=f1e316]
+                - generic [ref=f1e317]: Chocolates & Confectionery
+              - generic [ref=f1e318]:
+                - heading "KitKat — Chocolate Wafer Bars" [level=3] [ref=f1e319]
+                - paragraph [ref=f1e320]: Chocolate wafer bars. Multi-format, retail and food service.
+                - link "View details" [ref=f1e321] [cursor=pointer]:
+                  - /url: /our-products/kitkat-original
+      - region [ref=f1e324]:
+        - generic [ref=f1e325]:
+          - generic [ref=f1e326]:
+            - generic [ref=f1e327]: Trade Enquiries
+            - heading "Need bulk supply or export?" [level=2] [ref=f1e328]
+            - paragraph [ref=f1e329]: Direct import/export desk at AAA Global Foods — quotes for wholesale, retail listing and export orders.
+          - generic [ref=f1e330]:
+            - article [ref=f1e331]:
+              - heading "Wholesale Supply" [level=3] [ref=f1e332]
+              - paragraph [ref=f1e333]: Modern trade, general trade, HORECA and e-commerce replenishment.
+              - link "Enquire" [ref=f1e334] [cursor=pointer]:
+                - /url: /contact-us?type=wholesale
+            - article [ref=f1e337]:
+              - heading "Import & Export" [level=3] [ref=f1e338]
+              - paragraph [ref=f1e339]: Full-cycle export documentation, customs clearance, freight and compliance.
+              - link "Enquire" [ref=f1e340] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - article [ref=f1e343]:
+              - heading "Become a Supplier" [level=3] [ref=f1e344]
+              - paragraph [ref=f1e345]: List your principal in our network — category-exclusive territories available.
+              - link "Enquire" [ref=f1e346] [cursor=pointer]:
+                - /url: /contact-us?type=supplier
+      - generic [ref=f1e350]:
+        - heading "Ready to source?" [level=2] [ref=f1e351]
+        - paragraph [ref=f1e352]: Import · Export · Distribution · Wholesale. One conversation starts it all.
+        - generic [ref=f1e353]:
+          - link "Chat on WhatsApp" [ref=f1e354] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+          - link "Send an Enquiry" [ref=f1e357] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f1e360]:
+    - generic [ref=f1e361]:
+      - generic [ref=f1e362]:
+        - generic [ref=f1e363]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f1e364] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e365]:
+              - strong [ref=f1e366]: AAA Global Foods
+              - generic [ref=f1e367]: Importer · Distributor · SG
+          - paragraph [ref=f1e368]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f1e369]:
+          - heading "Company & Resources" [level=4] [ref=f1e370]
+          - list [ref=f1e371]:
+            - listitem [ref=f1e372]:
+              - link "About Us" [ref=f1e373] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f1e374]:
+              - link "Our Brands" [ref=f1e375] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f1e376]:
+              - link "Catalogue" [ref=f1e377] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f1e378]:
+              - link "Our Services" [ref=f1e379] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f1e380]:
+              - link "Chocolates & Confectionery" [ref=f1e381] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f1e382]:
+              - link "Coffee & Beverages" [ref=f1e383] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f1e384]:
+              - link "Food & Cooking" [ref=f1e385] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f1e386]:
+              - link "Snacks & Chewing Gum" [ref=f1e387] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f1e388]:
+              - link "Natural Food Products" [ref=f1e389] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f1e390]:
+          - heading "Partnerships & Legal" [level=4] [ref=f1e391]
+          - list [ref=f1e392]:
+            - listitem [ref=f1e393]:
+              - link "Import & Export" [ref=f1e394] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f1e395]:
+              - link "Distribution Enquiry" [ref=f1e396] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f1e397]:
+              - link "Supply Chain" [ref=f1e398] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f1e399]:
+              - link "Become a Supplier" [ref=f1e400] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f1e401]:
+              - link "Brand Enquiry" [ref=f1e402] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f1e403]:
+              - link "Privacy Policy" [ref=f1e404] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e405]:
+              - link "Terms of Use" [ref=f1e406] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e407]:
+              - link "Cookie Policy" [ref=f1e408] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f1e409]:
+              - link "Accessibility" [ref=f1e410] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f1e411]:
+        - generic [ref=f1e412]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f1e413]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

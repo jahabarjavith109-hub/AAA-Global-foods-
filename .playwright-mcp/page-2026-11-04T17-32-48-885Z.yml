@@ -1,0 +1,103 @@
+- generic [active] [ref=f50e1]:
+  - navigation "Primary" [ref=f50e2]:
+    - link "AAA Global Foods home" [ref=f50e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f50e4]:
+        - strong [ref=f50e5]: AAA Global Foods
+        - generic [ref=f50e6]: Importer · Distributor · SG
+    - list [ref=f50e7]:
+      - link "Home" [ref=f50e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f50e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f50e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Services" [ref=f50e11] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f50e12] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f50e13]:
+      - button "Search (coming soon)" [ref=f50e14] [cursor=pointer]:
+        - generic [ref=f50e18]: ⌘K
+      - link "WhatsApp" [ref=f50e19] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f50e22]:
+    - generic [ref=f50e24]:
+      - heading "404" [level=1] [ref=f50e25]
+      - heading "This page could not be found." [level=2] [ref=f50e27]
+  - contentinfo [ref=f50e28]:
+    - generic [ref=f50e29]:
+      - generic [ref=f50e30]:
+        - generic [ref=f50e31]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f50e32] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f50e33]:
+              - strong [ref=f50e34]: AAA Global Foods
+              - generic [ref=f50e35]: Importer · Distributor · SG
+          - paragraph [ref=f50e36]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f50e37]:
+          - heading "Company & Resources" [level=4] [ref=f50e38]
+          - list [ref=f50e39]:
+            - listitem [ref=f50e40]:
+              - link "About Us" [ref=f50e41] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f50e42]:
+              - link "Our Brands" [ref=f50e43] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f50e44]:
+              - link "The Catalogue" [ref=f50e45] [cursor=pointer]:
+                - /url: /our-brands#catalogue
+            - listitem [ref=f50e46]:
+              - link "Digital Showroom" [ref=f50e47] [cursor=pointer]:
+                - /url: /our-brands#showroom
+            - listitem [ref=f50e48]:
+              - link "Our Services" [ref=f50e49] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f50e50]:
+              - link "Chocolates & Confectionery" [ref=f50e51] [cursor=pointer]:
+                - /url: /our-brands#confectionery
+            - listitem [ref=f50e52]:
+              - link "Coffee & Beverages" [ref=f50e53] [cursor=pointer]:
+                - /url: /our-brands#coffee
+            - listitem [ref=f50e54]:
+              - link "Food & Cooking" [ref=f50e55] [cursor=pointer]:
+                - /url: /our-brands#food
+            - listitem [ref=f50e56]:
+              - link "Snacks & Chewing Gum" [ref=f50e57] [cursor=pointer]:
+                - /url: /our-brands#snacks
+            - listitem [ref=f50e58]:
+              - link "Natural Food Products" [ref=f50e59] [cursor=pointer]:
+                - /url: /our-brands#natural
+        - generic [ref=f50e60]:
+          - heading "Partnerships & Legal" [level=4] [ref=f50e61]
+          - list [ref=f50e62]:
+            - listitem [ref=f50e63]:
+              - link "Import & Export" [ref=f50e64] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f50e65]:
+              - link "Distribution Enquiry" [ref=f50e66] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f50e67]:
+              - link "Supply Chain" [ref=f50e68] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f50e69]:
+              - link "Become a Supplier" [ref=f50e70] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f50e71]:
+              - link "Brand Enquiry" [ref=f50e72] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f50e73]:
+              - link "Privacy Policy" [ref=f50e74] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f50e75]:
+              - link "Terms of Use" [ref=f50e76] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f50e77]:
+              - link "Cookie Policy" [ref=f50e78] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f50e79]:
+              - link "Accessibility" [ref=f50e80] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f50e81]:
+        - generic [ref=f50e82]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f50e83]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

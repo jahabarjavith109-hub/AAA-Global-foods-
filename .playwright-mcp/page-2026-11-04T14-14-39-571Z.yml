@@ -1,0 +1,228 @@
+- generic [active] [ref=f23e1]:
+  - navigation "Primary" [ref=f23e2]:
+    - link "AAA Global Foods home" [ref=f23e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f23e4]:
+        - strong [ref=f23e5]: AAA Global Foods
+        - generic [ref=f23e6]: Importer · Distributor · SG
+    - list [ref=f23e7]:
+      - link "Home" [ref=f23e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f23e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f23e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f23e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f23e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f23e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f23e14]:
+      - button "Search (coming soon)" [ref=f23e15] [cursor=pointer]:
+        - generic [ref=f23e19]: ⌘K
+      - link "WhatsApp" [ref=f23e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f23e23]:
+    - generic [ref=f23e24]:
+      - navigation "Breadcrumb" [ref=f23e25]:
+        - generic [ref=f23e26]:
+          - link "Home" [ref=f23e27] [cursor=pointer]:
+            - /url: /
+          - link "Products" [ref=f23e30] [cursor=pointer]:
+            - /url: /our-products
+          - link "KitKat" [ref=f23e33] [cursor=pointer]:
+            - /url: /our-products?brand=kitkat
+          - link "Chocolates & Confectionery" [ref=f23e36] [cursor=pointer]:
+            - /url: /our-products?group=confectionery
+          - generic [ref=f23e39]: KitKat — Chocolate Wafer Bars
+      - region [ref=f23e40]:
+        - generic [ref=f23e42]:
+          - generic [ref=f23e44]:
+            - img "KitKat — Chocolate Wafer Bars" [ref=f23e45]
+            - generic [ref=f23e46]: Distributed
+          - generic [ref=f23e48]:
+            - list "Product tags" [ref=f23e49]:
+              - link "KitKat" [ref=f23e50] [cursor=pointer]:
+                - /url: /our-products?brand=kitkat
+              - link "Chocolates & Confectionery" [ref=f23e51] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+              - generic [ref=f23e52]: Chocolates & Confectionery
+            - heading "KitKat — Chocolate Wafer Bars" [level=1] [ref=f23e53]
+            - paragraph [ref=f23e54]: KitKat chocolate wafer bars — crisp wafer layers coated in milk chocolate. One of the world’s most recognised confectionery lines, distributed in Singapore and export markets.
+            - list "Quick specifications" [ref=f23e55]:
+              - term [ref=f23e56]: Pack Sizes
+              - definition [ref=f23e57]: 2-finger · 4-finger · share bags
+              - term [ref=f23e58]: Certifications
+              - definition [ref=f23e59]: Manufacturer-certified, Gluten-free variants available
+            - generic [ref=f23e60]:
+              - link "Enquire on WhatsApp" [ref=f23e61] [cursor=pointer]:
+                - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20KitKat%20%E2%80%94%20Chocolate%20Wafer%20Bars%20(Chocolates%20%26%20Confectionery).
+              - link "Request Spec Sheet" [ref=f23e63] [cursor=pointer]:
+                - /url: /contact-us?product=kitkat-original
+      - region [ref=f23e66]:
+        - generic [ref=f23e67]:
+          - generic [ref=f23e68]:
+            - heading "Specifications" [level=2] [ref=f23e69]
+            - paragraph [ref=f23e70]: Technical details for procurement, quality, and regulatory teams. "Available on request" = contact us for current data.
+          - generic [ref=f23e71]:
+            - article [ref=f23e72]:
+              - heading "Physical & Packaging" [level=3] [ref=f23e74]
+              - list [ref=f23e75]:
+                - generic [ref=f23e76]:
+                  - term [ref=f23e77]: Pack Sizes
+                  - definition [ref=f23e78]: 2-finger · 4-finger · share bags
+                - generic [ref=f23e79]:
+                  - term [ref=f23e80]: Shelf Life
+                  - definition [ref=f23e81]: Available on request
+                - generic [ref=f23e82]:
+                  - term [ref=f23e83]: Storage Conditions
+                  - definition [ref=f23e84]: Cool, dry place away from direct sunlight
+                - generic [ref=f23e85]:
+                  - term [ref=f23e86]: Origin
+                  - definition [ref=f23e87]: Available on request
+                - generic [ref=f23e88]:
+                  - term [ref=f23e89]: Manufacturer
+                  - definition [ref=f23e90]: Available on request
+            - article [ref=f23e91]:
+              - heading "Compliance & Quality" [level=3] [ref=f23e93]
+              - list [ref=f23e94]:
+                - generic [ref=f23e95]:
+                  - term [ref=f23e96]: Certifications
+                  - definition [ref=f23e97]:
+                    - generic [ref=f23e98]: Manufacturer-certified
+                    - generic [ref=f23e99]: Gluten-free variants available
+                - generic [ref=f23e100]:
+                  - term [ref=f23e101]: Processing
+                  - definition [ref=f23e102]: Per manufacturer specification
+                - generic [ref=f23e103]:
+                  - term [ref=f23e104]: Allergens
+                  - definition [ref=f23e105]: Available on request
+                - generic [ref=f23e106]:
+                  - term [ref=f23e107]: Nutritional Info
+                  - definition [ref=f23e108]: Available on request
+                - generic [ref=f23e109]:
+                  - term [ref=f23e110]: Regulatory Docs
+                  - definition [ref=f23e111]: Available on request (CoA, spec sheet, Halal cert, etc.)
+          - link "Request Full Technical Data Sheet" [ref=f23e113] [cursor=pointer]:
+            - /url: /contact-us?product=kitkat-original&type=spec-sheet
+      - region [ref=f23e116]:
+        - generic [ref=f23e117]:
+          - heading "Related Products" [level=2] [ref=f23e119]
+          - list [ref=f23e120]:
+            - article [ref=f23e121]:
+              - link "Distributed Product tags Snickers — Chocolate Bars Chocolate bars with nougat, caramel and peanuts." [ref=f23e122] [cursor=pointer]:
+                - /url: /our-products/snickers-original
+                - generic [ref=f23e123]: Distributed
+                - generic [ref=f23e126]:
+                  - list "Product tags" [ref=f23e127]:
+                    - generic [ref=f23e128]: Snickers
+                    - generic [ref=f23e129]: Chocolates & Confectionery
+                  - heading "Snickers — Chocolate Bars" [level=3] [ref=f23e130]
+                  - paragraph [ref=f23e131]: Chocolate bars with nougat, caramel and peanuts.
+            - article [ref=f23e132]:
+              - link "Distributed Product tags Bounty — Coconut Chocolate Bars Coconut chocolate bars, milk and dark." [ref=f23e133] [cursor=pointer]:
+                - /url: /our-products/bounty-milk
+                - generic [ref=f23e134]: Distributed
+                - generic [ref=f23e137]:
+                  - list "Product tags" [ref=f23e138]:
+                    - generic [ref=f23e139]: Bounty
+                    - generic [ref=f23e140]: Chocolates & Confectionery
+                  - heading "Bounty — Coconut Chocolate Bars" [level=3] [ref=f23e141]
+                  - paragraph [ref=f23e142]: Coconut chocolate bars, milk and dark.
+            - article [ref=f23e143]:
+              - link "Distributed Product tags Toblerone — Swiss Chocolate Bars Swiss chocolate bars with honey-almond nougat." [ref=f23e144] [cursor=pointer]:
+                - /url: /our-products/toblerone-milk
+                - generic [ref=f23e145]: Distributed
+                - generic [ref=f23e148]:
+                  - list "Product tags" [ref=f23e149]:
+                    - generic [ref=f23e150]: Toblerone
+                    - generic [ref=f23e151]: Chocolates & Confectionery
+                  - heading "Toblerone — Swiss Chocolate Bars" [level=3] [ref=f23e152]
+                  - paragraph [ref=f23e153]: Swiss chocolate bars with honey-almond nougat.
+      - generic [ref=f23e155]:
+        - heading "Ready to order or need specs?" [level=2] [ref=f23e156]
+        - paragraph [ref=f23e157]: Pack sizes, shelf life, certifications, nutritional data — available on request. One message gets you the full technical data sheet.
+        - generic [ref=f23e158]:
+          - link "Chat on WhatsApp" [ref=f23e159] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20KitKat%20%E2%80%94%20Chocolate%20Wafer%20Bars%20(Chocolates%20%26%20Confectionery).
+          - link "Request Spec Sheet" [ref=f23e160] [cursor=pointer]:
+            - /url: /contact-us?product=kitkat-original
+  - contentinfo [ref=f23e163]:
+    - generic [ref=f23e164]:
+      - generic [ref=f23e165]:
+        - generic [ref=f23e166]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f23e167] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f23e168]:
+              - strong [ref=f23e169]: AAA Global Foods
+              - generic [ref=f23e170]: Importer · Distributor · SG
+          - paragraph [ref=f23e171]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f23e172]:
+          - heading "Company & Resources" [level=4] [ref=f23e173]
+          - list [ref=f23e174]:
+            - listitem [ref=f23e175]:
+              - link "About Us" [ref=f23e176] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f23e177]:
+              - link "Our Brands" [ref=f23e178] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f23e179]:
+              - link "Catalogue" [ref=f23e180] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f23e181]:
+              - link "Our Services" [ref=f23e182] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f23e183]:
+              - link "Chocolates & Confectionery" [ref=f23e184] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f23e185]:
+              - link "Coffee & Beverages" [ref=f23e186] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f23e187]:
+              - link "Food & Cooking" [ref=f23e188] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f23e189]:
+              - link "Snacks & Chewing Gum" [ref=f23e190] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f23e191]:
+              - link "Natural Food Products" [ref=f23e192] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f23e193]:
+          - heading "Partnerships & Legal" [level=4] [ref=f23e194]
+          - list [ref=f23e195]:
+            - listitem [ref=f23e196]:
+              - link "Import & Export" [ref=f23e197] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f23e198]:
+              - link "Distribution Enquiry" [ref=f23e199] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f23e200]:
+              - link "Supply Chain" [ref=f23e201] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f23e202]:
+              - link "Become a Supplier" [ref=f23e203] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f23e204]:
+              - link "Brand Enquiry" [ref=f23e205] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f23e206]:
+              - link "Privacy Policy" [ref=f23e207] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f23e208]:
+              - link "Terms of Use" [ref=f23e209] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f23e210]:
+              - link "Cookie Policy" [ref=f23e211] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f23e212]:
+              - link "Accessibility" [ref=f23e213] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f23e214]:
+        - generic [ref=f23e215]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f23e216]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f23e217]:
+    - generic [ref=f23e222]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f23e223] [cursor=pointer]
+  - alert [ref=f23e227]

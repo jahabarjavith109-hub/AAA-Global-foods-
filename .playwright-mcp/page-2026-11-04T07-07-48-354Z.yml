@@ -1,0 +1,242 @@
+- generic [active] [ref=f15e1]:
+  - navigation "Primary" [ref=f15e2]:
+    - link "AAA Global Foods home" [ref=f15e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f15e4]:
+        - strong [ref=f15e5]: AAA Global Foods
+        - generic [ref=f15e6]: Importer · Distributor · SG
+    - list [ref=f15e7]:
+      - link "Home" [ref=f15e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f15e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f15e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f15e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f15e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f15e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f15e14]:
+      - button "Search (coming soon)" [ref=f15e15] [cursor=pointer]:
+        - generic [ref=f15e19]: ⌘K
+      - link "WhatsApp" [ref=f15e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f15e23]:
+    - generic [ref=f15e733]:
+      - navigation "Breadcrumb" [ref=f15e734]:
+        - generic [ref=f15e735]:
+          - link "Home" [ref=f15e736] [cursor=pointer]:
+            - /url: /
+          - link "Products" [ref=f15e739] [cursor=pointer]:
+            - /url: /our-products
+          - link "AAA Foods" [ref=f15e742] [cursor=pointer]:
+            - /url: /our-products?brand=aaa-foods
+          - link "Hummus" [ref=f15e745] [cursor=pointer]:
+            - /url: /our-products?family=hummus
+          - generic [ref=f15e748]: Beetroot Hummus
+      - region [ref=f15e749]:
+        - generic [ref=f15e751]:
+          - generic [ref=f15e753]:
+            - img "Beetroot Hummus" [ref=f15e754]
+            - generic [ref=f15e755]: AAA Foods
+          - generic [ref=f15e757]:
+            - list "Product tags" [ref=f15e758]:
+              - link "AAA Foods" [ref=f15e759] [cursor=pointer]:
+                - /url: /our-products?brand=aaa-foods
+              - link "Hummus" [ref=f15e760] [cursor=pointer]:
+                - /url: /our-products?family=hummus
+              - generic [ref=f15e761]: Hummus
+            - heading "Beetroot Hummus" [level=1] [ref=f15e762]
+            - paragraph [ref=f15e763]: Our beetroot hummus is a visually striking, flavourful, and nutritious dip that adds a vibrant twist to the classic hummus recipe. Its rich colour, smooth texture, and delightful combination of flavours make it a standout on any table. Freshontec processed.
+            - list "Quick specifications" [ref=f15e764]:
+              - term [ref=f15e765]: Origin
+              - definition [ref=f15e766]: India
+              - term [ref=f15e767]: Manufacturer
+              - definition [ref=f15e768]: AAA Global Foods Pte. Ltd.
+              - term [ref=f15e769]: Certifications
+              - definition [ref=f15e770]: Halal, HACCP, ISO 22000, Vegan
+            - generic [ref=f15e771]:
+              - link "Enquire on WhatsApp" [ref=f15e772] [cursor=pointer]:
+                - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Beetroot%20Hummus%20(Hummus).
+              - link "Request Spec Sheet" [ref=f15e774] [cursor=pointer]:
+                - /url: /contact-us?product=beetroot-hummus
+      - region [ref=f15e777]:
+        - generic [ref=f15e778]:
+          - generic [ref=f15e779]:
+            - heading "Specifications" [level=2] [ref=f15e780]
+            - paragraph [ref=f15e781]: Technical details for procurement, quality, and regulatory teams. "Available on request" = contact us for current data.
+          - generic [ref=f15e782]:
+            - article [ref=f15e783]:
+              - heading "Physical & Packaging" [level=3] [ref=f15e785]
+              - list [ref=f15e786]:
+                - generic [ref=f15e787]:
+                  - term [ref=f15e788]: Pack Sizes
+                  - definition [ref=f15e789]: Available on request
+                - generic [ref=f15e790]:
+                  - term [ref=f15e791]: Shelf Life
+                  - definition [ref=f15e792]: Available on request
+                - generic [ref=f15e793]:
+                  - term [ref=f15e794]: Storage Conditions
+                  - definition [ref=f15e795]: Available on request
+                - generic [ref=f15e796]:
+                  - term [ref=f15e797]: Origin
+                  - definition [ref=f15e798]: India
+                - generic [ref=f15e799]:
+                  - term [ref=f15e800]: Manufacturer
+                  - definition [ref=f15e801]: AAA Global Foods Pte. Ltd.
+            - article [ref=f15e802]:
+              - heading "Compliance & Quality" [level=3] [ref=f15e804]
+              - list [ref=f15e805]:
+                - generic [ref=f15e806]:
+                  - term [ref=f15e807]: Certifications
+                  - definition [ref=f15e808]:
+                    - generic [ref=f15e809]: Halal
+                    - generic [ref=f15e810]: HACCP
+                    - generic [ref=f15e811]: ISO 22000
+                    - generic [ref=f15e812]: Vegan
+                - generic [ref=f15e813]:
+                  - term [ref=f15e814]: Processing
+                  - definition [ref=f15e815]: Freshontec (no heat, no preservatives)
+                - generic [ref=f15e816]:
+                  - term [ref=f15e817]: Allergens
+                  - definition [ref=f15e818]: Available on request
+                - generic [ref=f15e819]:
+                  - term [ref=f15e820]: Nutritional Info
+                  - definition [ref=f15e821]: Available on request
+                - generic [ref=f15e822]:
+                  - term [ref=f15e823]: Regulatory Docs
+                  - definition [ref=f15e824]: Available on request (CoA, spec sheet, Halal cert, etc.)
+          - link "Request Full Technical Data Sheet" [ref=f15e826] [cursor=pointer]:
+            - /url: /contact-us?product=beetroot-hummus&type=spec-sheet
+      - region [ref=f15e829]:
+        - generic [ref=f15e830]:
+          - heading "Related Products" [level=2] [ref=f15e832]
+          - list [ref=f15e833]:
+            - article [ref=f15e834]:
+              - link "AAA Foods Product tags Hummus Base Classic chickpea hummus base — versatile foundation for flavours and toppings." [ref=f15e835] [cursor=pointer]:
+                - /url: /our-products/hummus-base
+                - generic [ref=f15e836]: AAA Foods
+                - generic [ref=f15e839]:
+                  - list "Product tags" [ref=f15e840]:
+                    - generic [ref=f15e841]: AAA Foods
+                    - generic [ref=f15e842]: Hummus
+                  - heading "Hummus Base" [level=3] [ref=f15e843]
+                  - paragraph [ref=f15e844]: Classic chickpea hummus base — versatile foundation for flavours and toppings.
+            - article [ref=f15e845]:
+              - link "AAA Foods Product tags Roasted Salsa Hummus Smoky roasted salsa hummus — tomatoes, peppers, onions, spices." [ref=f15e846] [cursor=pointer]:
+                - /url: /our-products/roasted-salsa-hummus
+                - generic [ref=f15e847]: AAA Foods
+                - generic [ref=f15e850]:
+                  - list "Product tags" [ref=f15e851]:
+                    - generic [ref=f15e852]: AAA Foods
+                    - generic [ref=f15e853]: Hummus
+                  - heading "Roasted Salsa Hummus" [level=3] [ref=f15e854]
+                  - paragraph [ref=f15e855]: Smoky roasted salsa hummus — tomatoes, peppers, onions, spices.
+            - article [ref=f15e856]:
+              - link "AAA Foods Product tags Pesto Hummus Basil pesto hummus — Italian-Mediterranean fusion with pine nuts and parmesan." [ref=f15e857] [cursor=pointer]:
+                - /url: /our-products/pesto-hummus
+                - generic [ref=f15e858]: AAA Foods
+                - generic [ref=f15e861]:
+                  - list "Product tags" [ref=f15e862]:
+                    - generic [ref=f15e863]: AAA Foods
+                    - generic [ref=f15e864]: Hummus
+                  - heading "Pesto Hummus" [level=3] [ref=f15e865]
+                  - paragraph [ref=f15e866]: Basil pesto hummus — Italian-Mediterranean fusion with pine nuts and parmesan.
+            - article [ref=f15e867]:
+              - link "AAA Foods Product tags Mint Hummus Cool, refreshing mint hummus — bright and herbaceous." [ref=f15e868] [cursor=pointer]:
+                - /url: /our-products/mint-hummus
+                - generic [ref=f15e869]: AAA Foods
+                - generic [ref=f15e872]:
+                  - list "Product tags" [ref=f15e873]:
+                    - generic [ref=f15e874]: AAA Foods
+                    - generic [ref=f15e875]: Hummus
+                  - heading "Mint Hummus" [level=3] [ref=f15e876]
+                  - paragraph [ref=f15e877]: Cool, refreshing mint hummus — bright and herbaceous.
+      - generic [ref=f15e879]:
+        - heading "Ready to order or need specs?" [level=2] [ref=f15e880]
+        - paragraph [ref=f15e881]: Pack sizes, shelf life, certifications, nutritional data — available on request. One message gets you the full technical data sheet.
+        - generic [ref=f15e882]:
+          - link "Chat on WhatsApp" [ref=f15e883] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20Beetroot%20Hummus%20(Hummus).
+          - link "Request Spec Sheet" [ref=f15e884] [cursor=pointer]:
+            - /url: /contact-us?product=beetroot-hummus
+  - contentinfo [ref=f15e668]:
+    - generic [ref=f15e669]:
+      - generic [ref=f15e670]:
+        - generic [ref=f15e671]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f15e672] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f15e673]:
+              - strong [ref=f15e674]: AAA Global Foods
+              - generic [ref=f15e675]: Importer · Distributor · SG
+          - paragraph [ref=f15e676]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f15e677]:
+          - heading "Company & Resources" [level=4] [ref=f15e678]
+          - list [ref=f15e679]:
+            - listitem [ref=f15e680]:
+              - link "About Us" [ref=f15e681] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f15e682]:
+              - link "Our Brands" [ref=f15e683] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f15e684]:
+              - link "Our Products" [ref=f15e685] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f15e686]:
+              - link "Our Services" [ref=f15e687] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f15e688]:
+              - link "Product Catalogue" [ref=f15e689] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f15e690]:
+              - link "Technical Data Sheets" [ref=f15e691] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f15e692]:
+              - link "Certifications" [ref=f15e693] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f15e694]:
+              - link "Freshontec Technology" [ref=f15e695] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f15e696]:
+              - link "FAQ" [ref=f15e697] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f15e698]:
+          - heading "Partnerships & Legal" [level=4] [ref=f15e699]
+          - list [ref=f15e700]:
+            - listitem [ref=f15e701]:
+              - link "Become a Supplier" [ref=f15e702] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f15e703]:
+              - link "Distribution Enquiry" [ref=f15e704] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f15e705]:
+              - link "Private Label" [ref=f15e706] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f15e707]:
+              - link "Food Service" [ref=f15e708] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f15e709]:
+              - link "Retail Listing" [ref=f15e710] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f15e711]:
+              - link "Privacy Policy" [ref=f15e712] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f15e713]:
+              - link "Terms of Use" [ref=f15e714] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f15e715]:
+              - link "Cookie Policy" [ref=f15e716] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f15e717]:
+              - link "Accessibility" [ref=f15e718] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f15e719]:
+        - generic [ref=f15e720]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f15e721]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f15e722]:
+    - generic [ref=f15e727]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f15e728] [cursor=pointer]
+  - alert [ref=f15e732]: Beetroot Hummus | AAA Global Foods

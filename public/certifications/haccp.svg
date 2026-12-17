@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="HACCP certification">
+  <rect width="200" height="200" rx="24" fill="#0E4C8A"/>
+  <path d="M100 34 L152 54 V98 C152 128 128 150 100 162 C72 150 48 128 48 98 V54 Z" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M78 96 l16 16 l30 -34" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" letter-spacing="2">HACCP</text>
+</svg>

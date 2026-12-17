@@ -1,0 +1,400 @@
+- generic [active] [ref=f29e1]:
+  - navigation "Primary" [ref=f29e2]:
+    - link "AAA Global Foods home" [ref=f29e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f29e4]:
+        - strong [ref=f29e5]: AAA Global Foods
+        - generic [ref=f29e6]: Importer · Distributor · SG
+    - list [ref=f29e7]:
+      - link "Home" [ref=f29e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f29e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f29e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f29e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f29e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f29e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f29e14]:
+      - button "Search (coming soon)" [ref=f29e15] [cursor=pointer]:
+        - generic [ref=f29e19]: ⌘K
+      - link "WhatsApp" [ref=f29e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f29e23]:
+    - generic [ref=f29e24]:
+      - generic [ref=f29e27]:
+        - generic [ref=f29e28]: Our Catalogue
+        - heading "20 lines. Five categories. Zero compromise." [level=1] [ref=f29e30]: 20 lines.Five categories.Zero compromise.
+        - paragraph [ref=f29e31]: Every line we deal in â€” chocolate, coffee, culinary, snacks, gum and natural food â€” from NestlÃ©, Mars, Mondelez, PepsiCo and Bragg. Import, export, and wholesale distribution across Singapore and export markets.
+      - region [ref=f29e32]:
+        - generic [ref=f29e34]:
+          - complementary "Catalogue filters" [ref=f29e35]:
+            - group [ref=f29e36]:
+              - generic "Category" [ref=f29e37] [cursor=pointer]
+              - generic [ref=f29e44]:
+                - button "All categories (20)" [ref=f29e45] [cursor=pointer]
+                - button "Chocolates & Confectionery (4)" [ref=f29e46] [cursor=pointer]
+                - button "Coffee, Beverages & Drink Mixes (9)" [ref=f29e47] [cursor=pointer]
+                - button "Food & Cooking Products (2)" [ref=f29e48] [cursor=pointer]
+                - button "Snacks & Chewing Gum (4)" [ref=f29e49] [cursor=pointer]
+                - button "Natural Food Products (1)" [ref=f29e50] [cursor=pointer]
+            - group [ref=f29e51]:
+              - generic "Brand" [ref=f29e52] [cursor=pointer]
+              - generic [ref=f29e60]:
+                - button "All brands" [ref=f29e61] [cursor=pointer]
+                - button "KitKat (1)" [ref=f29e62] [cursor=pointer]
+                - button "Snickers (1)" [ref=f29e64] [cursor=pointer]
+                - button "Bounty (1)" [ref=f29e66] [cursor=pointer]
+                - button "Toblerone (1)" [ref=f29e68] [cursor=pointer]
+                - button "Nescafé (6)" [ref=f29e70] [cursor=pointer]
+                - button "Milo (2)" [ref=f29e72] [cursor=pointer]
+                - button "Coffee-mate (1)" [ref=f29e74] [cursor=pointer]
+                - button "Maggi (1)" [ref=f29e76] [cursor=pointer]
+                - button "Quaker Oats (1)" [ref=f29e78] [cursor=pointer]
+                - button "Pringles (1)" [ref=f29e80] [cursor=pointer]
+                - button "5 Gum (1)" [ref=f29e82] [cursor=pointer]
+                - button "Orbit (1)" [ref=f29e84] [cursor=pointer]
+                - button "Extra (1)" [ref=f29e86] [cursor=pointer]
+                - button "Bragg Apple Cider Vinegar (1)" [ref=f29e88] [cursor=pointer]
+            - button "Clear all filters" [ref=f29e90] [cursor=pointer]
+          - generic [ref=f29e94]:
+            - generic [ref=f29e95]:
+              - heading "20 Products" [level=2] [ref=f29e96]
+              - generic [ref=f29e97]: 20 results
+            - list "Products" [ref=f29e101]:
+              - article [ref=f29e102]:
+                - link "KitKat — Chocolate Wafer Bars Distributed KitKat Chocolates & Confectionery KitKat — Chocolate Wafer Bars Chocolate wafer bars. Multi-format, retail and food service. View details" [ref=f29e103] [cursor=pointer]:
+                  - /url: /our-products/kitkat-original
+                  - generic [ref=f29e104]:
+                    - img "KitKat — Chocolate Wafer Bars" [ref=f29e105]
+                    - generic [ref=f29e106]: Distributed
+                  - generic [ref=f29e107]:
+                    - generic [ref=f29e108]:
+                      - img "KitKat" [ref=f29e109]
+                      - generic [ref=f29e110]: Chocolates & Confectionery
+                    - heading "KitKat — Chocolate Wafer Bars" [level=3] [ref=f29e111]
+                    - paragraph [ref=f29e112]: Chocolate wafer bars. Multi-format, retail and food service.
+                    - generic [ref=f29e113]: View details
+              - article [ref=f29e116]:
+                - link "Snickers — Chocolate Bars Distributed Snickers Chocolates & Confectionery Snickers — Chocolate Bars Chocolate bars with nougat, caramel and peanuts. View details" [ref=f29e117] [cursor=pointer]:
+                  - /url: /our-products/snickers-original
+                  - generic [ref=f29e118]:
+                    - img "Snickers — Chocolate Bars" [ref=f29e119]
+                    - generic [ref=f29e120]: Distributed
+                  - generic [ref=f29e121]:
+                    - generic [ref=f29e122]:
+                      - img "Snickers" [ref=f29e123]
+                      - generic [ref=f29e124]: Chocolates & Confectionery
+                    - heading "Snickers — Chocolate Bars" [level=3] [ref=f29e125]
+                    - paragraph [ref=f29e126]: Chocolate bars with nougat, caramel and peanuts.
+                    - generic [ref=f29e127]: View details
+              - article [ref=f29e130]:
+                - link "Bounty — Coconut Chocolate Bars Distributed Bounty Chocolates & Confectionery Bounty — Coconut Chocolate Bars Coconut chocolate bars, milk and dark. View details" [ref=f29e131] [cursor=pointer]:
+                  - /url: /our-products/bounty-milk
+                  - generic [ref=f29e132]:
+                    - img "Bounty — Coconut Chocolate Bars" [ref=f29e133]
+                    - generic [ref=f29e134]: Distributed
+                  - generic [ref=f29e135]:
+                    - generic [ref=f29e136]:
+                      - img "Bounty" [ref=f29e137]
+                      - generic [ref=f29e138]: Chocolates & Confectionery
+                    - heading "Bounty — Coconut Chocolate Bars" [level=3] [ref=f29e139]
+                    - paragraph [ref=f29e140]: Coconut chocolate bars, milk and dark.
+                    - generic [ref=f29e141]: View details
+              - article [ref=f29e144]:
+                - link "Toblerone — Swiss Chocolate Bars Distributed Toblerone Chocolates & Confectionery Toblerone — Swiss Chocolate Bars Swiss chocolate bars with honey-almond nougat. View details" [ref=f29e145] [cursor=pointer]:
+                  - /url: /our-products/toblerone-milk
+                  - generic [ref=f29e146]:
+                    - img "Toblerone — Swiss Chocolate Bars" [ref=f29e147]
+                    - generic [ref=f29e148]: Distributed
+                  - generic [ref=f29e149]:
+                    - generic [ref=f29e150]:
+                      - img "Toblerone" [ref=f29e151]
+                      - generic [ref=f29e152]: Chocolates & Confectionery
+                    - heading "Toblerone — Swiss Chocolate Bars" [level=3] [ref=f29e153]
+                    - paragraph [ref=f29e154]: Swiss chocolate bars with honey-almond nougat.
+                    - generic [ref=f29e155]: View details
+              - article [ref=f29e158]:
+                - link "Nescafé Classic — Instant Coffee Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé Classic — Instant Coffee Classic instant coffee. Jars, sachets, food service. View details" [ref=f29e159] [cursor=pointer]:
+                  - /url: /our-products/nescafe-classic
+                  - generic [ref=f29e160]:
+                    - img "Nescafé Classic — Instant Coffee" [ref=f29e161]
+                    - generic [ref=f29e162]: Distributed
+                  - generic [ref=f29e163]:
+                    - generic [ref=f29e164]:
+                      - img "Nescafé" [ref=f29e165]
+                      - generic [ref=f29e166]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé Classic — Instant Coffee" [level=3] [ref=f29e167]
+                    - paragraph [ref=f29e168]: Classic instant coffee. Jars, sachets, food service.
+                    - generic [ref=f29e169]: View details
+              - article [ref=f29e172]:
+                - link "Nescafé Original — Instant Coffee Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé Original — Instant Coffee Smooth, everyday instant coffee. View details" [ref=f29e173] [cursor=pointer]:
+                  - /url: /our-products/nescafe-original
+                  - generic [ref=f29e174]:
+                    - img "Nescafé Original — Instant Coffee" [ref=f29e175]
+                    - generic [ref=f29e176]: Distributed
+                  - generic [ref=f29e177]:
+                    - generic [ref=f29e178]:
+                      - img "Nescafé" [ref=f29e179]
+                      - generic [ref=f29e180]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé Original — Instant Coffee" [level=3] [ref=f29e181]
+                    - paragraph [ref=f29e182]: Smooth, everyday instant coffee.
+                    - generic [ref=f29e183]: View details
+              - article [ref=f29e186]:
+                - link "Nescafé Matinal — Instant Coffee Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé Matinal — Instant Coffee Brazilian-style breakfast instant coffee. View details" [ref=f29e187] [cursor=pointer]:
+                  - /url: /our-products/nescafe-matinal
+                  - generic [ref=f29e188]:
+                    - img "Nescafé Matinal — Instant Coffee" [ref=f29e189]
+                    - generic [ref=f29e190]: Distributed
+                  - generic [ref=f29e191]:
+                    - generic [ref=f29e192]:
+                      - img "Nescafé" [ref=f29e193]
+                      - generic [ref=f29e194]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé Matinal — Instant Coffee" [level=3] [ref=f29e195]
+                    - paragraph [ref=f29e196]: Brazilian-style breakfast instant coffee.
+                    - generic [ref=f29e197]: View details
+              - article [ref=f29e200]:
+                - link "Nescafé Tradição — Instant Coffee Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé Tradição — Instant Coffee Strong dark-roast instant coffee. View details" [ref=f29e201] [cursor=pointer]:
+                  - /url: /our-products/nescafe-tradicao
+                  - generic [ref=f29e202]:
+                    - img "Nescafé Tradição — Instant Coffee" [ref=f29e203]
+                    - generic [ref=f29e204]: Distributed
+                  - generic [ref=f29e205]:
+                    - generic [ref=f29e206]:
+                      - img "Nescafé" [ref=f29e207]
+                      - generic [ref=f29e208]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé Tradição — Instant Coffee" [level=3] [ref=f29e209]
+                    - paragraph [ref=f29e210]: Strong dark-roast instant coffee.
+                    - generic [ref=f29e211]: View details
+              - article [ref=f29e214]:
+                - link "Nescafé 3-in-1 — Instant Coffee Mix Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé 3-in-1 — Instant Coffee Mix Single-serve coffee, creamer and sugar mixes. View details" [ref=f29e215] [cursor=pointer]:
+                  - /url: /our-products/nescafe-3in1
+                  - generic [ref=f29e216]:
+                    - img "Nescafé 3-in-1 — Instant Coffee Mix" [ref=f29e217]
+                    - generic [ref=f29e218]: Distributed
+                  - generic [ref=f29e219]:
+                    - generic [ref=f29e220]:
+                      - img "Nescafé" [ref=f29e221]
+                      - generic [ref=f29e222]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé 3-in-1 — Instant Coffee Mix" [level=3] [ref=f29e223]
+                    - paragraph [ref=f29e224]: Single-serve coffee, creamer and sugar mixes.
+                    - generic [ref=f29e225]: View details
+              - article [ref=f29e228]:
+                - link "Nescafé Ready-to-Drink Coffee Distributed Nescafé Coffee, Beverages & Drink Mixes Nescafé Ready-to-Drink Coffee RTD coffee in cans and bottles. View details" [ref=f29e229] [cursor=pointer]:
+                  - /url: /our-products/nescafe-rtd
+                  - generic [ref=f29e230]:
+                    - img "Nescafé Ready-to-Drink Coffee" [ref=f29e231]
+                    - generic [ref=f29e232]: Distributed
+                  - generic [ref=f29e233]:
+                    - generic [ref=f29e234]:
+                      - img "Nescafé" [ref=f29e235]
+                      - generic [ref=f29e236]: Coffee, Beverages & Drink Mixes
+                    - heading "Nescafé Ready-to-Drink Coffee" [level=3] [ref=f29e237]
+                    - paragraph [ref=f29e238]: RTD coffee in cans and bottles.
+                    - generic [ref=f29e239]: View details
+              - article [ref=f29e242]:
+                - link "Milo — Malt Beverage Distributed Milo Coffee, Beverages & Drink Mixes Milo — Malt Beverage Chocolate malt beverage powder. View details" [ref=f29e243] [cursor=pointer]:
+                  - /url: /our-products/milo-powder
+                  - generic [ref=f29e244]:
+                    - img "Milo — Malt Beverage" [ref=f29e245]
+                    - generic [ref=f29e246]: Distributed
+                  - generic [ref=f29e247]:
+                    - generic [ref=f29e248]:
+                      - img "Milo" [ref=f29e249]
+                      - generic [ref=f29e250]: Coffee, Beverages & Drink Mixes
+                    - heading "Milo — Malt Beverage" [level=3] [ref=f29e251]
+                    - paragraph [ref=f29e252]: Chocolate malt beverage powder.
+                    - generic [ref=f29e253]: View details
+              - article [ref=f29e256]:
+                - link "Milo — Ready-to-Drink Distributed Milo Coffee, Beverages & Drink Mixes Milo — Ready-to-Drink Ready-to-drink Milo in cans and cartons. View details" [ref=f29e257] [cursor=pointer]:
+                  - /url: /our-products/milo-rtd
+                  - generic [ref=f29e258]:
+                    - img "Milo — Ready-to-Drink" [ref=f29e259]
+                    - generic [ref=f29e260]: Distributed
+                  - generic [ref=f29e261]:
+                    - generic [ref=f29e262]:
+                      - img "Milo" [ref=f29e263]
+                      - generic [ref=f29e264]: Coffee, Beverages & Drink Mixes
+                    - heading "Milo — Ready-to-Drink" [level=3] [ref=f29e265]
+                    - paragraph [ref=f29e266]: Ready-to-drink Milo in cans and cartons.
+                    - generic [ref=f29e267]: View details
+              - article [ref=f29e270]:
+                - link "Coffee-Mate — Coffee Creamer Distributed Coffee-mate Coffee, Beverages & Drink Mixes Coffee-Mate — Coffee Creamer Non-dairy creamer for coffee and tea. View details" [ref=f29e271] [cursor=pointer]:
+                  - /url: /our-products/coffee-mate-original
+                  - generic [ref=f29e272]:
+                    - img "Coffee-Mate — Coffee Creamer" [ref=f29e273]
+                    - generic [ref=f29e274]: Distributed
+                  - generic [ref=f29e275]:
+                    - generic [ref=f29e276]:
+                      - img "Coffee-mate" [ref=f29e277]
+                      - generic [ref=f29e278]: Coffee, Beverages & Drink Mixes
+                    - heading "Coffee-Mate — Coffee Creamer" [level=3] [ref=f29e279]
+                    - paragraph [ref=f29e280]: Non-dairy creamer for coffee and tea.
+                    - generic [ref=f29e281]: View details
+              - article [ref=f29e284]:
+                - link "Maggi — Instant Noodles & Food Products Distributed Maggi Food & Cooking Products Maggi — Instant Noodles & Food Products Instant noodles, seasonings and recipe mixes. View details" [ref=f29e285] [cursor=pointer]:
+                  - /url: /our-products/maggi-2min-noodles
+                  - generic [ref=f29e286]:
+                    - img "Maggi — Instant Noodles & Food Products" [ref=f29e287]
+                    - generic [ref=f29e288]: Distributed
+                  - generic [ref=f29e289]:
+                    - generic [ref=f29e290]:
+                      - img "Maggi" [ref=f29e291]
+                      - generic [ref=f29e292]: Food & Cooking Products
+                    - heading "Maggi — Instant Noodles & Food Products" [level=3] [ref=f29e293]
+                    - paragraph [ref=f29e294]: Instant noodles, seasonings and recipe mixes.
+                    - generic [ref=f29e295]: View details
+              - article [ref=f29e298]:
+                - link "Quaker — Oats 500g Tins Distributed Quaker Oats Food & Cooking Products Quaker — Oats 500g Tins Whole grain oats, 500g tins. View details" [ref=f29e299] [cursor=pointer]:
+                  - /url: /our-products/quaker-oats-500g
+                  - generic [ref=f29e300]:
+                    - img "Quaker — Oats 500g Tins" [ref=f29e301]
+                    - generic [ref=f29e302]: Distributed
+                  - generic [ref=f29e303]:
+                    - generic [ref=f29e304]:
+                      - img "Quaker Oats" [ref=f29e305]
+                      - generic [ref=f29e306]: Food & Cooking Products
+                    - heading "Quaker — Oats 500g Tins" [level=3] [ref=f29e307]
+                    - paragraph [ref=f29e308]: Whole grain oats, 500g tins.
+                    - generic [ref=f29e309]: View details
+              - article [ref=f29e312]:
+                - link "Pringles — Potato Chips Distributed Pringles Snacks & Chewing Gum Pringles — Potato Chips Stackable potato chips in tubs. View details" [ref=f29e313] [cursor=pointer]:
+                  - /url: /our-products/pringles-original
+                  - generic [ref=f29e314]:
+                    - img "Pringles — Potato Chips" [ref=f29e315]
+                    - generic [ref=f29e316]: Distributed
+                  - generic [ref=f29e317]:
+                    - generic [ref=f29e318]:
+                      - img "Pringles" [ref=f29e319]
+                      - generic [ref=f29e320]: Snacks & Chewing Gum
+                    - heading "Pringles — Potato Chips" [level=3] [ref=f29e321]
+                    - paragraph [ref=f29e322]: Stackable potato chips in tubs.
+                    - generic [ref=f29e323]: View details
+              - article [ref=f29e326]:
+                - link "5 Gum — Chewing Gum Distributed 5 Gum Snacks & Chewing Gum 5 Gum — Chewing Gum Sugar-free gum with intense flavour. View details" [ref=f29e327] [cursor=pointer]:
+                  - /url: /our-products/5-gum-peppermint
+                  - generic [ref=f29e328]:
+                    - img "5 Gum — Chewing Gum" [ref=f29e329]
+                    - generic [ref=f29e330]: Distributed
+                  - generic [ref=f29e331]:
+                    - generic [ref=f29e332]:
+                      - img "5 Gum" [ref=f29e333]
+                      - generic [ref=f29e334]: Snacks & Chewing Gum
+                    - heading "5 Gum — Chewing Gum" [level=3] [ref=f29e335]
+                    - paragraph [ref=f29e336]: Sugar-free gum with intense flavour.
+                    - generic [ref=f29e337]: View details
+              - article [ref=f29e340]:
+                - link "Orbit — Chewing Gum Distributed Orbit Snacks & Chewing Gum Orbit — Chewing Gum Sugar-free gum, fresh breath range. View details" [ref=f29e341] [cursor=pointer]:
+                  - /url: /our-products/orbit-spearmint
+                  - generic [ref=f29e342]:
+                    - img "Orbit — Chewing Gum" [ref=f29e343]
+                    - generic [ref=f29e344]: Distributed
+                  - generic [ref=f29e345]:
+                    - generic [ref=f29e346]:
+                      - img "Orbit" [ref=f29e347]
+                      - generic [ref=f29e348]: Snacks & Chewing Gum
+                    - heading "Orbit — Chewing Gum" [level=3] [ref=f29e349]
+                    - paragraph [ref=f29e350]: Sugar-free gum, fresh breath range.
+                    - generic [ref=f29e351]: View details
+              - article [ref=f29e354]:
+                - link "Extra — Chewing Gum Distributed Extra Snacks & Chewing Gum Extra — Chewing Gum Long-lasting sugar-free gum. View details" [ref=f29e355] [cursor=pointer]:
+                  - /url: /our-products/extra-peppermint
+                  - generic [ref=f29e356]:
+                    - img "Extra — Chewing Gum" [ref=f29e357]
+                    - generic [ref=f29e358]: Distributed
+                  - generic [ref=f29e359]:
+                    - generic [ref=f29e360]:
+                      - img "Extra" [ref=f29e361]
+                      - generic [ref=f29e362]: Snacks & Chewing Gum
+                    - heading "Extra — Chewing Gum" [level=3] [ref=f29e363]
+                    - paragraph [ref=f29e364]: Long-lasting sugar-free gum.
+                    - generic [ref=f29e365]: View details
+              - article [ref=f29e368]:
+                - link "Bragg — Apple Cider Vinegar Distributed Bragg Apple Cider Vinegar Natural Food Products Bragg — Apple Cider Vinegar Organic raw apple cider vinegar with The Mother. View details" [ref=f29e369] [cursor=pointer]:
+                  - /url: /our-products/bragg-acv
+                  - generic [ref=f29e370]:
+                    - img "Bragg — Apple Cider Vinegar" [ref=f29e371]
+                    - generic [ref=f29e372]: Distributed
+                  - generic [ref=f29e373]:
+                    - generic [ref=f29e374]:
+                      - img "Bragg Apple Cider Vinegar" [ref=f29e375]
+                      - generic [ref=f29e376]: Natural Food Products
+                    - heading "Bragg — Apple Cider Vinegar" [level=3] [ref=f29e377]
+                    - paragraph [ref=f29e378]: Organic raw apple cider vinegar with The Mother.
+                    - generic [ref=f29e379]: View details
+  - contentinfo [ref=f29e382]:
+    - generic [ref=f29e383]:
+      - generic [ref=f29e384]:
+        - generic [ref=f29e385]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f29e386] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f29e387]:
+              - strong [ref=f29e388]: AAA Global Foods
+              - generic [ref=f29e389]: Importer · Distributor · SG
+          - paragraph [ref=f29e390]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f29e391]:
+          - heading "Company & Resources" [level=4] [ref=f29e392]
+          - list [ref=f29e393]:
+            - listitem [ref=f29e394]:
+              - link "About Us" [ref=f29e395] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f29e396]:
+              - link "Our Brands" [ref=f29e397] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f29e398]:
+              - link "Catalogue" [ref=f29e399] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f29e400]:
+              - link "Our Services" [ref=f29e401] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f29e402]:
+              - link "Chocolates & Confectionery" [ref=f29e403] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f29e404]:
+              - link "Coffee & Beverages" [ref=f29e405] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f29e406]:
+              - link "Food & Cooking" [ref=f29e407] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f29e408]:
+              - link "Snacks & Chewing Gum" [ref=f29e409] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f29e410]:
+              - link "Natural Food Products" [ref=f29e411] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f29e412]:
+          - heading "Partnerships & Legal" [level=4] [ref=f29e413]
+          - list [ref=f29e414]:
+            - listitem [ref=f29e415]:
+              - link "Import & Export" [ref=f29e416] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f29e417]:
+              - link "Distribution Enquiry" [ref=f29e418] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f29e419]:
+              - link "Supply Chain" [ref=f29e420] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f29e421]:
+              - link "Become a Supplier" [ref=f29e422] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f29e423]:
+              - link "Brand Enquiry" [ref=f29e424] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f29e425]:
+              - link "Privacy Policy" [ref=f29e426] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f29e427]:
+              - link "Terms of Use" [ref=f29e428] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f29e429]:
+              - link "Cookie Policy" [ref=f29e430] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f29e431]:
+              - link "Accessibility" [ref=f29e432] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f29e433]:
+        - generic [ref=f29e434]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f29e435]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

@@ -1,0 +1,293 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - navigation "Primary" [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: "#top"
+      - generic [ref=e6]:
+        - strong [ref=e7]: HMN Global Brands
+        - generic [aria-hidden] [ref=e8]: Singapore · Since 1999
+    - generic [ref=e9]:
+      - link "About" [ref=e10] [cursor=pointer]:
+        - /url: "#about"
+      - link "Products" [ref=e11] [cursor=pointer]:
+        - /url: "#products"
+      - link "Network" [ref=e12] [cursor=pointer]:
+        - /url: "#network"
+      - link "Contact" [ref=e13] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=e14]:
+      - button "Search or ask AI" [ref=e15] [cursor=pointer]:
+        - generic [ref=e19]: ⌘K
+      - link "WhatsApp" [ref=e20] [cursor=pointer]:
+        - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20found%20your%20website%20and%20would%20like%20to%20enquire%20about%20your%20products%20and%20distribution.
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - paragraph [ref=e27]: Established 1999 · Singapore
+        - heading "Reliable Brand Partner Since 1999" [level=1] [ref=e28]
+        - paragraph [ref=e29]:
+          - text: Importer and distributor of brand-name
+          - strong [ref=e30]: perfumes, toiletries and personal care
+          - text: — moving products from storage hubs in Singapore, the UAE and the Netherlands into ASEAN, the Middle East, West Africa and the Americas.
+        - generic [ref=e31]:
+          - link "Talk to us on WhatsApp" [ref=e32] [cursor=pointer]:
+            - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20would%20like%20to%20enquire%20about%20your%20product%20distribution.
+          - button "Ask our AI assistant" [ref=e35] [cursor=pointer]
+        - group "Suggested questions for the AI assistant" [ref=e39]:
+          - button "✦ What brands do you carry?" [ref=e40] [cursor=pointer]
+          - button "✦ Do you supply to ASEAN?" [ref=e41] [cursor=pointer]
+          - button "✦ Where are your warehouses?" [ref=e42] [cursor=pointer]
+      - img [ref=e44]:
+        - generic [ref=e53]:
+          - generic [ref=e58]:
+            - generic [ref=e68]: Rotterdam
+            - generic [ref=e75]: Jebel Ali
+            - generic [ref=e82]: Singapore
+          - generic [ref=e89]:
+            - generic [ref=e99]: Rotterdam
+            - generic [ref=e106]: Jebel Ali
+            - generic [ref=e113]: Singapore
+          - generic [ref=e120]:
+            - generic [ref=e130]: Rotterdam
+            - generic [ref=e137]: Jebel Ali
+            - generic [ref=e144]: Singapore
+    - region "Company at a glance" [ref=e173]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - generic [ref=e177]: "1999"
+          - generic [ref=e178]: Established
+        - generic [ref=e179]:
+          - generic [ref=e180]: "3"
+          - generic [ref=e181]: Storage hubs
+        - generic [ref=e182]:
+          - generic [ref=e183]: "4"
+          - generic [ref=e184]: Product categories
+        - generic [ref=e185]:
+          - generic [ref=e186]: "4"
+          - generic [ref=e187]: Regions served
+    - region "Brand portfolio" [ref=e188]:
+      - paragraph [ref=e189]: Brand-name products we move
+      - generic [ref=e190]:
+        - img "Dior" [ref=e192]
+        - img "Chanel" [ref=e194]
+        - img "YSL" [ref=e196]
+        - img "Coty" [ref=e198]
+        - img "Inter Parfums" [ref=e200]
+        - img "Armaf" [ref=e202]
+        - img "Lattafa" [ref=e204]
+        - img "Rasasi" [ref=e206]
+        - img "Al Haramain" [ref=e208]
+        - img "Afnan" [ref=e210]
+        - img "Brut" [ref=e212]
+        - img "Denim" [ref=e214]
+        - img "Revlon" [ref=e216]
+        - img "Axe" [ref=e218]
+        - img "Dove" [ref=e220]
+        - img "Rexona" [ref=e222]
+        - img "Vaseline" [ref=e224]
+        - img "Glow & Lovely" [ref=e226]
+        - img "Ponds" [ref=e228]
+        - img "Sunsilk" [ref=e230]
+        - img "Clear" [ref=e232]
+        - img "Dettol" [ref=e234]
+        - img "Veet" [ref=e236]
+        - img "Head & Shoulders" [ref=e238]
+        - img "Pantene" [ref=e240]
+        - img "Colgate" [ref=e242]
+        - img "Signal" [ref=e244]
+        - img "Closeup" [ref=e246]
+        - img "Oral-B" [ref=e248]
+        - img "Gillette" [ref=e250]
+        - img "Nivea" [ref=e252]
+        - img "Cetaphil" [ref=e254]
+        - img "Johnson & Johnson" [ref=e256]
+    - generic [ref=e290]:
+      - generic [ref=e291]:
+        - generic [ref=e292]:
+          - paragraph [ref=e293]: Welcome
+          - heading "Two decades of moving brand-name goods" [level=2] [ref=e294]
+        - generic [ref=e295]:
+          - paragraph [ref=e296]:
+            - text: HMN Global Brands began in
+            - strong [ref=e297]: 1999 in Singapore
+            - text: ", taking over a family business in brand-name cosmetics, toiletries and perfumeries as an importer and distributor —"
+            - strong [ref=e298]: perfumes and toiletries have been the heart of the business ever since
+            - text: .
+          - paragraph [ref=e299]:
+            - text: Today we supply
+            - strong [ref=e300]: Fast-Moving Consumer Goods
+            - text: to partners across developing markets in ASEAN, the Middle East, Africa and the Americas. Orders ship from storage hubs in
+            - strong [ref=e301]: Singapore, Jebel Ali and Rotterdam
+            - text: ", keeping stock close to the markets it serves."
+          - paragraph [ref=e302]: We work with business partners to build stable, long-term relationships — small-scale or large-scale, we know this business, and we plan to be your trading partner for good years to come.
+      - generic [ref=e304]:
+        - generic [ref=e310]:
+          - heading "Trusted since 1999" [level=3] [ref=e311]
+          - paragraph [ref=e312]: More than two decades in FMCG trading — a track record that new partners can verify.
+        - generic [ref=e318]:
+          - heading "Three storage hubs" [level=3] [ref=e319]
+          - paragraph [ref=e320]: Singapore, Jebel Ali (UAE) and Rotterdam (Netherlands) — stock positioned near your market.
+        - generic [ref=e328]:
+          - heading "Partner-first relationships" [level=3] [ref=e329]
+          - paragraph [ref=e330]: Stable, long-term relationships with business partners — the way trading should work.
+    - generic [ref=e332]:
+      - generic [ref=e333]:
+        - paragraph [ref=e334]: Products that
+        - separator [ref=e335]
+        - heading "We deal in" [level=2] [ref=e336]
+        - paragraph [ref=e337]: Four categories of brand-name perfumes, toiletries and personal care — moved at small or large scale into developing markets.
+      - region "Product Showroom" [ref=e338]:
+        - generic [ref=e339]:
+          - heading "Digital Showroom" [level=3] [ref=e340]
+          - paragraph [ref=e341]: Explore our premium brand collections — click to discover products
+          - tablist "Product categories" [ref=e342]:
+            - tab "All Collections" [selected] [ref=e343] [cursor=pointer]
+            - tab "Perfumes & Fragrances" [ref=e344] [cursor=pointer]
+            - tab "Toiletries & Health Care" [ref=e345] [cursor=pointer]
+            - tab "Hair & Oral Care" [ref=e346] [cursor=pointer]
+            - tab "Skin Care & Cosmetics" [ref=e347] [cursor=pointer]
+        - region "Brand collections" [ref=e348]
+    - generic [ref=e350]:
+      - generic [ref=e351]:
+        - paragraph [ref=e352]: Storage & reach
+        - heading "Three hubs. Four regions." [level=2] [ref=e353]: Three hubs.Four regions.
+        - paragraph [ref=e354]: Customer orders ship from storage hubs positioned across three continents — so product moves to market without waiting on the other side of the world.
+        - generic [ref=e355]:
+          - generic [ref=e356]: ASEAN
+          - generic [ref=e357]: Middle East
+          - generic [ref=e358]: West Africa
+          - generic [ref=e359]: North America
+          - generic [ref=e360]: South America
+      - generic [ref=e361]:
+        - generic [ref=e362]:
+          - generic [aria-hidden] [ref=e363]: 🇸🇬
+          - generic [ref=e364]:
+            - heading "Singapore" [level=3] [ref=e365]
+            - paragraph [ref=e366]: "Headquarters & storage hub — 10 Ubi Crescent, #06-51 Lobby C."
+        - generic [ref=e367]:
+          - generic [aria-hidden] [ref=e368]: 🇦🇪
+          - generic [ref=e369]:
+            - heading "Jebel Ali, UAE" [level=3] [ref=e370]
+            - paragraph [ref=e371]: Gulf-region storage hub serving Middle East markets.
+        - generic [ref=e372]:
+          - generic [aria-hidden] [ref=e373]: 🇳🇱
+          - generic [ref=e374]:
+            - heading "Rotterdam, Netherlands" [level=3] [ref=e375]
+            - paragraph [ref=e376]: European storage hub — gateway to West Africa and the Americas.
+    - generic [ref=e382]:
+      - paragraph [ref=e383]: AI Concierge
+      - heading "Ask anything. Get answers from our catalogue." [level=2] [ref=e384]
+      - paragraph [ref=e385]: Our AI assistant knows HMN's categories, hubs and markets. Ask about product lines, regions we serve, or how to start a distribution conversation — day or night, in plain language.
+      - button "Start a conversation" [ref=e386] [cursor=pointer]
+      - generic [ref=e387]: Answers grounded in HMN's official company profile
+    - generic [ref=e391]:
+      - generic [ref=e392]:
+        - paragraph [ref=e393]: Got a question?
+        - separator [ref=e394]
+        - heading "Message us" [level=2] [ref=e395]
+        - paragraph [ref=e396]: Send a message and we will get back to you shortly — or skip the form and talk to us directly.
+      - generic [ref=e397]:
+        - generic [ref=e398]:
+          - textbox [aria-hidden] [ref=e399]
+          - generic [ref=e400]:
+            - generic [ref=e401]:
+              - generic [ref=e402]: Full name *
+              - textbox "Full name *" [ref=e403]
+            - generic [ref=e404]:
+              - generic [ref=e405]: Email address *
+              - textbox "Email address *" [ref=e406]
+          - generic [ref=e407]:
+            - generic [ref=e408]:
+              - generic [ref=e409]: Phone number
+              - textbox "Phone number" [ref=e410]:
+                - /placeholder: +65 91760777
+              - paragraph [ref=e411]: Include country code if outside Singapore.
+            - generic [ref=e412]:
+              - generic [ref=e413]: I'm interested in
+              - combobox "I'm interested in" [ref=e414]:
+                - option "General enquiry" [selected]
+                - option "Perfumes & Fragrances"
+                - option "Toiletries & Health Care"
+                - option "Hair & Oral Care"
+                - option "Skin Care & Cosmetics"
+                - option "Distribution partnership"
+          - generic [ref=e415]:
+            - generic [ref=e416]: Your message *
+            - textbox "Your message *" [ref=e417]
+          - generic [ref=e418]:
+            - generic [ref=e419]: Where did you find us?
+            - combobox "Where did you find us?" [ref=e420]:
+              - option "Prefer not to say" [selected]
+              - option "Google"
+              - option "AI Search"
+              - option "Referral"
+              - option "Social media"
+              - option "Other"
+          - button "Send message" [ref=e421] [cursor=pointer]
+          - paragraph [ref=e422]: Your details are used only to respond to this enquiry — never sold or shared. PDPA-aligned.
+        - generic [ref=e423]:
+          - generic [ref=e424]:
+            - link [ref=e425] [cursor=pointer]:
+              - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20got%20your%20number%20from%20your%20website%20and%20would%20like%20to%20make%20an%20enquiry.
+              - generic [ref=e429]:
+                - strong [ref=e430]: Phone / WhatsApp
+                - text: +65 91760777 — tap to chat on WhatsApp
+            - link [ref=e431] [cursor=pointer]:
+              - /url: mailto:info@hmn.sg
+              - generic [ref=e436]:
+                - strong [ref=e437]: Email
+                - text: info@hmn.sg
+            - generic [ref=e443]:
+              - strong [ref=e444]: Mailing address
+              - generic [ref=e445]: "10 Ubi Crescent, #06-51 Lobby C,Singapore 408564Co. Reg No. 200400405E"
+            - link [ref=e446] [cursor=pointer]:
+              - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20found%20your%20website%20and%20would%20like%20to%20enquire%20about%20your%20products%20and%20distribution.
+              - generic [ref=e450]:
+                - strong [ref=e451]: WhatsApp
+                - text: Chat with us directly
+          - iframe [ref=e453]
+  - contentinfo [ref=e454]:
+    - generic [ref=e455]:
+      - generic [ref=e456]:
+        - generic [ref=e457]:
+          - img "HMN Global Brands Pte Ltd" [ref=e458]
+          - paragraph [ref=e459]:
+            - text: Importer and distributor of brand-name
+            - strong [ref=e460]: perfumes, toiletries and personal care
+            - text: . Singapore · Jebel Ali · Rotterdam — serving ASEAN, the Middle East, West Africa and the Americas since 1999.
+        - generic [ref=e461]:
+          - heading "Explore" [level=4] [ref=e462]
+          - list [ref=e463]:
+            - listitem [ref=e464]:
+              - link "About us" [ref=e465] [cursor=pointer]:
+                - /url: "#about"
+            - listitem [ref=e466]:
+              - link "Products" [ref=e467] [cursor=pointer]:
+                - /url: "#products"
+            - listitem [ref=e468]:
+              - link "Global network" [ref=e469] [cursor=pointer]:
+                - /url: "#network"
+            - listitem [ref=e470]:
+              - link "AI concierge" [ref=e471] [cursor=pointer]:
+                - /url: "#ai"
+            - listitem [ref=e472]:
+              - link "Contact" [ref=e473] [cursor=pointer]:
+                - /url: "#contact"
+        - generic [ref=e474]:
+          - heading "Contact" [level=4] [ref=e475]
+          - list [ref=e476]:
+            - listitem [ref=e477]:
+              - link "+65 91760777 — chat on WhatsApp" [ref=e478] [cursor=pointer]:
+                - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20got%20your%20number%20from%20your%20website%20and%20would%20like%20to%20make%20an%20enquiry.
+            - listitem [ref=e479]:
+              - link "info@hmn.sg" [ref=e480] [cursor=pointer]:
+                - /url: mailto:info@hmn.sg
+            - listitem [ref=e481]:
+              - link "WhatsApp us" [ref=e482] [cursor=pointer]:
+                - /url: https://wa.me/6591760777?text=Hello%20HMN%20Global%20Brands!%20I%20found%20your%20website%20and%20would%20like%20to%20enquire%20about%20your%20products%20and%20distribution.
+            - listitem [ref=e483]: "10 Ubi Crescent, #06-51 Lobby C,Singapore 408564Co. Reg No. 200400405E"
+      - generic [ref=e484]:
+        - generic [ref=e485]: Copyright 2026 HMN Global Brands Pte Ltd. All rights reserved.
+        - generic [ref=e486]: Singapore · Est. 1999
+  - button "Open AI assistant chat" [ref=e487] [cursor=pointer]

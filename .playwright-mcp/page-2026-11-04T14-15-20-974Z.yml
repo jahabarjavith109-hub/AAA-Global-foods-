@@ -1,0 +1,244 @@
+- generic [active] [ref=f27e1]:
+  - navigation "Primary" [ref=f27e2]:
+    - link "AAA Global Foods home" [ref=f27e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f27e4]:
+        - strong [ref=f27e5]: AAA Global Foods
+        - generic [ref=f27e6]: Importer · Distributor · SG
+    - list [ref=f27e7]:
+      - link "Home" [ref=f27e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f27e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f27e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Catalogue" [ref=f27e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Services" [ref=f27e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f27e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f27e14]:
+      - button "Search (coming soon)" [ref=f27e15] [cursor=pointer]:
+        - generic [ref=f27e19]: ⌘K
+      - link "WhatsApp" [ref=f27e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f27e23]:
+    - generic [ref=f27e26]:
+      - generic [ref=f27e27]:
+        - generic [ref=f27e28]: Import · Export · Distribution
+        - heading "We deal in brand-name foodstuffs." [level=1] [ref=f27e30]: We deal inbrand-name foodstuffs.
+        - paragraph [ref=f27e31]: AAA Global Foods is Singapore’s import-export and wholesale dealer in the world’s most recognised food brands — Nestlé, Mars, Mondelez, PepsiCo and Bragg. Chocolates, coffee, culinary, snacks and natural foods, serving retail, HORECA and export markets.
+        - generic [ref=f27e32]:
+          - link "Explore the catalogue" [ref=f27e33] [cursor=pointer]:
+            - /url: /our-products
+          - link "Request a quote" [ref=f27e36] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20a%20quote
+        - paragraph [ref=f27e39]: UEN 200309786E · ACRA-registered · Est. 2003
+      - generic [ref=f27e41]:
+        - paragraph [ref=f27e42]: At a glance
+        - list [ref=f27e43]:
+          - listitem [ref=f27e44]:
+            - generic [ref=f27e47]:
+              - generic [ref=f27e48]: ACRA-registered
+              - text: UEN 200309786E, Live Company since 1 Oct 2003
+          - listitem [ref=f27e49]:
+            - generic [ref=f27e54]:
+              - generic [ref=f27e55]: Verified trade lanes
+              - text: Brazil (Santos, Rio Grande, Navegantes, Itapoá) → Singapore
+          - listitem [ref=f27e56]:
+            - generic [ref=f27e62]:
+              - generic [ref=f27e63]: Authorised distribution
+              - text: Nestlé, Mars, Mondelez, PepsiCo, Bragg
+          - listitem [ref=f27e64]:
+            - generic [ref=f27e68]:
+              - generic [ref=f27e69]: Retail · HORECA · Export
+              - text: Singapore distribution and export to GCC, Bangladesh, Jordan
+          - listitem [ref=f27e70]:
+            - generic [ref=f27e74]:
+              - generic [ref=f27e75]: Ubi Techpark HQ
+              - text: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark"
+    - generic [ref=f27e78]:
+      - generic [ref=f27e79]:
+        - generic [ref=f27e80]: 23+
+        - generic [ref=f27e81]: Years in Operation
+      - generic [ref=f27e82]:
+        - generic [ref=f27e83]: "20"
+        - generic [ref=f27e84]: Brand Lines
+      - generic [ref=f27e85]:
+        - generic [ref=f27e86]: "5"
+        - generic [ref=f27e87]: Catalogue Categories
+      - generic [ref=f27e88]:
+        - generic [ref=f27e89]: 6+
+        - generic [ref=f27e90]: Active Markets
+      - generic [ref=f27e91]:
+        - generic [ref=f27e92]: 4+
+        - generic [ref=f27e93]: Trade Lanes
+    - region [ref=f27e94]:
+      - paragraph [ref=f27e96]: Brands we deal in
+    - region [ref=f27e126]:
+      - generic [ref=f27e127]:
+        - generic [ref=f27e128]:
+          - generic [ref=f27e129]: The Catalogue
+          - heading "Five categories. Twenty lines." [level=2] [ref=f27e130]
+          - paragraph [ref=f27e131]: Every brand-name foodstuff we deal in — grouped by category, with real packaging imagery and original brand logos.
+        - generic [ref=f27e132]:
+          - link "01 Chocolates & Confectionery Premium chocolate bars and confectionery — retail, impulse, and duty-free formats. KitKat Snickers Bounty Toblerone" [ref=f27e133] [cursor=pointer]:
+            - /url: /our-products?group=confectionery
+            - generic [ref=f27e134]: "01"
+            - heading "Chocolates & Confectionery" [level=3] [ref=f27e135]
+            - paragraph [ref=f27e136]: Premium chocolate bars and confectionery — retail, impulse, and duty-free formats.
+            - generic [ref=f27e137]:
+              - img "KitKat" [ref=f27e138]
+              - img "Snickers" [ref=f27e139]
+              - img "Bounty" [ref=f27e140]
+              - img "Toblerone" [ref=f27e141]
+          - link "02 Coffee, Beverages & Drink Mixes Nescafé instant coffee, 3-in-1 sachets, RTD coffee, Milo and Coffee-Mate — the complete coffee-mate range for retail and food service. Nescafé Milo Coffee-mate" [ref=f27e142] [cursor=pointer]:
+            - /url: /our-products?group=coffee
+            - generic [ref=f27e143]: "02"
+            - heading "Coffee, Beverages & Drink Mixes" [level=3] [ref=f27e144]
+            - paragraph [ref=f27e145]: Nescafé instant coffee, 3-in-1 sachets, RTD coffee, Milo and Coffee-Mate — the complete coffee-mate range for retail and food service.
+            - generic [ref=f27e146]:
+              - img "Nescafé" [ref=f27e147]
+              - img "Milo" [ref=f27e148]
+              - img "Coffee-mate" [ref=f27e149]
+          - link "03 Food & Cooking Products Maggi instant noodles and culinary range; Quaker Oats 500g tins for home kitchens and retail. Maggi Quaker Oats" [ref=f27e150] [cursor=pointer]:
+            - /url: /our-products?group=food
+            - generic [ref=f27e151]: "03"
+            - heading "Food & Cooking Products" [level=3] [ref=f27e152]
+            - paragraph [ref=f27e153]: Maggi instant noodles and culinary range; Quaker Oats 500g tins for home kitchens and retail.
+            - generic [ref=f27e154]:
+              - img "Maggi" [ref=f27e155]
+              - img "Quaker Oats"
+          - link "04 Snacks & Chewing Gum Pringles potato chips and Marte’s sugar-free gum portfolio — Five Gum, Orbit and Extra. Pringles 5 Gum Orbit Extra" [ref=f27e156] [cursor=pointer]:
+            - /url: /our-products?group=snacks
+            - generic [ref=f27e157]: "04"
+            - heading "Snacks & Chewing Gum" [level=3] [ref=f27e158]
+            - paragraph [ref=f27e159]: Pringles potato chips and Marte’s sugar-free gum portfolio — Five Gum, Orbit and Extra.
+            - generic [ref=f27e160]:
+              - img "Pringles"
+              - img "5 Gum"
+              - img "Orbit"
+              - img "Extra"
+          - link "05 Natural Food Products Bragg raw, organic apple cider vinegar with “The Mother” — wellness from the shelf to the table. Bragg Apple Cider Vinegar" [ref=f27e161] [cursor=pointer]:
+            - /url: /our-products?group=natural
+            - generic [ref=f27e162]: "05"
+            - heading "Natural Food Products" [level=3] [ref=f27e163]
+            - paragraph [ref=f27e164]: Bragg raw, organic apple cider vinegar with “The Mother” — wellness from the shelf to the table.
+            - generic [ref=f27e165]:
+              - img "Bragg Apple Cider Vinegar"
+          - link "06 Digital Showroom Click any brand card and see exactly which products we move — images, specs and formats. Open the showroom" [ref=f27e166] [cursor=pointer]:
+            - /url: /our-brands
+            - generic [ref=f27e167]: "06"
+            - heading "Digital Showroom" [level=3] [ref=f27e168]
+            - paragraph [ref=f27e169]: Click any brand card and see exactly which products we move — images, specs and formats.
+            - generic [ref=f27e170]: Open the showroom
+    - region [ref=f27e173]:
+      - generic [ref=f27e174]:
+        - generic [ref=f27e175]:
+          - generic [ref=f27e176]: Why AAA
+          - heading "Trade you can rely on." [level=2] [ref=f27e177]
+          - paragraph [ref=f27e178]: Two decades of importing, exporting and distributing brand-name foodstuffs — documented, audited, ACRA-registered.
+        - generic [ref=f27e179]:
+          - article [ref=f27e180]:
+            - generic [ref=f27e181]: "01"
+            - generic [ref=f27e182]:
+              - heading "Trade integrity" [level=3] [ref=f27e183]
+              - paragraph [ref=f27e184]: Transparent terms, genuine stock, quoted specs honoured. ACRA-registered UEN 200309786E.
+          - article [ref=f27e185]:
+            - generic [ref=f27e186]: "02"
+            - generic [ref=f27e187]:
+              - heading "Reliable supply" [level=3] [ref=f27e188]
+              - paragraph [ref=f27e189]: Verified lanes from Brazil to Singapore, Singapore to Bangladesh, Jordan and the GCC.
+          - article [ref=f27e190]:
+            - generic [ref=f27e191]: "03"
+            - generic [ref=f27e192]:
+              - heading "Compliant & certified" [level=3] [ref=f27e193]
+              - paragraph [ref=f27e194]: SFA-compliant documentation, manufacturer certificates, Halal-certified lines where required.
+    - generic [ref=f27e196]:
+      - generic [ref=f27e197]: Ready when you are
+      - heading "Import. Export. Distribution." [level=2] [ref=f27e198]
+      - paragraph [ref=f27e199]: One conversation, and we’ll put together the full supply picture — incoterms, landed cost, lead times and compliance.
+      - generic [ref=f27e200]:
+        - link "Chat on WhatsApp" [ref=f27e201] [cursor=pointer]:
+          - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+        - link "Send an Enquiry" [ref=f27e204] [cursor=pointer]:
+          - /url: /contact-us
+  - contentinfo [ref=f27e207]:
+    - generic [ref=f27e208]:
+      - generic [ref=f27e209]:
+        - generic [ref=f27e210]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f27e211] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f27e212]:
+              - strong [ref=f27e213]: AAA Global Foods
+              - generic [ref=f27e214]: Importer · Distributor · SG
+          - paragraph [ref=f27e215]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f27e216]:
+          - heading "Company & Resources" [level=4] [ref=f27e217]
+          - list [ref=f27e218]:
+            - listitem [ref=f27e219]:
+              - link "About Us" [ref=f27e220] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f27e221]:
+              - link "Our Brands" [ref=f27e222] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f27e223]:
+              - link "Catalogue" [ref=f27e224] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f27e225]:
+              - link "Our Services" [ref=f27e226] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f27e227]:
+              - link "Chocolates & Confectionery" [ref=f27e228] [cursor=pointer]:
+                - /url: /our-products?group=confectionery
+            - listitem [ref=f27e229]:
+              - link "Coffee & Beverages" [ref=f27e230] [cursor=pointer]:
+                - /url: /our-products?group=coffee
+            - listitem [ref=f27e231]:
+              - link "Food & Cooking" [ref=f27e232] [cursor=pointer]:
+                - /url: /our-products?group=food
+            - listitem [ref=f27e233]:
+              - link "Snacks & Chewing Gum" [ref=f27e234] [cursor=pointer]:
+                - /url: /our-products?group=snacks
+            - listitem [ref=f27e235]:
+              - link "Natural Food Products" [ref=f27e236] [cursor=pointer]:
+                - /url: /our-products?group=natural
+        - generic [ref=f27e237]:
+          - heading "Partnerships & Legal" [level=4] [ref=f27e238]
+          - list [ref=f27e239]:
+            - listitem [ref=f27e240]:
+              - link "Import & Export" [ref=f27e241] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f27e242]:
+              - link "Distribution Enquiry" [ref=f27e243] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f27e244]:
+              - link "Supply Chain" [ref=f27e245] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f27e246]:
+              - link "Become a Supplier" [ref=f27e247] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f27e248]:
+              - link "Brand Enquiry" [ref=f27e249] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f27e250]:
+              - link "Privacy Policy" [ref=f27e251] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f27e252]:
+              - link "Terms of Use" [ref=f27e253] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f27e254]:
+              - link "Cookie Policy" [ref=f27e255] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f27e256]:
+              - link "Accessibility" [ref=f27e257] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f27e258]:
+        - generic [ref=f27e259]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f27e260]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f27e261]:
+    - generic [ref=f27e266]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f27e267] [cursor=pointer]
+  - alert [ref=f27e271]

@@ -1,0 +1,667 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - banner "Utility links" [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: "Singapore HQ · 10 Ubi Crescent, #06-51 Lobby C · 408564"
+        - generic [ref=e9]: UEN 200309786E
+      - generic [ref=e10]:
+        - link "Call +65 8910 3786" [ref=e11] [cursor=pointer]:
+          - /url: tel:+6589103786
+          - generic [ref=e14]: +65 8910 3786
+        - link "Chat on WhatsApp" [ref=e15] [cursor=pointer]:
+          - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+          - generic [ref=e18]: WhatsApp
+    - navigation "Main navigation" [ref=e19]:
+      - link "AAA Global Foods — Home" [ref=e21] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e23]: AAA Global Foods
+      - generic [ref=e24]:
+        - link "Home" [ref=e26] [cursor=pointer]:
+          - /url: /
+        - link "About Us" [ref=e28] [cursor=pointer]:
+          - /url: /about-us
+        - link "Our Brands" [ref=e32] [cursor=pointer]:
+          - /url: /our-brands
+        - generic [ref=e35]:
+          - link "Our Products" [expanded] [active] [ref=e36] [cursor=pointer]:
+            - /url: /our-products
+          - generic [ref=e613]:
+            - link "All Products" [ref=e614] [cursor=pointer]:
+              - /url: /our-products
+            - link "Hummus" [ref=e615] [cursor=pointer]:
+              - /url: /our-products?family=hummus
+            - link "Avocado & Guacamole" [ref=e616] [cursor=pointer]:
+              - /url: /our-products?family=avocado
+            - link "Cold-Pressed Juices" [ref=e617] [cursor=pointer]:
+              - /url: /our-products?family=juice
+            - link "Distributed Brands" [ref=e618] [cursor=pointer]:
+              - /url: /our-products?type=distributed
+        - link "Our Services" [ref=e40] [cursor=pointer]:
+          - /url: /our-services
+        - link "Contact Us" [ref=e44] [cursor=pointer]:
+          - /url: /contact-us
+      - link "Enquire on WhatsApp" [ref=e46] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+        - generic [ref=e49]: Enquire
+  - main [ref=e50]:
+    - generic [ref=e619]:
+      - generic [ref=e622]:
+        - generic [ref=e623]: Our Products
+        - heading "45 products. Three families. Five houses." [level=1] [ref=e624]: 45 products.Three families.Five houses.
+        - paragraph [ref=e625]: "AAA Foods: 26 SKUs across hummus, avocado & guacamole, cold-pressed juices. Distributed: 19 lines from Nestlé, Mars, Mondelez, PepsiCo, Bragg. Filter by family, brand, or category — all URLs shareable."
+      - region [ref=e626]:
+        - generic [ref=e628]:
+          - complementary "Product filters" [ref=e629]:
+            - group [ref=e630]:
+              - generic "Family" [ref=e631] [cursor=pointer]
+            - group [ref=e635]:
+              - generic "Brand" [ref=e636] [cursor=pointer]
+            - group [ref=e640]:
+              - generic "Brand House" [ref=e641] [cursor=pointer]
+            - group [ref=e645]:
+              - generic "Category" [ref=e646] [cursor=pointer]
+            - group [ref=e650]:
+              - generic "Type" [ref=e651] [cursor=pointer]
+            - button "Clear All Filters" [ref=e655] [cursor=pointer]
+          - generic [ref=e659]:
+            - generic [ref=e660]:
+              - heading "45 Products" [level=2] [ref=e661]
+              - generic [ref=e662]: 45 results
+            - list "Products" [ref=e668]:
+              - article [ref=e669]:
+                - link "Own Product tags Hummus Base Classic chickpea hummus base — versatile foundation for flavours and toppings. Hummus" [ref=e670] [cursor=pointer]:
+                  - /url: /our-products/hummus-base
+                  - generic [ref=e671]: Own
+                  - generic [ref=e674]:
+                    - list "Product tags" [ref=e675]:
+                      - generic [ref=e676]: AAA Foods
+                      - generic [ref=e677]: Hummus
+                    - heading "Hummus Base" [level=3] [ref=e678]
+                    - paragraph [ref=e679]: Classic chickpea hummus base — versatile foundation for flavours and toppings.
+                    - generic [ref=e680]: Hummus
+              - article [ref=e682]:
+                - link "Own Product tags Beetroot Hummus Vibrant beetroot hummus — striking colour, smooth texture, nutritious. Hummus" [ref=e683] [cursor=pointer]:
+                  - /url: /our-products/beetroot-hummus
+                  - generic [ref=e684]: Own
+                  - generic [ref=e687]:
+                    - list "Product tags" [ref=e688]:
+                      - generic [ref=e689]: AAA Foods
+                      - generic [ref=e690]: Hummus
+                    - heading "Beetroot Hummus" [level=3] [ref=e691]
+                    - paragraph [ref=e692]: Vibrant beetroot hummus — striking colour, smooth texture, nutritious.
+                    - generic [ref=e693]: Hummus
+              - article [ref=e695]:
+                - link "Own Product tags Roasted Salsa Hummus Smoky roasted salsa hummus — tomatoes, peppers, onions, spices. Hummus" [ref=e696] [cursor=pointer]:
+                  - /url: /our-products/roasted-salsa-hummus
+                  - generic [ref=e697]: Own
+                  - generic [ref=e700]:
+                    - list "Product tags" [ref=e701]:
+                      - generic [ref=e702]: AAA Foods
+                      - generic [ref=e703]: Hummus
+                    - heading "Roasted Salsa Hummus" [level=3] [ref=e704]
+                    - paragraph [ref=e705]: Smoky roasted salsa hummus — tomatoes, peppers, onions, spices.
+                    - generic [ref=e706]: Hummus
+              - article [ref=e708]:
+                - link "Own Product tags Pesto Hummus Basil pesto hummus — Italian-Mediterranean fusion with pine nuts and parmesan. Hummus" [ref=e709] [cursor=pointer]:
+                  - /url: /our-products/pesto-hummus
+                  - generic [ref=e710]: Own
+                  - generic [ref=e713]:
+                    - list "Product tags" [ref=e714]:
+                      - generic [ref=e715]: AAA Foods
+                      - generic [ref=e716]: Hummus
+                    - heading "Pesto Hummus" [level=3] [ref=e717]
+                    - paragraph [ref=e718]: Basil pesto hummus — Italian-Mediterranean fusion with pine nuts and parmesan.
+                    - generic [ref=e719]: Hummus
+              - article [ref=e721]:
+                - link "Own Product tags Mint Hummus Cool, refreshing mint hummus — bright and herbaceous. Hummus" [ref=e722] [cursor=pointer]:
+                  - /url: /our-products/mint-hummus
+                  - generic [ref=e723]: Own
+                  - generic [ref=e726]:
+                    - list "Product tags" [ref=e727]:
+                      - generic [ref=e728]: AAA Foods
+                      - generic [ref=e729]: Hummus
+                    - heading "Mint Hummus" [level=3] [ref=e730]
+                    - paragraph [ref=e731]: Cool, refreshing mint hummus — bright and herbaceous.
+                    - generic [ref=e732]: Hummus
+              - article [ref=e734]:
+                - link "Own Product tags Roasted Red Pepper Hummus Smoky sweet roasted red pepper hummus — rich and velvety. Hummus" [ref=e735] [cursor=pointer]:
+                  - /url: /our-products/roasted-red-pepper-hummus
+                  - generic [ref=e736]: Own
+                  - generic [ref=e739]:
+                    - list "Product tags" [ref=e740]:
+                      - generic [ref=e741]: AAA Foods
+                      - generic [ref=e742]: Hummus
+                    - heading "Roasted Red Pepper Hummus" [level=3] [ref=e743]
+                    - paragraph [ref=e744]: Smoky sweet roasted red pepper hummus — rich and velvety.
+                    - generic [ref=e745]: Hummus
+              - article [ref=e747]:
+                - link "Own Product tags Yellow Pumpkin Hummus Subtly sweet yellow pumpkin hummus — vibrant colour, nutrient-rich. Hummus" [ref=e748] [cursor=pointer]:
+                  - /url: /our-products/yellow-pumpkin-hummus
+                  - generic [ref=e749]: Own
+                  - generic [ref=e752]:
+                    - list "Product tags" [ref=e753]:
+                      - generic [ref=e754]: AAA Foods
+                      - generic [ref=e755]: Hummus
+                    - heading "Yellow Pumpkin Hummus" [level=3] [ref=e756]
+                    - paragraph [ref=e757]: Subtly sweet yellow pumpkin hummus — vibrant colour, nutrient-rich.
+                    - generic [ref=e758]: Hummus
+              - article [ref=e760]:
+                - link "Own Product tags Roasted Eggplant Hummus Smoky roasted eggplant hummus — baba ganoush style, deep and creamy. Hummus" [ref=e761] [cursor=pointer]:
+                  - /url: /our-products/roasted-eggplant-hummus
+                  - generic [ref=e762]: Own
+                  - generic [ref=e765]:
+                    - list "Product tags" [ref=e766]:
+                      - generic [ref=e767]: AAA Foods
+                      - generic [ref=e768]: Hummus
+                    - heading "Roasted Eggplant Hummus" [level=3] [ref=e769]
+                    - paragraph [ref=e770]: Smoky roasted eggplant hummus — baba ganoush style, deep and creamy.
+                    - generic [ref=e771]: Hummus
+              - article [ref=e773]:
+                - link "Own Product tags Hummus (Customized) Bespoke hummus — choose base, flavours, toppings, and spice level. Hummus" [ref=e774] [cursor=pointer]:
+                  - /url: /our-products/hummus-customized
+                  - generic [ref=e775]: Own
+                  - generic [ref=e778]:
+                    - list "Product tags" [ref=e779]:
+                      - generic [ref=e780]: AAA Foods
+                      - generic [ref=e781]: Hummus
+                    - heading "Hummus (Customized)" [level=3] [ref=e782]
+                    - paragraph [ref=e783]: Bespoke hummus — choose base, flavours, toppings, and spice level.
+                    - generic [ref=e784]: Hummus
+              - article [ref=e786]:
+                - link "Own Product tags Avocado Paste 100% Hass avocado paste — create your own guacamole, toast, dressings. Avocado" [ref=e787] [cursor=pointer]:
+                  - /url: /our-products/avocado-paste
+                  - generic [ref=e788]: Own
+                  - generic [ref=e791]:
+                    - list "Product tags" [ref=e792]:
+                      - generic [ref=e793]: AAA Foods
+                      - generic [ref=e794]: Avocado & Guacamole
+                    - heading "Avocado Paste" [level=3] [ref=e795]
+                    - paragraph [ref=e796]: 100% Hass avocado paste — create your own guacamole, toast, dressings.
+                    - generic [ref=e797]: Avocado
+              - article [ref=e799]:
+                - link "Own Product tags Classic Guacamole Classic guacamole — creamy Hass avocado, lime, cilantro, onion, tomato, sea salt. Avocado" [ref=e800] [cursor=pointer]:
+                  - /url: /our-products/classic-guacamole
+                  - generic [ref=e801]: Own
+                  - generic [ref=e804]:
+                    - list "Product tags" [ref=e805]:
+                      - generic [ref=e806]: AAA Foods
+                      - generic [ref=e807]: Avocado & Guacamole
+                    - heading "Classic Guacamole" [level=3] [ref=e808]
+                    - paragraph [ref=e809]: Classic guacamole — creamy Hass avocado, lime, cilantro, onion, tomato, sea salt.
+                    - generic [ref=e810]: Avocado
+              - article [ref=e812]:
+                - link "Own Product tags Mild Guacamole Mild guacamole — creamy avocado with reduced onion and spice. Avocado" [ref=e813] [cursor=pointer]:
+                  - /url: /our-products/mild-guacamole
+                  - generic [ref=e814]: Own
+                  - generic [ref=e817]:
+                    - list "Product tags" [ref=e818]:
+                      - generic [ref=e819]: AAA Foods
+                      - generic [ref=e820]: Avocado & Guacamole
+                    - heading "Mild Guacamole" [level=3] [ref=e821]
+                    - paragraph [ref=e822]: Mild guacamole — creamy avocado with reduced onion and spice.
+                    - generic [ref=e823]: Avocado
+              - article [ref=e825]:
+                - link "Own Product tags Tangy Avocado Dip Zesty avocado dip — extra lime, hint of jalapeño, fresh herbs. Avocado" [ref=e826] [cursor=pointer]:
+                  - /url: /our-products/tangy-avocado-dip
+                  - generic [ref=e827]: Own
+                  - generic [ref=e830]:
+                    - list "Product tags" [ref=e831]:
+                      - generic [ref=e832]: AAA Foods
+                      - generic [ref=e833]: Avocado & Guacamole
+                    - heading "Tangy Avocado Dip" [level=3] [ref=e834]
+                    - paragraph [ref=e835]: Zesty avocado dip — extra lime, hint of jalapeño, fresh herbs.
+                    - generic [ref=e836]: Avocado
+              - article [ref=e838]:
+                - link "Own Product tags Avocado Dates Dip Sweet-savoury avocado dates dip — creamy avocado with premium dates. Avocado" [ref=e839] [cursor=pointer]:
+                  - /url: /our-products/avocado-dates-dip
+                  - generic [ref=e840]: Own
+                  - generic [ref=e843]:
+                    - list "Product tags" [ref=e844]:
+                      - generic [ref=e845]: AAA Foods
+                      - generic [ref=e846]: Avocado & Guacamole
+                    - heading "Avocado Dates Dip" [level=3] [ref=e847]
+                    - paragraph [ref=e848]: Sweet-savoury avocado dates dip — creamy avocado with premium dates.
+                    - generic [ref=e849]: Avocado
+              - article [ref=e851]:
+                - link "Own Product tags Mango Guacamole Tropical mango guacamole — sweet, tangy, refreshing. Avocado" [ref=e852] [cursor=pointer]:
+                  - /url: /our-products/mango-guacamole
+                  - generic [ref=e853]: Own
+                  - generic [ref=e856]:
+                    - list "Product tags" [ref=e857]:
+                      - generic [ref=e858]: AAA Foods
+                      - generic [ref=e859]: Avocado & Guacamole
+                    - heading "Mango Guacamole" [level=3] [ref=e860]
+                    - paragraph [ref=e861]: Tropical mango guacamole — sweet, tangy, refreshing.
+                    - generic [ref=e862]: Avocado
+              - article [ref=e864]:
+                - link "Own Product tags Guacamole (Customized) Bespoke guacamole — choose texture, spice, add-ins, and herbs. Avocado" [ref=e865] [cursor=pointer]:
+                  - /url: /our-products/guacamole-customized
+                  - generic [ref=e866]: Own
+                  - generic [ref=e869]:
+                    - list "Product tags" [ref=e870]:
+                      - generic [ref=e871]: AAA Foods
+                      - generic [ref=e872]: Avocado & Guacamole
+                    - heading "Guacamole (Customized)" [level=3] [ref=e873]
+                    - paragraph [ref=e874]: Bespoke guacamole — choose texture, spice, add-ins, and herbs.
+                    - generic [ref=e875]: Avocado
+              - article [ref=e877]:
+                - link "Own Product tags Sugarcane Juice Pure cold-pressed sugarcane juice — naturally sweet, revitalising. Juice" [ref=e878] [cursor=pointer]:
+                  - /url: /our-products/sugarcane-juice
+                  - generic [ref=e879]: Own
+                  - generic [ref=e882]:
+                    - list "Product tags" [ref=e883]:
+                      - generic [ref=e884]: AAA Foods
+                      - generic [ref=e885]: Cold-Pressed Juices
+                    - heading "Sugarcane Juice" [level=3] [ref=e886]
+                    - paragraph [ref=e887]: Pure cold-pressed sugarcane juice — naturally sweet, revitalising.
+                    - generic [ref=e888]: Juice
+              - article [ref=e890]:
+                - link "Own Product tags Watermelon Juice Cold-pressed watermelon juice — refreshing, hydrating, naturally sweet. Juice" [ref=e891] [cursor=pointer]:
+                  - /url: /our-products/watermelon-juice
+                  - generic [ref=e892]: Own
+                  - generic [ref=e895]:
+                    - list "Product tags" [ref=e896]:
+                      - generic [ref=e897]: AAA Foods
+                      - generic [ref=e898]: Cold-Pressed Juices
+                    - heading "Watermelon Juice" [level=3] [ref=e899]
+                    - paragraph [ref=e900]: Cold-pressed watermelon juice — refreshing, hydrating, naturally sweet.
+                    - generic [ref=e901]: Juice
+              - article [ref=e903]:
+                - link "Own Product tags Mixed Fruit Juice Seasonal cold-pressed mixed fruit juice — vibrant, nutrient-packed. Juice" [ref=e904] [cursor=pointer]:
+                  - /url: /our-products/mixed-fruit-juice
+                  - generic [ref=e905]: Own
+                  - generic [ref=e908]:
+                    - list "Product tags" [ref=e909]:
+                      - generic [ref=e910]: AAA Foods
+                      - generic [ref=e911]: Cold-Pressed Juices
+                    - heading "Mixed Fruit Juice" [level=3] [ref=e912]
+                    - paragraph [ref=e913]: Seasonal cold-pressed mixed fruit juice — vibrant, nutrient-packed.
+                    - generic [ref=e914]: Juice
+              - article [ref=e916]:
+                - link "Own Product tags Apple Beetroot Carrot (ABC) Juice Cold-pressed ABC juice — apple, beetroot, carrot. Detox favourite. Juice" [ref=e917] [cursor=pointer]:
+                  - /url: /our-products/abc-juice
+                  - generic [ref=e918]: Own
+                  - generic [ref=e921]:
+                    - list "Product tags" [ref=e922]:
+                      - generic [ref=e923]: AAA Foods
+                      - generic [ref=e924]: Cold-Pressed Juices
+                    - heading "Apple Beetroot Carrot (ABC) Juice" [level=3] [ref=e925]
+                    - paragraph [ref=e926]: Cold-pressed ABC juice — apple, beetroot, carrot. Detox favourite.
+                    - generic [ref=e927]: Juice
+              - article [ref=e929]:
+                - link "Own Product tags Valencia Orange Juice Cold-pressed Valencia orange juice — bright, citrusy, vitamin C rich. Juice" [ref=e930] [cursor=pointer]:
+                  - /url: /our-products/valencia-orange-juice
+                  - generic [ref=e931]: Own
+                  - generic [ref=e934]:
+                    - list "Product tags" [ref=e935]:
+                      - generic [ref=e936]: AAA Foods
+                      - generic [ref=e937]: Cold-Pressed Juices
+                    - heading "Valencia Orange Juice" [level=3] [ref=e938]
+                    - paragraph [ref=e939]: Cold-pressed Valencia orange juice — bright, citrusy, vitamin C rich.
+                    - generic [ref=e940]: Juice
+              - article [ref=e942]:
+                - link "Own Product tags Apple Juice Cold-pressed apple juice — crisp, naturally sweet, refreshing. Juice" [ref=e943] [cursor=pointer]:
+                  - /url: /our-products/apple-juice
+                  - generic [ref=e944]: Own
+                  - generic [ref=e947]:
+                    - list "Product tags" [ref=e948]:
+                      - generic [ref=e949]: AAA Foods
+                      - generic [ref=e950]: Cold-Pressed Juices
+                    - heading "Apple Juice" [level=3] [ref=e951]
+                    - paragraph [ref=e952]: Cold-pressed apple juice — crisp, naturally sweet, refreshing.
+                    - generic [ref=e953]: Juice
+              - article [ref=e955]:
+                - link "Own Product tags Pomegranate Juice Cold-pressed pomegranate juice — rich, tart, antioxidant-packed. Juice" [ref=e956] [cursor=pointer]:
+                  - /url: /our-products/pomegranate-juice
+                  - generic [ref=e957]: Own
+                  - generic [ref=e960]:
+                    - list "Product tags" [ref=e961]:
+                      - generic [ref=e962]: AAA Foods
+                      - generic [ref=e963]: Cold-Pressed Juices
+                    - heading "Pomegranate Juice" [level=3] [ref=e964]
+                    - paragraph [ref=e965]: Cold-pressed pomegranate juice — rich, tart, antioxidant-packed.
+                    - generic [ref=e966]: Juice
+              - article [ref=e968]:
+                - link "Own Product tags Aamras Traditional Aamras — premium Alphonso & Kesar mango pulp, thick and luscious. Juice" [ref=e969] [cursor=pointer]:
+                  - /url: /our-products/aamras
+                  - generic [ref=e970]: Own
+                  - generic [ref=e973]:
+                    - list "Product tags" [ref=e974]:
+                      - generic [ref=e975]: AAA Foods
+                      - generic [ref=e976]: Cold-Pressed Juices
+                    - heading "Aamras" [level=3] [ref=e977]
+                    - paragraph [ref=e978]: Traditional Aamras — premium Alphonso & Kesar mango pulp, thick and luscious.
+                    - generic [ref=e979]: Juice
+              - article [ref=e981]:
+                - link "Own Product tags Aam Panna Traditional Aam Panna — raw green mango, mint, cumin, black salt. Cooling electrolyte drink. Juice" [ref=e982] [cursor=pointer]:
+                  - /url: /our-products/aam-panna
+                  - generic [ref=e983]: Own
+                  - generic [ref=e986]:
+                    - list "Product tags" [ref=e987]:
+                      - generic [ref=e988]: AAA Foods
+                      - generic [ref=e989]: Cold-Pressed Juices
+                    - heading "Aam Panna" [level=3] [ref=e990]
+                    - paragraph [ref=e991]: Traditional Aam Panna — raw green mango, mint, cumin, black salt. Cooling electrolyte drink.
+                    - generic [ref=e992]: Juice
+              - article [ref=e994]:
+                - link "Own Product tags Pineapple Juice Cold-pressed pineapple juice — tropical, tangy-sweet, bromelain-rich. Juice" [ref=e995] [cursor=pointer]:
+                  - /url: /our-products/pineapple-juice
+                  - generic [ref=e996]: Own
+                  - generic [ref=e999]:
+                    - list "Product tags" [ref=e1000]:
+                      - generic [ref=e1001]: AAA Foods
+                      - generic [ref=e1002]: Cold-Pressed Juices
+                    - heading "Pineapple Juice" [level=3] [ref=e1003]
+                    - paragraph [ref=e1004]: Cold-pressed pineapple juice — tropical, tangy-sweet, bromelain-rich.
+                    - generic [ref=e1005]: Juice
+              - article [ref=e1007]:
+                - link "Distributed Product tags KitKat Original Crisp wafer fingers in smooth milk chocolate. The classic break. Chocolate" [ref=e1008] [cursor=pointer]:
+                  - /url: /our-products/kitkat-original
+                  - generic [ref=e1009]: Distributed
+                  - generic [ref=e1012]:
+                    - list "Product tags" [ref=e1013]:
+                      - generic [ref=e1014]: KitKat
+                      - generic [ref=e1015]: Chocolate & Confectionery
+                    - heading "KitKat Original" [level=3] [ref=e1016]
+                    - paragraph [ref=e1017]: Crisp wafer fingers in smooth milk chocolate. The classic break.
+                    - generic [ref=e1018]: Chocolate
+              - article [ref=e1020]:
+                - link "Distributed Product tags Maggi 2-Minute Noodles 2-minute instant noodles — iconic masala flavour, multiple variants. Instant Meals" [ref=e1021] [cursor=pointer]:
+                  - /url: /our-products/maggi-2min-noodles
+                  - generic [ref=e1022]: Distributed
+                  - generic [ref=e1025]:
+                    - list "Product tags" [ref=e1026]:
+                      - generic [ref=e1027]: Maggi
+                      - generic [ref=e1028]: Culinary & Instant Meals
+                    - heading "Maggi 2-Minute Noodles" [level=3] [ref=e1029]
+                    - paragraph [ref=e1030]: 2-minute instant noodles — iconic masala flavour, multiple variants.
+                    - generic [ref=e1031]: Instant Meals
+              - article [ref=e1033]:
+                - link "Distributed Product tags Coffee-mate Original Non-dairy creamer — rich, creamy, lactose-free. Powder & liquid. Creamer" [ref=e1034] [cursor=pointer]:
+                  - /url: /our-products/coffee-mate-original
+                  - generic [ref=e1035]: Distributed
+                  - generic [ref=e1038]:
+                    - list "Product tags" [ref=e1039]:
+                      - generic [ref=e1040]: Coffee-mate
+                      - generic [ref=e1041]: Dairy Alternatives
+                    - heading "Coffee-mate Original" [level=3] [ref=e1042]
+                    - paragraph [ref=e1043]: Non-dairy creamer — rich, creamy, lactose-free. Powder & liquid.
+                    - generic [ref=e1044]: Creamer
+              - article [ref=e1046]:
+                - link "Distributed Product tags Milo Powder Chocolate malt powder — PROTOMALT®, vitamins, minerals. Energy drink of champions. Beverage" [ref=e1047] [cursor=pointer]:
+                  - /url: /our-products/milo-powder
+                  - generic [ref=e1048]: Distributed
+                  - generic [ref=e1051]:
+                    - list "Product tags" [ref=e1052]:
+                      - generic [ref=e1053]: Milo
+                      - generic [ref=e1054]: Ready-to-Drink Beverages
+                    - heading "Milo Powder" [level=3] [ref=e1055]
+                    - paragraph [ref=e1056]: Chocolate malt powder — PROTOMALT®, vitamins, minerals. Energy drink of champions.
+                    - generic [ref=e1057]: Beverage
+              - article [ref=e1059]:
+                - link "Distributed Product tags NESCAFÉ Classic Pure instant coffee — 100% beans, rich aroma, full body. Since 1938. Coffee" [ref=e1060] [cursor=pointer]:
+                  - /url: /our-products/nescafe-classic-distributed
+                  - generic [ref=e1061]: Distributed
+                  - generic [ref=e1064]:
+                    - list "Product tags" [ref=e1065]:
+                      - generic [ref=e1066]: NESCAFÉ Classic
+                      - generic [ref=e1067]: Coffee
+                    - heading "NESCAFÉ Classic" [level=3] [ref=e1068]
+                    - paragraph [ref=e1069]: Pure instant coffee — 100% beans, rich aroma, full body. Since 1938.
+                    - generic [ref=e1070]: Coffee
+              - article [ref=e1072]:
+                - link "Distributed Product tags NESCAFÉ Original Smooth balanced instant coffee — medium roast, everyday quality. Coffee" [ref=e1073] [cursor=pointer]:
+                  - /url: /our-products/nescafe-original-distributed
+                  - generic [ref=e1074]: Distributed
+                  - generic [ref=e1077]:
+                    - list "Product tags" [ref=e1078]:
+                      - generic [ref=e1079]: NESCAFÉ Original
+                      - generic [ref=e1080]: Coffee
+                    - heading "NESCAFÉ Original" [level=3] [ref=e1081]
+                    - paragraph [ref=e1082]: Smooth balanced instant coffee — medium roast, everyday quality.
+                    - generic [ref=e1083]: Coffee
+              - article [ref=e1085]:
+                - link "Distributed Product tags NESCAFÉ Matinal Brazilian-style instant coffee — traditional breakfast roast. Coffee" [ref=e1086] [cursor=pointer]:
+                  - /url: /our-products/nescafe-matinal-distributed
+                  - generic [ref=e1087]: Distributed
+                  - generic [ref=e1090]:
+                    - list "Product tags" [ref=e1091]:
+                      - generic [ref=e1092]: NESCAFÉ Matinal
+                      - generic [ref=e1093]: Coffee
+                    - heading "NESCAFÉ Matinal" [level=3] [ref=e1094]
+                    - paragraph [ref=e1095]: Brazilian-style instant coffee — traditional breakfast roast.
+                    - generic [ref=e1096]: Coffee
+              - article [ref=e1098]:
+                - link "Distributed Product tags NESCAFÉ Tradição Strong dark roast instant coffee — full-flavoured, intense. Coffee" [ref=e1099] [cursor=pointer]:
+                  - /url: /our-products/nescafe-tradicao-distributed
+                  - generic [ref=e1100]: Distributed
+                  - generic [ref=e1103]:
+                    - list "Product tags" [ref=e1104]:
+                      - generic [ref=e1105]: NESCAFÉ Tradição
+                      - generic [ref=e1106]: Coffee
+                    - heading "NESCAFÉ Tradição" [level=3] [ref=e1107]
+                    - paragraph [ref=e1108]: Strong dark roast instant coffee — full-flavoured, intense.
+                    - generic [ref=e1109]: Coffee
+              - article [ref=e1111]:
+                - link "Distributed Product tags NESCAFÉ 3-in-1 Single-serve coffee + creamer + sugar. Multiple flavours. Coffee" [ref=e1112] [cursor=pointer]:
+                  - /url: /our-products/nescafe-3in1-distributed
+                  - generic [ref=e1113]: Distributed
+                  - generic [ref=e1116]:
+                    - list "Product tags" [ref=e1117]:
+                      - generic [ref=e1118]: NESCAFÉ 3-in-1
+                      - generic [ref=e1119]: Coffee
+                    - heading "NESCAFÉ 3-in-1" [level=3] [ref=e1120]
+                    - paragraph [ref=e1121]: Single-serve coffee + creamer + sugar. Multiple flavours.
+                    - generic [ref=e1122]: Coffee
+              - article [ref=e1124]:
+                - link "Distributed Product tags NESCAFÉ Ready-to-Drink RTD coffee — cold brew, latte, black. Can & bottle formats. Beverage" [ref=e1125] [cursor=pointer]:
+                  - /url: /our-products/nescafe-rtd-distributed
+                  - generic [ref=e1126]: Distributed
+                  - generic [ref=e1129]:
+                    - list "Product tags" [ref=e1130]:
+                      - generic [ref=e1131]: NESCAFÉ Ready-to-Drink
+                      - generic [ref=e1132]: Ready-to-Drink Beverages
+                    - heading "NESCAFÉ Ready-to-Drink" [level=3] [ref=e1133]
+                    - paragraph [ref=e1134]: RTD coffee — cold brew, latte, black. Can & bottle formats.
+                    - generic [ref=e1135]: Beverage
+              - article [ref=e1137]:
+                - link "Distributed Product tags Snickers Original Peanuts, caramel, nougat in milk chocolate. Global bestseller. Chocolate" [ref=e1138] [cursor=pointer]:
+                  - /url: /our-products/snickers-original
+                  - generic [ref=e1139]: Distributed
+                  - generic [ref=e1142]:
+                    - list "Product tags" [ref=e1143]:
+                      - generic [ref=e1144]: Snickers
+                      - generic [ref=e1145]: Chocolate & Confectionery
+                    - heading "Snickers Original" [level=3] [ref=e1146]
+                    - paragraph [ref=e1147]: Peanuts, caramel, nougat in milk chocolate. Global bestseller.
+                    - generic [ref=e1148]: Chocolate
+              - article [ref=e1150]:
+                - link "Distributed Product tags Bounty Milk Chocolate Coconut centre in milk chocolate. Tropical taste since 1951. Chocolate" [ref=e1151] [cursor=pointer]:
+                  - /url: /our-products/bounty-milk
+                  - generic [ref=e1152]: Distributed
+                  - generic [ref=e1155]:
+                    - list "Product tags" [ref=e1156]:
+                      - generic [ref=e1157]: Bounty
+                      - generic [ref=e1158]: Chocolate & Confectionery
+                    - heading "Bounty Milk Chocolate" [level=3] [ref=e1159]
+                    - paragraph [ref=e1160]: Coconut centre in milk chocolate. Tropical taste since 1951.
+                    - generic [ref=e1161]: Chocolate
+              - article [ref=e1163]:
+                - link "Distributed Product tags 5 Gum Peppermint Cobalt Intense peppermint gum — sugar-free, long-lasting, sleek packaging. Gum" [ref=e1164] [cursor=pointer]:
+                  - /url: /our-products/5-gum-peppermint
+                  - generic [ref=e1165]: Distributed
+                  - generic [ref=e1168]:
+                    - list "Product tags" [ref=e1169]:
+                      - generic [ref=e1170]: 5 Gum
+                      - generic [ref=e1171]: Chewing Gum
+                    - heading "5 Gum Peppermint Cobalt" [level=3] [ref=e1172]
+                    - paragraph [ref=e1173]: Intense peppermint gum — sugar-free, long-lasting, sleek packaging.
+                    - generic [ref=e1174]: Gum
+              - article [ref=e1176]:
+                - link "Distributed Product tags Orbit Spearmint Classic spearmint gum — sugar-free, cleans teeth, freshens breath. Gum" [ref=e1177] [cursor=pointer]:
+                  - /url: /our-products/orbit-spearmint
+                  - generic [ref=e1178]: Distributed
+                  - generic [ref=e1181]:
+                    - list "Product tags" [ref=e1182]:
+                      - generic [ref=e1183]: Orbit
+                      - generic [ref=e1184]: Chewing Gum
+                    - heading "Orbit Spearmint" [level=3] [ref=e1185]
+                    - paragraph [ref=e1186]: Classic spearmint gum — sugar-free, cleans teeth, freshens breath.
+                    - generic [ref=e1187]: Gum
+              - article [ref=e1189]:
+                - link "Distributed Product tags Extra Peppermint Long-lasting peppermint gum — sugar-free, dentist recommended. Gum" [ref=e1190] [cursor=pointer]:
+                  - /url: /our-products/extra-peppermint
+                  - generic [ref=e1191]: Distributed
+                  - generic [ref=e1194]:
+                    - list "Product tags" [ref=e1195]:
+                      - generic [ref=e1196]: Extra
+                      - generic [ref=e1197]: Chewing Gum
+                    - heading "Extra Peppermint" [level=3] [ref=e1198]
+                    - paragraph [ref=e1199]: Long-lasting peppermint gum — sugar-free, dentist recommended.
+                    - generic [ref=e1200]: Gum
+              - article [ref=e1202]:
+                - link "Distributed Product tags Pringles Original Stackable potato crisps — original salted, iconic can, multiple flavours. Snacks" [ref=e1203] [cursor=pointer]:
+                  - /url: /our-products/pringles-original
+                  - generic [ref=e1204]: Distributed
+                  - generic [ref=e1207]:
+                    - list "Product tags" [ref=e1208]:
+                      - generic [ref=e1209]: Pringles
+                      - generic [ref=e1210]: Savoury Snacks
+                    - heading "Pringles Original" [level=3] [ref=e1211]
+                    - paragraph [ref=e1212]: Stackable potato crisps — original salted, iconic can, multiple flavours.
+                    - generic [ref=e1213]: Snacks
+              - article [ref=e1215]:
+                - link "Distributed Product tags Toblerone Milk Chocolate Swiss milk chocolate with honey-almond nougat. Iconic triangular shape. Since 1908. Chocolate" [ref=e1216] [cursor=pointer]:
+                  - /url: /our-products/toblerone-milk
+                  - generic [ref=e1217]: Distributed
+                  - generic [ref=e1220]:
+                    - list "Product tags" [ref=e1221]:
+                      - generic [ref=e1222]: Toblerone
+                      - generic [ref=e1223]: Chocolate & Confectionery
+                    - heading "Toblerone Milk Chocolate" [level=3] [ref=e1224]
+                    - paragraph [ref=e1225]: Swiss milk chocolate with honey-almond nougat. Iconic triangular shape. Since 1908.
+                    - generic [ref=e1226]: Chocolate
+              - article [ref=e1228]:
+                - link "Distributed Product tags Quaker Oats 500g Tin 100% whole grain oats — 500g tin, versatile, high beta-glucan. Breakfast" [ref=e1229] [cursor=pointer]:
+                  - /url: /our-products/quaker-oats-500g
+                  - generic [ref=e1230]: Distributed
+                  - generic [ref=e1233]:
+                    - list "Product tags" [ref=e1234]:
+                      - generic [ref=e1235]: Quaker Oats
+                      - generic [ref=e1236]: Breakfast & Grains
+                    - heading "Quaker Oats 500g Tin" [level=3] [ref=e1237]
+                    - paragraph [ref=e1238]: 100% whole grain oats — 500g tin, versatile, high beta-glucan.
+                    - generic [ref=e1239]: Breakfast
+              - article [ref=e1241]:
+                - link "Distributed Product tags Bragg Organic Apple Cider Vinegar 473ml Raw organic ACV with The Mother — USDA Organic, Non-GMO, Gluten-Free. Health" [ref=e1242] [cursor=pointer]:
+                  - /url: /our-products/bragg-acv-473ml
+                  - generic [ref=e1243]: Distributed
+                  - generic [ref=e1246]:
+                    - list "Product tags" [ref=e1247]:
+                      - generic [ref=e1248]: Bragg Apple Cider Vinegar
+                      - generic [ref=e1249]: Health & Wellness
+                    - heading "Bragg Organic Apple Cider Vinegar 473ml" [level=3] [ref=e1250]
+                    - paragraph [ref=e1251]: Raw organic ACV with The Mother — USDA Organic, Non-GMO, Gluten-Free.
+                    - generic [ref=e1252]: Health
+      - generic [ref=e1255]:
+        - heading "Need a specific pack size or specification?" [level=2] [ref=e1256]
+        - paragraph [ref=e1257]: Most pack sizes, shelf-life data, and certifications are available on request. Tell us what you need — we'll send the technical data sheet.
+        - generic [ref=e1258]:
+          - link "Chat on WhatsApp" [ref=e1259] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20product%20specifications%20and%20pack%20sizes.
+          - link "Send an Enquiry" [ref=e1260] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=e521]:
+    - generic [ref=e522]:
+      - generic [ref=e526]:
+        - paragraph [ref=e527]: AAA Global Foods
+        - paragraph [ref=e528]: Premium ingredients & ready-to-serve solutions for professionals
+      - generic [ref=e530]:
+        - generic [ref=e531]:
+          - heading "Contact" [level=3] [ref=e532]
+          - generic [ref=e533]:
+            - generic [ref=e538]:
+              - paragraph [ref=e539]: Singapore Headquarters
+              - paragraph [ref=e540]: "10 Ubi Crescent, #06-51 Lobby CSingapore 408564"
+            - link "+65 8910 3786" [ref=e544] [cursor=pointer]:
+              - /url: tel:+6589103786
+            - link "info@aaagf.sg" [ref=e549] [cursor=pointer]:
+              - /url: mailto:info@aaagf.sg
+            - link "Chat on WhatsApp" [ref=e553] [cursor=pointer]:
+              - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+        - navigation [ref=e557]:
+          - heading "Company" [level=3] [ref=e558]
+          - list [ref=e559]:
+            - listitem [ref=e560]:
+              - link "About Us" [ref=e561] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e562]:
+              - link "Our Brands" [ref=e563] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=e564]:
+              - link "Our Products" [ref=e565] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=e566]:
+              - link "Our Services" [ref=e567] [cursor=pointer]:
+                - /url: /our-services
+        - navigation [ref=e568]:
+          - heading "Resources" [level=3] [ref=e569]
+          - list [ref=e570]:
+            - listitem [ref=e571]:
+              - link "Product Catalogue" [ref=e572] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=e573]:
+              - link "Technical Data Sheets" [ref=e574] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=e575]:
+              - link "Certifications" [ref=e576] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=e577]:
+              - link "Freshontec Technology" [ref=e578] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=e579]:
+              - link "FAQ" [ref=e580] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - navigation [ref=e581]:
+          - heading "Partnerships" [level=3] [ref=e582]
+          - list [ref=e583]:
+            - listitem [ref=e584]:
+              - link "Become a Supplier" [ref=e585] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=e586]:
+              - link "Distribution Enquiry" [ref=e587] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=e588]:
+              - link "Private Label" [ref=e589] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=e590]:
+              - link "Food Service" [ref=e591] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=e592]:
+              - link "Retail Listing" [ref=e593] [cursor=pointer]:
+                - /url: /contact-us#retail
+        - navigation [ref=e594]:
+          - heading "Legal" [level=3] [ref=e595]
+          - list [ref=e596]:
+            - listitem [ref=e597]:
+              - link "Privacy Policy" [ref=e598] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e599]:
+              - link "Terms of Use" [ref=e600] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e601]:
+              - link "Cookie Policy" [ref=e602] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=e603]:
+              - link "Accessibility" [ref=e604] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=e606]:
+        - paragraph [ref=e607]: AAA Global Foods Pte. Ltd. · UEN 200309786E · Incorporated 1 Oct 2003
+        - paragraph [ref=e608]: © 2026 AAA Global Foods Pte. Ltd. All rights reserved.
+        - generic [ref=e609]:
+          - link "Privacy Policy" [ref=e610] [cursor=pointer]:
+            - /url: /privacy
+          - generic [aria-hidden] [ref=e611]: ·
+          - link "Terms of Use" [ref=e612] [cursor=pointer]:
+            - /url: /terms
+  - alert [ref=e1263]: Our Products | AAA Global Foods

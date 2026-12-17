@@ -1,0 +1,1666 @@
+/* =========================================================================
+   AAA Global Foods — global stylesheet
+   Theme: Forest Green · Ivory · Muted Gold
+   ========================================================================= */
+
+/* Tailwind — these three directives were MISSING, which meant NO utility,
+   component or base CSS was ever generated (site rendered unstyled). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================================
+   1. Design tokens
+   ========================================================================= */
+:root {
+  /* Brand ------------------------------------------------------------- */
+  --color-forest-green: #1b3a5c;
+  --color-forest-deep: #12293f;
+  --color-ivory: #faf9f5;
+  --color-accent: #e88d2a;
+  --color-accent-deep: #c9741f;
+  --color-accent-bright: #f5a94e;
+  --color-accent-tint: #fdf3e7;
+  --color-accent-tint-2: #f6e2c9;
+  --color-gold: #c9a227;
+  --color-gold-deep: #a37f1f;
+  --color-gold-tint: #f7ecd0;
+  --color-crimson: #e88d2a;
+  --accent: #e88d2a;
+
+  /* Surfaces & ink ---------------------------------------------------- */
+  --color-paper: #ffffff;
+  --color-paper-sunk: #f4f2ec;
+  --color-surface: #ffffff;
+  --color-surface-glass: rgb(255 255 255 / 0.72);
+  --color-surface-inverse: #1b3a5c;
+  --color-ink: #1e293b;
+  --color-ink-soft: #64748b;
+  --color-ink-faint: #94a3b8;
+  --color-ink-inverse: #faf9f5;
+  --color-hairline: #e5e1d8;
+  --color-focus: #e88d2a;
+
+  /* Spacing ----------------------------------------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Type scale -------------------------------------------------------- */
+  --step-0: 0.75rem;
+  --step-1: 1rem;
+  --step-2: 1.25rem;
+  --step-3: 1.5rem;
+  --step-4: 1.875rem;
+  --step-5: 2.25rem;
+  --step-6: 3rem;
+  --step-7: 3.75rem;
+
+  /* Fonts — next/font exposes --font-inter / --font-space-grotesk on <html> */
+  --font-body: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout ------------------------------------------------------------ */
+  --max-width: 1280px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-1: 0 1px 2px rgb(15 36 56 / 0.06);
+  --shadow-2: 0 18px 40px -22px rgb(15 36 56 / 0.35);
+}
+
+/* =========================================================================
+   2. Base element styles (must follow @tailwind base so they win)
+   ========================================================================= */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    tab-size: 2;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+      "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* clip (not hidden) so accidental horizontal overflow never creates a
+       scrollbar, while keeping position: sticky working on the header */
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  h1 { font-size: var(--step-6); }
+  h2 { font-size: var(--step-5); }
+  h3 { font-size: var(--step-4); }
+  h4 { font-size: var(--step-3); }
+  h5,
+  h6 { font-size: var(--step-2); }
+
+  p { margin: 0; }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  /* Anchor targets clear the sticky header */
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: #12293f;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* =========================================================================
+   3. Components
+   Everything lives in @layer components so Tailwind utilities (a later
+   layer) can still override these declarations.
+   ========================================================================= */
+@layer components {
+  /* ── Layout primitives ─────────────────────────────────────────────── */
+  .wrap {
+    max-width: var(--max-width);
+    margin-inline: auto;
+    padding-inline: var(--space-4);
+  }
+
+  .section {
+    padding-block: var(--space-8);
+  }
+
+  .section--ivory {
+    background-color: var(--color-ivory);
+  }
+
+  .section--white {
+    background-color: var(--color-paper);
+  }
+
+  .band-ivory {
+    background-color: var(--color-ivory);
+  }
+
+  .band-green {
+    background-color: var(--color-forest-green);
+    color: var(--color-ink-inverse);
+  }
+
+  .section-head {
+    margin-bottom: var(--space-6);
+  }
+
+  .section-head h2 {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-5);
+    font-weight: 700;
+    line-height: 1.12;
+    color: var(--color-ink);
+  }
+
+  .section-head p {
+    margin-top: var(--space-3);
+    max-width: 62ch;
+    font-size: var(--step-1);
+    color: var(--color-ink-soft);
+  }
+
+  .section-head.text-center p {
+    margin-inline: auto;
+  }
+
+  .band-green .section-head h2 {
+    color: var(--color-ink-inverse);
+  }
+
+  .band-green .section-head p {
+    color: rgb(250 249 245 / 0.78);
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    text-transform: uppercase;
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--color-accent);
+  }
+
+  .eyebrow--gold {
+    color: var(--color-accent-bright);
+  }
+
+  .spectrum-rule {
+    height: 1px;
+    background-color: var(--color-hairline);
+    margin: var(--space-3) 0;
+    border: 0;
+  }
+
+  /* ── Header / navigation ───────────────────────────────────────────── */
+  .nav-shell {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgb(250 249 245 / 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--color-hairline);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    max-width: var(--max-width);
+    margin-inline: auto;
+    padding: 0.625rem var(--space-4);
+  }
+
+  .nav__logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    color: var(--color-ink);
+    min-width: 0;
+  }
+
+  .nav__logo img {
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+  }
+
+  .nav__brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+    min-width: 0;
+  }
+
+  .nav__brand strong {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .nav__brand small {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-ink-soft);
+    white-space: nowrap;
+  }
+
+  .nav__links {
+    display: none;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  .nav__links a {
+    display: inline-block;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--color-ink-soft);
+    white-space: nowrap;
+    transition: color 0.2s ease, background-color 0.2s ease;
+  }
+
+  .nav__links a:hover {
+    color: var(--color-forest-green);
+    background-color: var(--color-accent-tint);
+  }
+
+  .nav__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-shrink: 0;
+  }
+
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.375rem;
+    height: 2.5rem;
+    min-width: 2.5rem;
+    padding: 0 0.625rem;
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease,
+      background-color 0.2s ease;
+  }
+
+  .icon-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .icon-btn kbd {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    color: var(--color-ink-faint);
+  }
+
+  /* ── Buttons ───────────────────────────────────────────────────────── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    /* NOT nowrap: an unbreakable label becomes the element's min-content
+       width, and inside a minmax(auto,1fr) grid track that forces the track
+       wider than its container — horizontal page overflow. Wrapping only
+       ever kicks in when the container is genuinely too narrow. */
+    white-space: normal;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+      color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn:active {
+    transform: translateY(0);
+  }
+
+  .btn--primary {
+    background-color: var(--color-accent);
+    color: #12293f;
+    box-shadow: 0 10px 24px -16px rgb(232 141 42 / 0.9);
+  }
+
+  .btn--primary:hover {
+    background-color: var(--color-accent-bright);
+    color: #12293f;
+  }
+
+  .btn--ghost {
+    background-color: transparent;
+    border-color: var(--color-hairline);
+    color: var(--color-ink);
+  }
+
+  .btn--ghost:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background-color: transparent;
+  }
+
+  /* Outlined CTA used inside the narrow service cards on /contact-us.
+     The label must be allowed to wrap: with .btn's white-space:nowrap the
+     card's min-content width became the full label width, the grid track
+     (minmax(auto,1fr)) refused to shrink, and the row overflowed the page. */
+  .btn-outline {
+    background-color: transparent;
+    border-color: var(--color-hairline);
+    color: var(--color-ink);
+    white-space: normal;
+    max-width: 100%;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background-color: transparent;
+  }
+
+  .btn--red {
+    background-color: var(--color-accent);
+    color: #12293f;
+  }
+
+  .btn--red:hover {
+    background-color: var(--color-accent-bright);
+    color: #12293f;
+  }
+
+  .btn--wa {
+    background-color: var(--color-forest-green);
+    color: var(--color-ivory);
+  }
+
+  .btn--wa:hover {
+    background-color: var(--color-forest-deep);
+    color: var(--color-ivory);
+  }
+
+  .btn-whatsapp {
+    background-color: var(--color-forest-green);
+    color: var(--color-ivory);
+  }
+
+  .btn-whatsapp:hover {
+    background-color: var(--color-forest-deep);
+    color: var(--color-ivory);
+  }
+
+  /* Ghost buttons that sit on a dark band */
+  .hero--dark .btn--ghost,
+  .band-green .btn--ghost {
+    border-color: rgb(250 249 245 / 0.4);
+    color: var(--color-ivory);
+  }
+
+  .hero--dark .btn--ghost:hover,
+  .band-green .btn--ghost:hover {
+    border-color: var(--color-accent-bright);
+    color: var(--color-accent-bright);
+    background-color: rgb(250 249 245 / 0.06);
+  }
+
+  /* ── Card ──────────────────────────────────────────────────────────── */
+  .card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-1);
+  }
+
+  /* ── Hero ──────────────────────────────────────────────────────────── */
+  .hero {
+    position: relative;
+    isolation: isolate;
+    /* The hero is the video background: fill the full viewport edge-to-edge. */
+    min-height: 100vh;
+    height: 100vh;
+    /* flex layout removed — content now sits over the video, left-aligned */
+    padding-block: 0;
+    padding-inline: 0;
+    overflow: hidden;
+  }
+
+  .hero--dark {
+    color: var(--color-ivory);
+    overflow: hidden;
+    /* background removed - video provides the visual, overlay is subtle beneath copy */
+  }
+
+  /* .hero__inner and .hero__visual rules removed — content positioned directly
+     over the video via the HeroGlobe component and page-level styles. */
+
+  .hero__copy {
+    max-width: 54ch;
+  }
+
+  .hero__accent {
+    color: var(--color-accent-bright);
+  }
+
+  .hero--dark .spectrum-rule {
+    background-color: rgb(250 249 245 / 0.32);
+  }
+
+  .hero__sub {
+    font-size: var(--step-1);
+    margin-top: var(--space-5);
+    color: rgb(250 249 245 / 0.82);
+    line-height: 1.65;
+  }
+
+  .hero__cta {
+    margin-top: var(--space-6);
+  }
+
+  .hero__trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    color: rgb(250 249 245 / 0.72);
+  }
+
+  .hero__trust span {
+    padding: 0.25rem 0.625rem;
+    border: 1px solid rgb(250 249 245 / 0.24);
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* ── Credentials ───────────────────────────────────────────────────── */
+  .credentials {
+    padding-block: var(--space-8);
+    background-color: var(--color-ivory);
+  }
+
+  .credentials__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .credentials__cell {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    font-size: var(--step-0);
+    color: var(--color-ink-soft);
+    line-height: 1.5;
+    min-width: 0;
+  }
+
+  .credentials__cell > span:last-child {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .credentials__cell strong {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-1);
+    font-weight: 600;
+    color: var(--color-ink);
+    margin-bottom: 0.125rem;
+  }
+
+  .credentials__icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-accent-tint);
+    color: var(--color-accent);
+  }
+
+  /* ── Stat ledger ───────────────────────────────────────────────────── */
+  .ledger {
+    padding-block: var(--space-8);
+    background-color: var(--color-paper);
+    border-block: 1px solid var(--color-hairline);
+  }
+
+  .ledger__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-6);
+    text-align: center;
+  }
+
+  .ledger__cell {
+    min-width: 0;
+  }
+
+  .ledger__num {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-5);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--color-forest-green);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .ledger__label {
+    margin-top: 0.375rem;
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-ink-soft);
+  }
+
+  /* ── Brand marquee ─────────────────────────────────────────────────── */
+  .marquee {
+    padding-block: var(--space-8);
+    background-color: var(--color-ivory);
+    overflow: hidden;
+    /* Soft edge fade so logos scroll in and out instead of being cut off */
+    -webkit-mask-image: linear-gradient(
+      90deg,
+      transparent 0,
+      #000 7%,
+      #000 93%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      90deg,
+      transparent 0,
+      #000 7%,
+      #000 93%,
+      transparent 100%
+    );
+  }
+
+  .marquee__label {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-5);
+  }
+
+  .marquee__track {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+    width: max-content;
+    padding-inline: var(--space-6);
+    animation: aaa-marquee 46s linear infinite;
+  }
+
+  .marquee__item {
+    flex: 0 0 auto;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.25s ease;
+  }
+
+  .marquee__item:hover {
+    border-bottom-color: var(--brand, var(--color-accent));
+  }
+
+  .marquee__item img {
+    display: block;
+    height: 30px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    filter: none;
+    opacity: 1;
+    transition: opacity 0.25s ease;
+  }
+
+  .marquee__item:hover img {
+    opacity: 0.68;
+  }
+
+  /* Pause the strip on hover/focus so users can read a logo without chasing it */
+  .marquee:hover .marquee__track,
+  .marquee:focus-within .marquee__track {
+    animation-play-state: paused;
+  }
+
+  @keyframes aaa-marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* ── Global presence ───────────────────────────────────────────────── */
+  .presence {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .presence__map {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.16;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .presence__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+
+  .presence__lane {
+    padding: var(--space-5);
+    border: 1px solid rgb(250 249 245 / 0.18);
+    border-radius: var(--radius-md);
+    background-color: rgb(250 249 245 / 0.05);
+    min-width: 0;
+  }
+
+  .presence__lane h3 {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-3);
+    font-weight: 600;
+    color: var(--color-ink-inverse);
+  }
+
+  .presence__lane p {
+    margin-top: var(--space-2);
+    font-size: var(--step-0);
+    color: rgb(250 249 245 / 0.78);
+    line-height: 1.6;
+  }
+
+  /* ── Reveal on scroll ──────────────────────────────────────────────── */
+  .js-enabled .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .js-enabled .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .js-enabled .reveal-delay-1 { transition-delay: 0.08s; }
+  .js-enabled .reveal-delay-2 { transition-delay: 0.16s; }
+  .js-enabled .reveal-delay-3 { transition-delay: 0.24s; }
+  .js-enabled .reveal-delay-4 { transition-delay: 0.32s; }
+  .js-enabled .reveal-delay-5 { transition-delay: 0.4s; }
+
+  /* ── Footer ────────────────────────────────────────────────────────── */
+  .footer {
+    padding-block: var(--space-16) var(--space-6);
+    background-color: var(--color-forest-green);
+    color: rgb(250 249 245 / 0.76);
+  }
+
+  .footer__grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer__brand p {
+    max-width: 46ch;
+    margin-top: var(--space-4);
+    font-size: var(--step-0);
+    line-height: 1.7;
+  }
+
+  .footer .nav__logo {
+    color: var(--color-ivory);
+  }
+
+  .footer .nav__brand small {
+    color: rgb(250 249 245 / 0.6);
+  }
+
+  .footer h4 {
+    margin-bottom: var(--space-4);
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-accent-bright);
+  }
+
+  .footer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .footer li a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2rem;
+    padding-block: 0.25rem;
+    font-size: var(--step-0);
+    color: rgb(250 249 245 / 0.74);
+    transition: color 0.2s ease;
+  }
+
+  .footer li a:hover {
+    color: var(--color-accent-bright);
+  }
+
+  .footer__bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-top: var(--space-10);
+    padding-top: var(--space-5);
+    border-top: 1px solid rgb(250 249 245 / 0.18);
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    color: rgb(250 249 245 / 0.58);
+  }
+
+  /* ── Mobile sheet ──────────────────────────────────────────────────── */
+  .sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 299;
+    background-color: rgb(10 26 43 / 0.5);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+
+  .sheet-backdrop.open {
+    opacity: 1;
+  }
+
+  .sheet {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 300;
+    display: flex;
+    flex-direction: column;
+    width: min(400px, 90vw);
+    background-color: var(--color-ivory);
+    box-shadow: -28px 0 60px -34px rgb(10 26 43 / 0.6);
+    transform: translateX(100%);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    overflow: hidden;
+  }
+
+  .sheet.open {
+    transform: none;
+  }
+
+  /* ── Contact form ──────────────────────────────────────────────────── */
+  .label {
+    display: block;
+    margin-bottom: 0.375rem;
+    font-size: var(--step-0);
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  .input {
+    display: block;
+    width: 100%;
+    padding: 0.625rem 0.75rem;
+    font-size: var(--step-1);
+    color: var(--color-ink);
+    background-color: var(--color-paper);
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-sm);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .input::placeholder {
+    color: var(--color-ink-faint);
+  }
+
+  .input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgb(232 141 42 / 0.18);
+  }
+
+  select.input,
+  textarea.input {
+    appearance: none;
+  }
+
+  textarea.input {
+    min-height: 8rem;
+    resize: vertical;
+  }
+
+  .form-error {
+    margin-top: 0.375rem;
+    font-size: var(--step-0);
+    color: #b42318;
+  }
+
+  /* ── Digital Showroom ──────────────────────────────────────────────── */
+  .showroom {
+    padding-block: var(--space-8);
+    background-color: var(--color-paper-sunk);
+    border-block: 1px solid var(--color-hairline);
+  }
+
+  .showroom__header {
+    margin-bottom: var(--space-6);
+  }
+
+  .showroom__title {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-4);
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+
+  .showroom__subtitle {
+    max-width: 60ch;
+    margin-top: 0.375rem;
+    font-size: var(--step-1);
+    color: var(--color-ink-soft);
+  }
+
+  .showroom__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+  }
+
+  .showroom__filter {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-hairline);
+    border-radius: 999px;
+    background-color: var(--color-paper);
+    font-size: var(--step-0);
+    font-weight: 600;
+    color: var(--color-ink-soft);
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease,
+      background-color 0.2s ease;
+  }
+
+  .showroom__filter:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .showroom__filter.is-active {
+    background-color: var(--color-forest-green);
+    border-color: var(--color-forest-green);
+    color: var(--color-ivory);
+  }
+
+  .showroom__stage {
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .showroom__stage.is-all {
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  }
+
+  .showroom__collection {
+    display: none;
+    min-width: 0;
+  }
+
+  .showroom__collection.is-active {
+    display: block;
+  }
+
+  .collection__hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 170px;
+    padding: var(--space-6);
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    overflow: hidden;
+    color: #ffffff;
+  }
+
+  .collection__bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .collection__content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .collection__badge {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-bottom: var(--space-3);
+    border: 1px solid rgb(255 255 255 / 0.4);
+    border-radius: 999px;
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-0);
+    font-weight: 700;
+  }
+
+  .collection__content h4 {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-4);
+    font-weight: 700;
+    color: #ffffff;
+  }
+
+  .collection__content p {
+    max-width: 52ch;
+    margin-top: 0.375rem;
+    font-size: var(--step-0);
+    line-height: 1.6;
+    color: rgb(255 255 255 / 0.82);
+  }
+
+  .collection__brands {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background-color: var(--color-paper);
+    border: 1px solid var(--color-hairline);
+    border-top: 0;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+  }
+
+  .brand-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: var(--space-4) var(--space-3);
+    border: 1px solid var(--color-hairline);
+    border-radius: var(--radius-md);
+    background-color: var(--color-paper);
+    text-align: center;
+    cursor: pointer;
+    min-width: 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .brand-card:hover,
+  .brand-card:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--collection-color, var(--color-accent));
+    box-shadow: var(--shadow-2);
+  }
+
+  .brand-card__logo {
+    display: block;
+    height: 46px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .brand-card__name {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-0);
+    font-weight: 600;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+  }
+
+  .brand-card__hint {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-accent);
+    opacity: 0.75;
+    transition: opacity 0.2s ease;
+  }
+
+  .brand-card:hover .brand-card__hint {
+    opacity: 1;
+  }
+
+  /* Showroom detail modal */
+  .showroom__detail {
+    position: fixed;
+    inset: 0;
+    z-index: 400;
+    display: grid;
+    place-items: center;
+    padding: var(--space-4);
+    background-color: rgb(10 26 43 / 0.55);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+  }
+
+  .showroom__detail.is-open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .detail__close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    border: 1px solid var(--color-hairline);
+    border-radius: 999px;
+    background-color: var(--color-paper);
+    font-size: 1.5rem;
+    line-height: 1;
+    color: var(--color-ink);
+    cursor: pointer;
+  }
+
+  .detail__content {
+    width: min(560px, 100%);
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    background-color: var(--color-paper);
+    box-shadow: var(--shadow-2);
+  }
+
+  .detail__header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-hairline);
+  }
+
+  .detail__logo {
+    height: 52px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .detail__info {
+    min-width: 0;
+  }
+
+  .detail__info h5 {
+    font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--step-4);
+    font-weight: 700;
+    color: var(--color-ink);
+  }
+
+  .detail__category {
+    margin-top: 0.25rem;
+    font-family: var(--font-mono);
+    font-size: var(--step-0);
+    color: var(--color-ink-soft);
+  }
+
+  .detail__desc {
+    margin-top: var(--space-4);
+    font-size: var(--step-1);
+    line-height: 1.65;
+    color: var(--color-ink-soft);
+  }
+
+  .detail__products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: var(--space-4);
+  }
+
+  .detail__product {
+    padding: 0.25rem 0.625rem;
+    border: 1px solid var(--color-hairline);
+    border-radius: 999px;
+    background-color: var(--color-paper-sunk);
+    font-size: var(--step-0);
+    color: var(--color-ink-soft);
+  }
+
+  /* =====================================================================
+     4. Responsive — desktop / laptop / tablet / mobile
+     ===================================================================== */
+
+  /* Nav links appear from 1024px up; below that the sheet button takes over */
+  @media (min-width: 1024px) {
+    .nav__links {
+      display: flex;
+    }
+  }
+
+  /* Row layout (≥992): the globe band bleeds to the right viewport edge —
+     the extra gutter only wasted the empty space the globe should fill. */
+  @media (min-width: 992px) {
+    .hero {
+      padding-right: 0;
+    }
+  }
+
+  /* Laptop 992–1199 */
+  @media (min-width: 992px) and (max-width: 1199px) {
+    .hero__inner {
+      width: min(450px, 100%);
+      max-width: 450px;
+    }
+
+    .nav__links a {
+      padding-inline: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .presence__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /* Desktop ≥1200 */
+  @media (min-width: 1200px) {
+    .hero {
+      flex-direction: row;
+    }
+
+    .hero__visual {
+      order: 2;
+    }
+
+    .hero__inner {
+      order: 1;
+    }
+  }
+
+  /* Tablet 768–991 — copy beneath, centred */
+  @media (min-width: 768px) and (max-width: 991px) {
+    .hero {
+      flex-direction: column;
+      gap: var(--space-6);
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero__visual {
+      order: 1;
+      flex: 0 0 auto;
+      width: min(100%, 460px);
+      height: auto;
+      aspect-ratio: 1 / 1;
+      min-width: 0;
+      margin-inline: auto;
+    }
+
+    .hero__inner {
+      order: 2;
+      flex: 0 0 auto;
+      width: 100%;
+      max-width: 100%;
+      margin-inline: auto;
+    }
+
+    .hero__copy {
+      max-width: 100%;
+    }
+
+    .hero__cta,
+    .hero__trust {
+      justify-content: center;
+    }
+
+    .hero__sub {
+      max-width: 60ch;
+      margin-inline: auto;
+    }
+
+    .nav__links a {
+      padding-inline: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .credentials__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ledger__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+
+    .presence__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .footer__brand {
+      grid-column: 1 / -1;
+    }
+
+    .section {
+      padding-block: var(--space-12);
+    }
+
+    .showroom__stage.is-all {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Mobile ≤767 */
+  @media (max-width: 767px) {
+    .hero {
+      flex-direction: column;
+      gap: var(--space-5);
+      justify-content: center;
+      padding-block: var(--space-6);
+      /* Video still owns the full first screen on phones. */
+      min-height: 100svh;
+      text-align: center;
+    }
+
+    .hero__visual {
+      order: 1;
+      flex: 0 0 auto;
+      width: min(100%, 340px);
+      height: auto;
+      aspect-ratio: 1 / 1;
+      min-width: 0;
+      margin-inline: auto;
+    }
+
+    .hero__inner {
+      order: 2;
+      flex: 0 0 auto;
+      width: 100%;
+      max-width: 100%;
+      margin-inline: auto;
+    }
+
+    .hero__copy {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .hero__sub {
+      font-size: var(--step-0);
+      max-width: 100%;
+      margin-inline: auto;
+    }
+
+    .hero__cta {
+      justify-content: center;
+    }
+
+    .hero__trust {
+      justify-content: center;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-2);
+      margin-top: var(--space-4);
+    }
+
+    .hero__trust span {
+      margin: 0;
+    }
+
+    .section {
+      padding-block: var(--space-8);
+    }
+
+    .credentials__grid,
+    .ledger__grid,
+    .presence__grid,
+    .footer__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .credentials__grid {
+      gap: var(--space-4);
+    }
+
+    .footer__grid {
+      gap: var(--space-6);
+    }
+
+    .footer {
+      padding-block: var(--space-12) var(--space-6);
+    }
+
+    .footer__bar {
+      flex-direction: column;
+      gap: var(--space-2);
+      text-align: center;
+    }
+
+    .marquee__track {
+      gap: var(--space-8);
+      animation-duration: 32s;
+    }
+
+    .collection__brands {
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      padding: var(--space-4);
+    }
+
+    .detail__content {
+      padding: var(--space-5);
+    }
+
+    .showroom__stage.is-all {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Very small screens */
+  @media (max-width: 380px) {
+    .nav__brand small {
+      display: none;
+    }
+
+    .nav__search {
+      display: none;
+    }
+  }
+}
+
+/* =========================================================================
+   5. Tailwind utility fixes
+   ========================================================================= */
+@layer utilities {
+  /* Tailwind cannot apply an opacity modifier to a var() colour (it emits
+     the solid colour instead), so these three are corrected here. */
+  .bg-crimson\/10 {
+    background-color: color-mix(
+      in srgb,
+      var(--color-accent) 10%,
+      transparent
+    );
+  }
+
+  .bg-dark\/5 {
+    background-color: color-mix(
+      in srgb,
+      var(--color-surface-inverse) 5%,
+      transparent
+    );
+  }
+
+  .hover\:bg-surface\/50:hover {
+    background-color: color-mix(
+      in srgb,
+      var(--color-surface) 50%,
+      transparent
+    );
+  }
+
+  .animate-fade-in {
+    animation: aaa-fade-in 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .animate-slide-up {
+    animation: aaa-slide-up 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes aaa-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes aaa-slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ── Cinematic Hero Text Overlay ──────────────────────────────── */
+  @keyframes cinematic-fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .cinematic-text {
+    pointer-events: none;
+  }
+
+  .cinematic-text__heading {
+    font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 6vw, 5rem);
+    letter-spacing: 0.2em;
+    color: white;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.2;
+  }
+
+  .cinematic-text__divider {
+    width: 80px;
+    height: 1px;
+    background-color: white;
+    margin: 2rem 0;
+  }
+
+  .cinematic-text__statement {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.95rem, 1.8vw, 1.5rem);
+    color: white;
+    letter-spacing: 0.05em;
+    line-height: 1.6;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    margin: 0.5rem 0;
+  }
+
+  .cinematic-text__heading {
+    animation: cinematic-fade-in-up 1s ease-out 0.3s both;
+  }
+
+  .cinematic-text__divider {
+    animation: cinematic-fade-in-up 1s ease-out 0.9s both;
+  }
+
+  .cinematic-text__statement:nth-of-type(1) {
+    animation: cinematic-fade-in-up 1s ease-out 1.2s both;
+  }
+
+  .cinematic-text__statement:nth-of-type(2) {
+    animation: cinematic-fade-in-up 1s ease-out 1.7s both;
+  }
+
+  .cinematic-text__statement:nth-of-type(3) {
+    animation: cinematic-fade-in-up 1s ease-out 2.2s both;
+  }
+
+  @media (max-width: 768px) {
+    .cinematic-text__heading {
+      letter-spacing: 0.1em;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cinematic-text__heading,
+    .cinematic-text__divider,
+    .cinematic-text__statement {
+      animation: none !important;
+    }
+  }
+
+  /* AI chat panel entrance */
+  @keyframes aa-chat-in {
+    from {
+      opacity: 0;
+      transform: translateY(16px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* =========================================================================
+   6. Unlayered overrides (win over every layer)
+   ========================================================================= */
+/* Tailwind's built-in .container is not centred and uses breakpoint
+   max-widths; make it match .wrap so every page shares one gutter. */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+}
+
+/* =========================================================================
+   7. Motion & accessibility preferences
+   ========================================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  /* The background still shows its poster frame via the CSS background. */
+  .hero-video {
+    display: none;
+  }
+
+  .marquee__track {
+    animation: none;
+    transform: none;
+  }
+
+  .js-enabled .reveal,
+  .js-enabled .reveal.visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

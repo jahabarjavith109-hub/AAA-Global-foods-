@@ -1,0 +1,266 @@
+- generic [active] [ref=f5e1]:
+  - navigation "Primary" [ref=f5e2]:
+    - link "AAA Global Foods home" [ref=f5e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f5e4]:
+        - strong [ref=f5e5]: AAA Global Foods
+        - generic [ref=f5e6]: Importer · Distributor · SG
+    - list [ref=f5e7]:
+      - link "Home" [ref=f5e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f5e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f5e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Services" [ref=f5e11] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f5e12] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f5e13]:
+      - button "Search (coming soon)" [ref=f5e14] [cursor=pointer]:
+        - generic [ref=f5e18]: ⌘K
+      - link "WhatsApp" [ref=f5e19] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f5e22]:
+    - generic [ref=f5e23]:
+      - generic [ref=f5e26]:
+        - generic [ref=f5e27]: About Us
+        - heading "Brand-name foodstuffs, moved worldwide." [level=1] [ref=f5e29]: Brand-name foodstuffs,moved worldwide.
+        - paragraph [ref=f5e30]: AAA Global Foods Pte. Ltd. is a Singapore-based importer, exporter, and distributor of brand-name foodstuffs. Incorporated in 2003 (formerly AAA Exports), the company operates from Ubi Techpark, Singapore, serving retail, food service and export markets across Asia, the Middle East and Southeast Asia.
+      - region [ref=f5e31]:
+        - generic [ref=f5e32]:
+          - generic [ref=f5e33]:
+            - generic [ref=f5e34]: Our Story
+            - heading "Since 2003 — from AAA Exports to AAA Global Foods" [level=2] [ref=f5e35]
+          - generic [ref=f5e36]:
+            - article [ref=f5e37]:
+              - heading "Two decades in food trade" [level=3] [ref=f5e38]
+              - paragraph [ref=f5e39]:
+                - text: Founded in 2003 as
+                - strong [ref=f5e40]: AAA Exports Pte. Ltd.
+                - text: ", the company built its reputation as a reliable importer and exporter of brand-name foodstuffs — moving coffee from Brazil, confectionery across the Gulf, and food preparations into South Asia."
+              - paragraph [ref=f5e41]:
+                - text: Today we operate as
+                - strong [ref=f5e42]: AAA Global Foods Pte. Ltd.
+                - text: from our Singapore headquarters at Ubi Techpark — importing, exporting and distributing the world’s most recognised food brands across Singapore, Southeast Asia, the Middle East and Bangladesh.
+              - paragraph [ref=f5e43]:
+                - text: We are a
+                - strong [ref=f5e44]: dealer in brand-name foodstuffs
+                - text: — Nestlé, Mars, Mondelez, PepsiCo and Bragg — serving retail, HORECA and export markets with genuine product, documented supply chains, and the regulatory compliance to match.
+            - complementary [ref=f5e45]:
+              - generic [ref=f5e51]:
+                - heading "Import & Export" [level=4] [ref=f5e52]
+                - paragraph [ref=f5e53]: Brazil → Singapore, Singapore → Bangladesh, Jordan, GCC
+              - generic [ref=f5e58]:
+                - heading "Regional Distribution" [level=4] [ref=f5e59]
+                - paragraph [ref=f5e60]: Singapore hub serving SEA and the Middle East
+              - generic [ref=f5e67]:
+                - heading "Authorised Dealership" [level=4] [ref=f5e68]
+                - paragraph [ref=f5e69]: Nestlé, Mars, Mondelez, PepsiCo, Bragg
+              - generic [ref=f5e73]:
+                - heading "Compliant & ACRA-Registered" [level=4] [ref=f5e74]
+                - paragraph [ref=f5e75]: UEN 200309786E, Live Company
+      - region [ref=f5e76]:
+        - generic [ref=f5e77]:
+          - generic [ref=f5e78]:
+            - generic [ref=f5e79]: Import & Export
+            - heading "Verified trade lanes" [level=2] [ref=f5e80]
+            - paragraph [ref=f5e81]: From public customs-trade records — the corridors we move through.
+          - list [ref=f5e82]:
+            - article [ref=f5e83]:
+              - heading "Brazil (Santos, Rio Grande, Navegantes, Itapoá)" [level=3] [ref=f5e84]
+              - paragraph [ref=f5e85]: → Singapore
+              - list [ref=f5e86]:
+                - listitem [ref=f5e87]: Instant coffee (NESCAFÉ Matinal, Tradição)
+                - listitem [ref=f5e88]: Green coffee beans
+              - generic [ref=f5e89]:
+                - generic [ref=f5e90]:
+                  - term [ref=f5e91]: Frequency
+                  - definition [ref=f5e92]: Monthly shipments
+                - generic [ref=f5e93]:
+                  - term [ref=f5e94]: Volume
+                  - definition [ref=f5e95]: ~27,000 kg per shipment (2023)
+            - article [ref=f5e96]:
+              - heading "Singapore" [level=3] [ref=f5e97]
+              - paragraph [ref=f5e98]: → Bangladesh (Chattogram)
+              - list [ref=f5e99]:
+                - listitem [ref=f5e100]: Food preparations NEC (HS 210690)
+                - listitem [ref=f5e101]: Potato preparations (HS 200520)
+                - listitem [ref=f5e102]: Sugar confectionery (HS 170490)
+              - generic [ref=f5e103]:
+                - generic [ref=f5e104]:
+                  - term [ref=f5e105]: Frequency
+                  - definition [ref=f5e106]: Quarterly
+                - generic [ref=f5e107]:
+                  - term [ref=f5e108]: Volume
+                  - definition [ref=f5e109]: ~$142K total (2022)
+            - article [ref=f5e110]:
+              - heading "Singapore" [level=3] [ref=f5e111]
+              - paragraph [ref=f5e112]: → Jordan (Aqaba)
+              - list [ref=f5e113]:
+                - listitem [ref=f5e114]: Food products
+                - listitem [ref=f5e115]: Confectionery
+                - listitem [ref=f5e116]: Coffee & beverages
+              - generic [ref=f5e118]:
+                - term [ref=f5e119]: Frequency
+                - definition [ref=f5e120]: Periodic
+            - article [ref=f5e121]:
+              - heading "Singapore" [level=3] [ref=f5e122]
+              - paragraph [ref=f5e123]: → UAE (Jebel Ali) → GCC redistribution
+              - list [ref=f5e124]:
+                - listitem [ref=f5e125]: Nestlé
+                - listitem [ref=f5e126]: Mars
+                - listitem [ref=f5e127]: Mondelez
+                - listitem [ref=f5e128]: PepsiCo
+                - listitem [ref=f5e129]: Bragg
+              - generic [ref=f5e131]:
+                - term [ref=f5e132]: Frequency
+                - definition [ref=f5e133]: Monthly consolidated
+      - region [ref=f5e134]:
+        - generic [ref=f5e135]:
+          - generic [ref=f5e136]:
+            - generic [ref=f5e137]: Compliance
+            - heading "Certifications" [level=2] [ref=f5e138]
+            - paragraph [ref=f5e139]: Registered, licensed and compliant — with manufacturer certifications across our distributed portfolio.
+          - list [ref=f5e140]:
+            - article [ref=f5e141]:
+              - heading "ACRA Registered" [level=3] [ref=f5e143]
+              - paragraph [ref=f5e144]: Accounting and Corporate Regulatory Authority (Singapore)
+              - paragraph [ref=f5e145]: UEN 200309786E, Live Company
+            - article [ref=f5e146]:
+              - heading "Halal (Selected Principals)" [level=3] [ref=f5e148]
+              - paragraph [ref=f5e149]: MUIS (Majlis Ugama Islam Singapura)
+              - paragraph [ref=f5e150]: Halal-certified lines in our portfolio
+            - article [ref=f5e151]:
+              - heading "HACCP (Principals)" [level=3] [ref=f5e153]
+              - paragraph [ref=f5e154]: Accredited certification bodies of principals
+              - paragraph [ref=f5e155]: Distributed brand manufacturers
+            - article [ref=f5e156]:
+              - heading "ISO 22000 (Principals)" [level=3] [ref=f5e158]
+              - paragraph [ref=f5e159]: Accredited certification bodies of principals
+              - paragraph [ref=f5e160]: Distributed brand manufacturers
+      - region [ref=f5e161]:
+        - generic [ref=f5e162]:
+          - generic [ref=f5e163]:
+            - generic [ref=f5e164]: Timeline
+            - heading "Milestones" [level=2] [ref=f5e165]
+          - list [ref=f5e166]:
+            - generic [ref=f5e167]:
+              - term [ref=f5e168]: "2003"
+              - definition [ref=f5e169]: Incorporated as AAA Exports Pte. Ltd. (UEN 200309786E)
+            - generic [ref=f5e170]:
+              - term [ref=f5e171]: "2010"
+              - definition [ref=f5e172]: Import/export licence established; first coffee lanes from Brazil
+            - generic [ref=f5e173]:
+              - term [ref=f5e174]: "2016"
+              - definition [ref=f5e175]: Regional distribution expanded across Singapore and SEA
+            - generic [ref=f5e176]:
+              - term [ref=f5e177]: "2022"
+              - definition [ref=f5e178]: Brazil → Singapore coffee trade verified (~$1.77M)
+            - generic [ref=f5e179]:
+              - term [ref=f5e180]: "2024"
+              - definition [ref=f5e181]: Singapore hub expansion at Ubi Techpark — +40% capacity
+            - generic [ref=f5e182]:
+              - term [ref=f5e183]: "2025"
+              - definition [ref=f5e184]: Gulfood 2025, Dubai World Trade Centre
+      - region [ref=f5e185]:
+        - generic [ref=f5e186]:
+          - generic [ref=f5e187]:
+            - generic [ref=f5e188]: Leadership
+            - heading "Leadership" [level=2] [ref=f5e189]
+          - article [ref=f5e191]:
+            - generic [ref=f5e192]:
+              - generic [ref=f5e193]: H
+              - generic [ref=f5e195]:
+                - heading "HM N." [level=3] [ref=f5e196]
+                - paragraph [ref=f5e197]: Director
+                - paragraph [ref=f5e198]: Director at AAA Global Foods Pte Ltd. Marketing, Import Export, Wholesaler of brand-name foodstuffs. Bridges critical trade corridors for high-demand consumer goods. Active at Gulfood 2025.
+      - generic [ref=f5e200]:
+        - heading "Want to work with us?" [level=2] [ref=f5e201]
+        - paragraph [ref=f5e202]: Import · Export · Distribution · Wholesale. One conversation starts it all.
+        - generic [ref=f5e203]:
+          - link "Chat on WhatsApp" [ref=f5e204] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products.
+          - link "Send an Enquiry" [ref=f5e205] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f5e208]:
+    - generic [ref=f5e209]:
+      - generic [ref=f5e210]:
+        - generic [ref=f5e211]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f5e212] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f5e213]:
+              - strong [ref=f5e214]: AAA Global Foods
+              - generic [ref=f5e215]: Importer · Distributor · SG
+          - paragraph [ref=f5e216]: Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate, coffee, culinary, snacks and natural food products. Import · Export · Distribution.
+        - generic [ref=f5e217]:
+          - heading "Company & Resources" [level=4] [ref=f5e218]
+          - list [ref=f5e219]:
+            - listitem [ref=f5e220]:
+              - link "About Us" [ref=f5e221] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f5e222]:
+              - link "Our Brands" [ref=f5e223] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f5e224]:
+              - link "The Catalogue" [ref=f5e225] [cursor=pointer]:
+                - /url: /our-brands#catalogue
+            - listitem [ref=f5e226]:
+              - link "Digital Showroom" [ref=f5e227] [cursor=pointer]:
+                - /url: /our-brands#showroom
+            - listitem [ref=f5e228]:
+              - link "Our Services" [ref=f5e229] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f5e230]:
+              - link "Chocolates & Confectionery" [ref=f5e231] [cursor=pointer]:
+                - /url: /our-brands#confectionery
+            - listitem [ref=f5e232]:
+              - link "Coffee & Beverages" [ref=f5e233] [cursor=pointer]:
+                - /url: /our-brands#coffee
+            - listitem [ref=f5e234]:
+              - link "Food & Cooking" [ref=f5e235] [cursor=pointer]:
+                - /url: /our-brands#food
+            - listitem [ref=f5e236]:
+              - link "Snacks & Chewing Gum" [ref=f5e237] [cursor=pointer]:
+                - /url: /our-brands#snacks
+            - listitem [ref=f5e238]:
+              - link "Natural Food Products" [ref=f5e239] [cursor=pointer]:
+                - /url: /our-brands#natural
+        - generic [ref=f5e240]:
+          - heading "Partnerships & Legal" [level=4] [ref=f5e241]
+          - list [ref=f5e242]:
+            - listitem [ref=f5e243]:
+              - link "Import & Export" [ref=f5e244] [cursor=pointer]:
+                - /url: /our-services#import-export
+            - listitem [ref=f5e245]:
+              - link "Distribution Enquiry" [ref=f5e246] [cursor=pointer]:
+                - /url: /our-services#distribution
+            - listitem [ref=f5e247]:
+              - link "Supply Chain" [ref=f5e248] [cursor=pointer]:
+                - /url: /our-services#supply-chain
+            - listitem [ref=f5e249]:
+              - link "Become a Supplier" [ref=f5e250] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f5e251]:
+              - link "Brand Enquiry" [ref=f5e252] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=f5e253]:
+              - link "Privacy Policy" [ref=f5e254] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f5e255]:
+              - link "Terms of Use" [ref=f5e256] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f5e257]:
+              - link "Cookie Policy" [ref=f5e258] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f5e259]:
+              - link "Accessibility" [ref=f5e260] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f5e261]:
+        - generic [ref=f5e262]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f5e263]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f5e264]:
+    - generic [ref=f5e269]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f5e270] [cursor=pointer]
+  - alert [ref=f5e274]

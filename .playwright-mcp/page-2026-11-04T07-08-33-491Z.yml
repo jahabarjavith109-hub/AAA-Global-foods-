@@ -1,0 +1,308 @@
+- generic [active] [ref=f22e1]:
+  - navigation "Primary" [ref=f22e2]:
+    - link "AAA Global Foods home" [ref=f22e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f22e4]:
+        - strong [ref=f22e5]: AAA Global Foods
+        - generic [ref=f22e6]: Importer · Distributor · SG
+    - list [ref=f22e7]:
+      - link "Home" [ref=f22e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f22e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f22e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f22e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f22e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f22e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f22e14]:
+      - button "Search (coming soon)" [ref=f22e15] [cursor=pointer]:
+        - generic [ref=f22e19]: ⌘K
+      - link "WhatsApp" [ref=f22e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f22e23]:
+    - generic [ref=f22e24]:
+      - generic [ref=f22e27]:
+        - generic [ref=f22e28]: Our Services
+        - heading "Four capabilities. One accountable partner." [level=1] [ref=f22e29]: Four capabilities.One accountable partner.
+        - paragraph [ref=f22e30]: Import & export management · B2B distribution across every channel · Private label manufacturing with Freshontec · Integrated supply chain solutions. Singapore HQ, India facility, verified trade lanes to GCC, Southeast Asia, Bangladesh.
+      - region [ref=f22e31]:
+        - generic [ref=f22e32]:
+          - heading "Services" [level=2] [ref=f22e34]
+          - list [ref=f22e35]:
+            - article [ref=f22e36]:
+              - heading "Import & Export" [level=3] [ref=f22e42]
+              - paragraph [ref=f22e43]: Full-cycle import/export — sourcing, docs, customs, freight, compliance.
+              - list [ref=f22e44]:
+                - listitem [ref=f22e45]:
+                  - generic [ref=f22e47]: Multi-origin sourcing (Brazil coffee, India manufacturing, global brands)
+                - listitem [ref=f22e48]:
+                  - generic [ref=f22e50]: Customs brokerage (Singapore, India, Bangladesh, Jordan, GCC)
+                - listitem [ref=f22e51]:
+                  - generic [ref=f22e53]: Freight management (ocean, air, land — FCL/LCL)
+                - listitem [ref=f22e54]:
+                  - generic [ref=f22e56]: +3 more
+              - link "Enquire about Import & Export" [ref=f22e57] [cursor=pointer]:
+                - /url: /contact-us#import-export
+            - article [ref=f22e59]:
+              - heading "Distribution & Wholesale" [level=3] [ref=f22e66]
+              - paragraph [ref=f22e67]: B2B distribution — warehousing, modern/general trade, HORECA, e-com.
+              - list [ref=f22e68]:
+                - listitem [ref=f22e69]:
+                  - generic [ref=f22e71]: Temperature-controlled warehousing (ambient, chilled, frozen)
+                - listitem [ref=f22e72]:
+                  - generic [ref=f22e74]: "Modern trade: FairPrice, Cold Storage, Giant, Sheng Siong, etc."
+                - listitem [ref=f22e75]:
+                  - generic [ref=f22e77]: "General trade: Traditional retailers, provision shops, wet markets"
+                - listitem [ref=f22e78]:
+                  - generic [ref=f22e80]: +3 more
+              - link "Enquire about Distribution & Wholesale" [ref=f22e81] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - article [ref=f22e83]:
+              - heading "Private Label & Co-Manufacturing" [level=3] [ref=f22e87]
+              - paragraph [ref=f22e88]: Custom products — formulation, pilot, scale-up, packaging, launch.
+              - list [ref=f22e89]:
+                - listitem [ref=f22e90]:
+                  - generic [ref=f22e92]: Freshontec minimal-processing technology (no heat, no preservatives)
+                - listitem [ref=f22e93]:
+                  - generic [ref=f22e95]: Recipe development & sensory optimisation
+                - listitem [ref=f22e96]:
+                  - generic [ref=f22e98]: Pilot plant trials → commercial scale-up
+                - listitem [ref=f22e99]:
+                  - generic [ref=f22e101]: +3 more
+              - link "Enquire about Private Label & Co-Manufacturing" [ref=f22e102] [cursor=pointer]:
+                - /url: /contact-us#private-label
+            - article [ref=f22e104]:
+              - heading "Supply Chain Solutions" [level=3] [ref=f22e111]
+              - paragraph [ref=f22e112]: Supply chain control tower — planning, inventory, vendors, quality, logistics.
+              - list [ref=f22e113]:
+                - listitem [ref=f22e114]:
+                  - generic [ref=f22e116]: Demand forecasting & S&OP facilitation
+                - listitem [ref=f22e117]:
+                  - generic [ref=f22e119]: Multi-origin vendor qualification & management
+                - listitem [ref=f22e120]:
+                  - generic [ref=f22e122]: Quality assurance (incoming, in-process, outgoing)
+                - listitem [ref=f22e123]:
+                  - generic [ref=f22e125]: +3 more
+              - link "Enquire about Supply Chain Solutions" [ref=f22e126] [cursor=pointer]:
+                - /url: /contact-us#supply-chain
+      - region [ref=f22e128]:
+        - generic [ref=f22e129]:
+          - heading "Service Details" [level=2] [ref=f22e131]
+          - generic [ref=f22e132]:
+            - article [ref=f22e133]:
+              - generic [ref=f22e134]:
+                - generic [ref=f22e135]:
+                  - generic [ref=f22e136]: import export
+                  - heading "Import & Export" [level=3] [ref=f22e137]
+                - paragraph [ref=f22e138]: End-to-end import and export management for food and beverage products. We handle sourcing, documentation, customs clearance, freight forwarding, and regulatory compliance across Singapore, India, Brazil, Bangladesh, Jordan, and the GCC. 20+ years of trade lane expertise.
+                - list [ref=f22e139]:
+                  - listitem [ref=f22e140]:
+                    - generic [ref=f22e142]: Multi-origin sourcing (Brazil coffee, India manufacturing, global brands)
+                  - listitem [ref=f22e143]:
+                    - generic [ref=f22e145]: Customs brokerage (Singapore, India, Bangladesh, Jordan, GCC)
+                  - listitem [ref=f22e146]:
+                    - generic [ref=f22e148]: Freight management (ocean, air, land — FCL/LCL)
+                  - listitem [ref=f22e149]:
+                    - generic [ref=f22e151]: Regulatory compliance (SFA, FSSAI, Halal, FDA, GCC standards)
+                  - listitem [ref=f22e152]:
+                    - generic [ref=f22e154]: Trade finance coordination (LCs, documentary collections)
+                  - listitem [ref=f22e155]:
+                    - generic [ref=f22e157]: Risk management (currency, quality, logistics)
+                - generic [ref=f22e158]:
+                  - generic [ref=f22e159]: "Target:"
+                  - generic [ref=f22e160]: Food manufacturers seeking market entry
+                  - generic [ref=f22e161]: Brands needing reliable import partners
+                  - generic [ref=f22e162]: Distributors requiring supply chain stability
+                - link "Start an Enquiry" [ref=f22e163] [cursor=pointer]:
+                  - /url: /contact-us#import-export
+            - article [ref=f22e166]:
+              - generic [ref=f22e167]:
+                - generic [ref=f22e168]:
+                  - generic [ref=f22e169]: distribution
+                  - heading "Distribution & Wholesale" [level=3] [ref=f22e170]
+                - paragraph [ref=f22e171]: B2B distribution network across Singapore and regional markets. Warehousing at Ubi Techpark, last-mile delivery, modern trade (supermarkets, hypermarkets), general trade (traditional retailers, wet markets), food service (HORECA), and e-commerce fulfilment.
+                - list [ref=f22e172]:
+                  - listitem [ref=f22e173]:
+                    - generic [ref=f22e175]: Temperature-controlled warehousing (ambient, chilled, frozen)
+                  - listitem [ref=f22e176]:
+                    - generic [ref=f22e178]: "Modern trade: FairPrice, Cold Storage, Giant, Sheng Siong, etc."
+                  - listitem [ref=f22e179]:
+                    - generic [ref=f22e181]: "General trade: Traditional retailers, provision shops, wet markets"
+                  - listitem [ref=f22e182]:
+                    - generic [ref=f22e184]: "Food service: Hotels, restaurants, cafés, catering, airlines"
+                  - listitem [ref=f22e185]:
+                    - generic [ref=f22e187]: "E-commerce fulfilment: Lazada, Shopee, RedMart, brand D2C"
+                  - listitem [ref=f22e188]:
+                    - generic [ref=f22e190]: Inventory management & demand forecasting
+                - generic [ref=f22e191]:
+                  - generic [ref=f22e192]: "Target:"
+                  - generic [ref=f22e193]: Brands seeking Singapore/SEA distribution
+                  - generic [ref=f22e194]: Food service operators needing reliable supply
+                  - generic [ref=f22e195]: E-commerce sellers requiring fulfilment
+                - link "Start an Enquiry" [ref=f22e196] [cursor=pointer]:
+                  - /url: /contact-us#distribution
+            - article [ref=f22e199]:
+              - generic [ref=f22e200]:
+                - generic [ref=f22e201]:
+                  - generic [ref=f22e202]: private label
+                  - heading "Private Label & Co-Manufacturing" [level=3] [ref=f22e203]
+                - paragraph [ref=f22e204]: Custom product development and manufacturing at our Freshontec facility in Noida, India. From concept to commercialisation — recipe formulation, pilot runs, scale-up, packaging design, regulatory approvals, and launch support. Minimum order quantities apply.
+                - list [ref=f22e205]:
+                  - listitem [ref=f22e206]:
+                    - generic [ref=f22e208]: Freshontec minimal-processing technology (no heat, no preservatives)
+                  - listitem [ref=f22e209]:
+                    - generic [ref=f22e211]: Recipe development & sensory optimisation
+                  - listitem [ref=f22e212]:
+                    - generic [ref=f22e214]: Pilot plant trials → commercial scale-up
+                  - listitem [ref=f22e215]:
+                    - generic [ref=f22e217]: Custom packaging (pouches, tubs, bottles, tins)
+                  - listitem [ref=f22e218]:
+                    - generic [ref=f22e220]: Halal, HACCP, ISO 22000, organic certification support
+                  - listitem [ref=f22e221]:
+                    - generic [ref=f22e223]: Shelf-life validation & stability studies
+                - generic [ref=f22e224]:
+                  - generic [ref=f22e225]: "Target:"
+                  - generic [ref=f22e226]: Retailers developing own-brand ranges
+                  - generic [ref=f22e227]: Food service chains needing proprietary products
+                  - generic [ref=f22e228]: Startups launching clean-label products
+                  - generic [ref=f22e229]: Brands seeking clean-label manufacturing
+                - link "Start an Enquiry" [ref=f22e230] [cursor=pointer]:
+                  - /url: /contact-us#private-label
+            - article [ref=f22e233]:
+              - generic [ref=f22e234]:
+                - generic [ref=f22e235]:
+                  - generic [ref=f22e236]: supply chain
+                  - heading "Supply Chain Solutions" [level=3] [ref=f22e237]
+                - paragraph [ref=f22e238]: Integrated supply chain management — demand planning, inventory optimisation, vendor management, quality assurance, and logistics orchestration. We act as your Singapore-based supply chain control tower for multi-origin, multi-market food operations.
+                - list [ref=f22e239]:
+                  - listitem [ref=f22e240]:
+                    - generic [ref=f22e242]: Demand forecasting & S&OP facilitation
+                  - listitem [ref=f22e243]:
+                    - generic [ref=f22e245]: Multi-origin vendor qualification & management
+                  - listitem [ref=f22e246]:
+                    - generic [ref=f22e248]: Quality assurance (incoming, in-process, outgoing)
+                  - listitem [ref=f22e249]:
+                    - generic [ref=f22e251]: Logistics optimisation (route, mode, consolidation)
+                  - listitem [ref=f22e252]:
+                    - generic [ref=f22e254]: Track & trace visibility (origin to shelf)
+                  - listitem [ref=f22e255]:
+                    - generic [ref=f22e257]: Contingency planning & supply resilience
+                - generic [ref=f22e258]:
+                  - generic [ref=f22e259]: "Target:"
+                  - generic [ref=f22e260]: Multi-market food brands
+                  - generic [ref=f22e261]: Companies consolidating SEA supply chains
+                  - generic [ref=f22e262]: Businesses needing supply resilience
+                - link "Start an Enquiry" [ref=f22e263] [cursor=pointer]:
+                  - /url: /contact-us#supply-chain
+      - region [ref=f22e266]:
+        - generic [ref=f22e267]:
+          - generic [ref=f22e268]:
+            - heading "How We Work" [level=2] [ref=f22e269]
+            - paragraph [ref=f22e270]: From first conversation to ongoing partnership — structured, transparent, accountable.
+          - list [ref=f22e271]:
+            - article [ref=f22e272]:
+              - generic [ref=f22e273]: "01"
+              - heading "Discover" [level=3] [ref=f22e274]
+              - paragraph [ref=f22e275]: Needs assessment, category analysis, market fit evaluation
+            - article [ref=f22e276]:
+              - generic [ref=f22e277]: "02"
+              - heading "Propose" [level=3] [ref=f22e278]
+              - paragraph [ref=f22e279]: Customised solution, commercial terms, timeline, compliance check
+            - article [ref=f22e280]:
+              - generic [ref=f22e281]: "03"
+              - heading "Execute" [level=3] [ref=f22e282]
+              - paragraph [ref=f22e283]: Onboarding, documentation, first shipment, quality validation
+            - article [ref=f22e284]:
+              - generic [ref=f22e285]: "04"
+              - heading "Optimise" [level=3] [ref=f22e286]
+              - paragraph [ref=f22e287]: Performance review, demand forecasting, continuous improvement
+      - generic [ref=f22e289]:
+        - heading "Which service fits your need?" [level=2] [ref=f22e290]
+        - paragraph [ref=f22e291]: Import & export · Distribution · Private label · Supply chain. One conversation starts it all.
+        - generic [ref=f22e292]:
+          - link "Chat on WhatsApp" [ref=f22e293] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20discuss%20your%20services.
+          - link "Send an Enquiry" [ref=f22e294] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f22e297]:
+    - generic [ref=f22e298]:
+      - generic [ref=f22e299]:
+        - generic [ref=f22e300]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f22e301] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f22e302]:
+              - strong [ref=f22e303]: AAA Global Foods
+              - generic [ref=f22e304]: Importer · Distributor · SG
+          - paragraph [ref=f22e305]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f22e306]:
+          - heading "Company & Resources" [level=4] [ref=f22e307]
+          - list [ref=f22e308]:
+            - listitem [ref=f22e309]:
+              - link "About Us" [ref=f22e310] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f22e311]:
+              - link "Our Brands" [ref=f22e312] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f22e313]:
+              - link "Our Products" [ref=f22e314] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f22e315]:
+              - link "Our Services" [ref=f22e316] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f22e317]:
+              - link "Product Catalogue" [ref=f22e318] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f22e319]:
+              - link "Technical Data Sheets" [ref=f22e320] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f22e321]:
+              - link "Certifications" [ref=f22e322] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f22e323]:
+              - link "Freshontec Technology" [ref=f22e324] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f22e325]:
+              - link "FAQ" [ref=f22e326] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f22e327]:
+          - heading "Partnerships & Legal" [level=4] [ref=f22e328]
+          - list [ref=f22e329]:
+            - listitem [ref=f22e330]:
+              - link "Become a Supplier" [ref=f22e331] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f22e332]:
+              - link "Distribution Enquiry" [ref=f22e333] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f22e334]:
+              - link "Private Label" [ref=f22e335] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f22e336]:
+              - link "Food Service" [ref=f22e337] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f22e338]:
+              - link "Retail Listing" [ref=f22e339] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f22e340]:
+              - link "Privacy Policy" [ref=f22e341] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f22e342]:
+              - link "Terms of Use" [ref=f22e343] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f22e344]:
+              - link "Cookie Policy" [ref=f22e345] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f22e346]:
+              - link "Accessibility" [ref=f22e347] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f22e348]:
+        - generic [ref=f22e349]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f22e350]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f22e351]:
+    - generic [ref=f22e356]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f22e357] [cursor=pointer]
+  - alert [ref=f22e361]

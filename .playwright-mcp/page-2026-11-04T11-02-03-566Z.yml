@@ -1,0 +1,417 @@
+- generic [active] [ref=f46e1]:
+  - navigation "Primary" [ref=f46e2]:
+    - link "AAA Global Foods home" [ref=f46e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f46e4]:
+        - strong [ref=f46e5]: AAA Global Foods
+        - generic [ref=f46e6]: Importer · Distributor · SG
+    - list [ref=f46e7]:
+      - link "Home" [ref=f46e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f46e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f46e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f46e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f46e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f46e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f46e14]:
+      - button "Search (coming soon)" [ref=f46e15] [cursor=pointer]:
+        - generic [ref=f46e19]: ⌘K
+      - link "WhatsApp" [ref=f46e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f46e23]:
+    - generic [ref=f46e26]:
+      - generic [ref=f46e27]:
+        - generic [ref=f46e28]: Est. 2003 · Singapore · India
+        - heading "Food that travels well" [level=1] [ref=f46e29]: Food thattravels well
+        - paragraph [ref=f46e30]: AAA Global Foods moves premium ingredients and ready-to-serve solutions across borders. From our Freshontec facility in India to Singapore hub, onward to GCC, Southeast Asia, and beyond — no heat, no preservatives, just freshness preserved.
+        - generic [ref=f46e31]:
+          - link "Explore Products" [ref=f46e32] [cursor=pointer]:
+            - /url: /our-products
+          - link "Chat on WhatsApp" [ref=f46e35] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+      - generic [ref=f46e40]:
+        - generic [ref=f46e46]:
+          - heading "Singapore HQ" [level=3] [ref=f46e47]
+          - paragraph [ref=f46e48]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark 408564Regional command centre · Warehousing · Cold chain"
+        - generic [ref=f46e53]:
+          - heading "Freshontec Facility" [level=3] [ref=f46e54]
+          - paragraph [ref=f46e55]: Noida, India · Minimal processing · No heat · No preservativesHummus · Guacamole · Juices · Aamras · Aam Panna
+        - generic [ref=f46e62]:
+          - heading "Verified Trade Lanes" [level=3] [ref=f46e63]
+          - paragraph [ref=f46e64]: Brazil → Singapore (instant coffee, $1.77M)Singapore → Bangladesh (food prep, $142K)Singapore → Jordan & GCC (edible oils, AAA Foods)
+        - generic [ref=f46e70]:
+          - heading "Certifications" [level=3] [ref=f46e71]
+          - paragraph [ref=f46e72]: Halal (MUIS) · HACCP · ISO 22000 · ACRA Live CompanyUEN 200309786E · 23 years operating
+    - list [ref=f46e78]:
+      - generic [ref=f46e79]:
+        - term [ref=f46e80]: 23+
+        - definition [ref=f46e81]: Years in Operation
+      - generic [ref=f46e82]:
+        - term [ref=f46e83]: "2"
+        - definition [ref=f46e84]: Offices
+      - generic [ref=f46e85]:
+        - term [ref=f46e86]: "10"
+        - definition [ref=f46e87]: Product Families
+      - generic [ref=f46e88]:
+        - term [ref=f46e89]: 7+
+        - definition [ref=f46e90]: Active Markets
+      - generic [ref=f46e91]:
+        - term [ref=f46e92]: "19"
+        - definition [ref=f46e93]: Brands Distributed
+      - generic [ref=f46e94]:
+        - term [ref=f46e95]: 5+
+        - definition [ref=f46e96]: Trade Lanes
+    - region [ref=f46e97]:
+      - generic [ref=f46e98]:
+        - generic [ref=f46e99]:
+          - heading "Source → Make → Move → Supply" [level=2] [ref=f46e100]
+          - paragraph [ref=f46e101]: Four integrated capabilities — one accountable partner.
+        - generic [ref=f46e102]:
+          - article [ref=f46e103]:
+            - generic [ref=f46e104]:
+              - generic [ref=f46e105]: "01"
+              - heading "Source" [level=3] [ref=f46e106]
+              - paragraph [ref=f46e107]: We identify and qualify origins for every ingredient and brand — Brazilian coffee farms, Indian mango orchards, Swiss chocolate ateliers, American organic vineyards. Direct relationships, transparent pricing, contractual supply security.
+              - list [ref=f46e108]:
+                - listitem [ref=f46e109]: "Brazil → Singapore: NESCAFÉ instant coffee (verified $1.77M)"
+                - listitem [ref=f46e112]: "India: AAA Foods produce (mango, sugarcane, chickpeas, avocado)"
+                - listitem [ref=f46e115]: "Global brands: Nestlé, Mars, Mondelez, PepsiCo, Bragg"
+            - img "Brazil to Singapore trade flow" [ref=f46e119]:
+              - generic [ref=f46e121]: BRAZIL
+              - generic [ref=f46e122]: Santos Port
+              - generic [ref=f46e125]: SINGAPORE
+              - generic [ref=f46e126]: Ubi Techpark
+          - article [ref=f46e129]:
+            - img "Freshontec minimal processing flow" [ref=f46e131]:
+              - generic [ref=f46e133]: COLD
+              - generic [ref=f46e134]: PROCESSING
+              - generic [ref=f46e135]: ≤40°C
+              - generic [ref=f46e137]: PACKAGE
+              - generic [ref=f46e138]: MODIFIED
+              - generic [ref=f46e139]: ATMOSPHERE
+              - generic [ref=f46e141]: CHILL
+              - generic [ref=f46e142]: RAPID
+              - generic [ref=f46e143]: 0–4°C
+            - generic [ref=f46e144]:
+              - generic [ref=f46e145]: "02"
+              - heading "Make" [level=3] [ref=f46e146]
+              - paragraph [ref=f46e147]: "Our Freshontec facility in Noida applies minimal processing — no heat pasteurisation, no artificial preservatives. Cold processing, hurdle technology, modified atmosphere packaging. Result: hummus, guacamole, juices that taste fresh-made with 30–90 day shelf life."
+              - list [ref=f46e148]:
+                - listitem [ref=f46e149]: No heat · No preservatives · Clean label
+                - listitem [ref=f46e153]: Halal (MUIS) · HACCP · ISO 22000 certified
+                - listitem [ref=f46e157]: 9 hummus · 7 avocado · 10 juice variants
+          - article [ref=f46e161]:
+            - generic [ref=f46e162]:
+              - generic [ref=f46e163]: "03"
+              - heading "Move" [level=3] [ref=f46e164]
+              - paragraph [ref=f46e165]: Multi-modal logistics from origin to destination — ocean FCL/LCL, air freight, temperature-controlled trucking. Customs clearance in Singapore, India, Bangladesh, Jordan, GCC. Track-and-trace visibility. Contingency routing for supply resilience.
+              - list [ref=f46e166]:
+                - listitem [ref=f46e167]: "Singapore Ubi Techpark: ambient, chilled, frozen warehousing"
+                - listitem [ref=f46e173]: Jebel Ali → GCC redistribution hub
+                - listitem [ref=f46e179]: "Verified lanes: SG→BD, SG→JO, BR→SG"
+            - img "Singapore to global logistics flow" [ref=f46e186]:
+              - generic [ref=f46e188]: SINGAPORE
+              - generic [ref=f46e189]: Ubi Techpark
+              - generic [ref=f46e192]: GCC
+              - generic [ref=f46e193]: Jebel Ali
+              - generic [ref=f46e196]: BANGLADESH
+              - generic [ref=f46e197]: Chattogram
+              - generic [ref=f46e199]: INDIA
+              - generic [ref=f46e200]: Noida Mfg
+          - article [ref=f46e201]:
+            - img "Supply distribution channels" [ref=f46e203]:
+              - generic [ref=f46e205]: HUB
+              - generic [ref=f46e206]: Ubi Techpark
+              - generic [ref=f46e208]: MODERN
+              - generic [ref=f46e209]: TRADE
+              - generic [ref=f46e212]: HORECA
+              - generic [ref=f46e215]: GENERAL
+              - generic [ref=f46e216]: TRADE
+              - generic [ref=f46e219]: E-COM
+            - generic [ref=f46e221]:
+              - generic [ref=f46e222]: "04"
+              - heading "Supply" [level=3] [ref=f46e223]
+              - paragraph [ref=f46e224]: Last-mile distribution across every channel — modern trade (FairPrice, Cold Storage, Giant), general trade (provision shops, wet markets), food service (hotels, restaurants, airlines), e-commerce (Lazada, Shopee, RedMart, D2C). Demand forecasting, inventory management, merchandising support.
+              - list [ref=f46e225]:
+                - listitem [ref=f46e226]: "Modern trade: 500+ outlets across Singapore"
+                - listitem [ref=f46e231]: "HORECA: hotels, restaurants, catering, airlines"
+                - listitem [ref=f46e236]: "E-com fulfilment: Lazada, Shopee, RedMart, brand D2C"
+    - region [ref=f46e241]:
+      - generic [ref=f46e242]:
+        - generic [ref=f46e243]:
+          - heading "Our Brands" [level=2] [ref=f46e244]
+          - paragraph [ref=f46e245]: One flagship brand built on Freshontec. Nineteen distributed lines from five global houses.
+        - generic [ref=f46e246]:
+          - article [ref=f46e247]:
+            - generic [ref=f46e250]:
+              - heading "AAA Foods" [level=3] [ref=f46e251]
+              - paragraph [ref=f46e252]: Own Brand · Est. 2021
+            - paragraph [ref=f46e253]: Premium ingredients and ready-to-serve solutions for professionals. Freshontec minimal processing — no heat, no preservatives. Halal (MUIS), HACCP, ISO 22000 certified. Manufactured in India, distributed globally.
+            - list "AAA Foods product families" [ref=f46e254]:
+              - generic [ref=f46e255]: Hummus
+              - generic [ref=f46e256]: Avocado & Guacamole
+              - generic [ref=f46e257]: Cold-Pressed Juices
+            - link "View AAA Foods Range" [ref=f46e258] [cursor=pointer]:
+              - /url: /our-brands#aaa-foods
+          - article [ref=f46e261]:
+            - heading "Brands We Represent" [level=3] [ref=f46e266]
+            - paragraph [ref=f46e267]: Authorised distributor for five global houses across Singapore and regional markets. Portfolio spans chocolate, coffee, culinary, snacks, gum, breakfast, and wellness.
+            - list "Distributed brand houses" [ref=f46e268]:
+              - generic [ref=f46e269]:
+                - generic [ref=f46e270]: Nestlé
+                - generic [ref=f46e271]: 10 lines
+              - generic [ref=f46e272]:
+                - generic [ref=f46e273]: Mars
+                - generic [ref=f46e274]: 6 lines
+              - generic [ref=f46e275]:
+                - generic [ref=f46e276]: Mondelez International
+                - generic [ref=f46e277]: 1 line
+              - generic [ref=f46e278]:
+                - generic [ref=f46e279]: PepsiCo
+                - generic [ref=f46e280]: 1 line
+              - generic [ref=f46e281]:
+                - generic [ref=f46e282]: Bragg Live Food Products
+                - generic [ref=f46e283]: 1 line
+            - link "View Distributed Portfolio" [ref=f46e284] [cursor=pointer]:
+              - /url: /our-brands#distributed
+    - region [ref=f46e287]:
+      - generic [ref=f46e288]:
+        - generic [ref=f46e289]:
+          - heading "Product Families" [level=2] [ref=f46e290]
+          - paragraph [ref=f46e291]: Twenty-six AAA Foods SKUs across three families. Nineteen distributed lines across seven categories.
+        - list [ref=f46e292]:
+          - article [ref=f46e293]:
+            - generic [ref=f46e294]: 9 SKUs
+            - generic [ref=f46e297]:
+              - list "Hummus tags" [ref=f46e298]:
+                - generic [ref=f46e299]: plant-based
+                - generic [ref=f46e300]: protein-rich
+                - generic [ref=f46e301]: ready-to-serve
+              - heading "Hummus" [level=3] [ref=f46e302]
+              - paragraph [ref=f46e303]: Premium hummus made with select chickpeas, tahini, and olive oil. Freshontec processed for extended shelf life without preservatives. Nine flavours including classic, beetroot, roasted red pepper, and customised blends.
+              - link "View 9 products" [ref=f46e304] [cursor=pointer]:
+                - /url: /our-products?family=hummus
+          - article [ref=f46e307]:
+            - generic [ref=f46e308]: 7 SKUs
+            - generic [ref=f46e311]:
+              - list "Avocado & Guacamole tags" [ref=f46e312]:
+                - generic [ref=f46e313]: plant-based
+                - generic [ref=f46e314]: healthy-fats
+                - generic [ref=f46e315]: ready-to-serve
+              - heading "Avocado & Guacamole" [level=3] [ref=f46e316]
+              - paragraph [ref=f46e317]: "Hass avocado-based products: avocado paste for custom guacamole, classic guacamole, and customised guacamole blends. Freshontec processed to maintain colour, texture, and nutrition."
+              - link "View 7 products" [ref=f46e318] [cursor=pointer]:
+                - /url: /our-products?family=avocado
+          - article [ref=f46e321]:
+            - generic [ref=f46e322]: 10 SKUs
+            - generic [ref=f46e325]:
+              - list "Cold-Pressed Juices tags" [ref=f46e326]:
+                - generic [ref=f46e327]: cold-pressed
+                - generic [ref=f46e328]: no-added-sugar
+                - generic [ref=f46e329]: vitamin-rich
+              - heading "Cold-Pressed Juices" [level=3] [ref=f46e330]
+              - paragraph [ref=f46e331]: "Cold-pressed fruit and vegetable juices: sugarcane, watermelon, mixed fruit, ABC (apple-beetroot-carrot), Valencia orange, apple, pomegranate, Aamras (mango), Aam Panna (green mango), and pineapple. No added sugar, no preservatives."
+              - link "View 10 products" [ref=f46e332] [cursor=pointer]:
+                - /url: /our-products?family=juice
+          - article [ref=f46e335]:
+            - generic [ref=f46e336]: 6 SKUs
+            - generic [ref=f46e339]:
+              - list "Chocolate & Confectionery tags" [ref=f46e340]:
+                - generic [ref=f46e341]: indulgence
+                - generic [ref=f46e342]: gifting
+                - generic [ref=f46e343]: impulse
+              - heading "Chocolate & Confectionery" [level=3] [ref=f46e344]
+              - paragraph [ref=f46e345]: Premium chocolate bars and confectionery from Nestlé, Mars, and Mondelez. Includes KitKat, Snickers, Bounty, Toblerone, and more.
+              - link "View 6 products" [ref=f46e346] [cursor=pointer]:
+                - /url: /our-products?family=chocolate
+          - article [ref=f46e349]:
+            - generic [ref=f46e350]: 5 SKUs
+            - generic [ref=f46e353]:
+              - list "Coffee tags" [ref=f46e354]:
+                - generic [ref=f46e355]: beverages
+                - generic [ref=f46e356]: hot-drinks
+                - generic [ref=f46e357]: food-service
+              - heading "Coffee" [level=3] [ref=f46e358]
+              - paragraph [ref=f46e359]: "NESCAFÉ instant coffee range: Classic, Original, Matinal, Tradição, and 3-in-1 mixes. Multiple roast profiles and formats."
+              - link "View 5 products" [ref=f46e360] [cursor=pointer]:
+                - /url: /our-products?family=coffee
+          - article [ref=f46e363]:
+            - generic [ref=f46e364]: 2 SKUs
+            - generic [ref=f46e367]:
+              - list "Ready-to-Drink Beverages tags" [ref=f46e368]:
+                - generic [ref=f46e369]: cold-drinks
+                - generic [ref=f46e370]: on-the-go
+                - generic [ref=f46e371]: food-service
+              - heading "Ready-to-Drink Beverages" [level=3] [ref=f46e372]
+              - paragraph [ref=f46e373]: NESCAFÉ and Milo ready-to-drink formats. Chilled and ambient coffee and chocolate malt beverages.
+              - link "View 2 products" [ref=f46e374] [cursor=pointer]:
+                - /url: /our-products?family=beverages
+          - article [ref=f46e377]:
+            - generic [ref=f46e378]: 1 SKUs
+            - generic [ref=f46e381]:
+              - list "Culinary & Instant Meals tags" [ref=f46e382]:
+                - generic [ref=f46e383]: cooking-aids
+                - generic [ref=f46e384]: meal-solutions
+                - generic [ref=f46e385]: food-service
+              - heading "Culinary & Instant Meals" [level=3] [ref=f46e386]
+              - paragraph [ref=f46e387]: Maggi seasonings, instant noodles, sauces, and recipe mixes. Professional and retail formats.
+              - link "View 1 products" [ref=f46e388] [cursor=pointer]:
+                - /url: /our-products?family=culinary
+          - article [ref=f46e391]:
+            - generic [ref=f46e392]: 1 SKUs
+            - generic [ref=f46e395]:
+              - list "Dairy Alternatives tags" [ref=f46e396]:
+                - generic [ref=f46e397]: non-dairy
+                - generic [ref=f46e398]: coffee-companion
+                - generic [ref=f46e399]: food-service
+              - heading "Dairy Alternatives" [level=3] [ref=f46e400]
+              - paragraph [ref=f46e401]: Coffee-mate non-dairy creamers in liquid and powder formats for coffee and tea.
+              - link "View 1 products" [ref=f46e402] [cursor=pointer]:
+                - /url: /our-products?family=dairy-alternatives
+          - article [ref=f46e405]:
+            - generic [ref=f46e406]: 3 SKUs
+            - generic [ref=f46e409]:
+              - list "Chewing Gum tags" [ref=f46e410]:
+                - generic [ref=f46e411]: oral-care
+                - generic [ref=f46e412]: impulse
+                - generic [ref=f46e413]: sugar-free
+              - heading "Chewing Gum" [level=3] [ref=f46e414]
+              - paragraph [ref=f46e415]: "Mars sugar-free gum portfolio: 5 Gum, Orbit, and Extra. Long-lasting flavour, oral care benefits."
+              - link "View 3 products" [ref=f46e416] [cursor=pointer]:
+                - /url: /our-products?family=gum
+          - article [ref=f46e419]:
+            - generic [ref=f46e420]: 1 SKUs
+            - generic [ref=f46e423]:
+              - list "Savoury Snacks tags" [ref=f46e424]:
+                - generic [ref=f46e425]: savoury
+                - generic [ref=f46e426]: sharing
+                - generic [ref=f46e427]: iconic-packaging
+              - heading "Savoury Snacks" [level=3] [ref=f46e428]
+              - paragraph [ref=f46e429]: Pringles stackable potato crisps in multiple flavours. Iconic can packaging.
+              - link "View 1 products" [ref=f46e430] [cursor=pointer]:
+                - /url: /our-products?family=snacks
+          - article [ref=f46e433]:
+            - generic [ref=f46e434]: 1 SKUs
+            - generic [ref=f46e437]:
+              - list "Breakfast & Grains tags" [ref=f46e438]:
+                - generic [ref=f46e439]: whole-grain
+                - generic [ref=f46e440]: breakfast
+                - generic [ref=f46e441]: versatile
+              - heading "Breakfast & Grains" [level=3] [ref=f46e442]
+              - paragraph [ref=f46e443]: Quaker Oats 500g tins. Whole grain oats for porridge, baking, and cooking.
+              - link "View 1 products" [ref=f46e444] [cursor=pointer]:
+                - /url: /our-products?family=breakfast
+          - article [ref=f46e447]:
+            - generic [ref=f46e448]: 1 SKUs
+            - generic [ref=f46e451]:
+              - list "Health & Wellness tags" [ref=f46e452]:
+                - generic [ref=f46e453]: organic
+                - generic [ref=f46e454]: wellness
+                - generic [ref=f46e455]: vinegar
+              - heading "Health & Wellness" [level=3] [ref=f46e456]
+              - paragraph [ref=f46e457]: Bragg organic apple cider vinegar with The Mother. Raw, unfiltered, certified organic.
+              - link "View 1 products" [ref=f46e458] [cursor=pointer]:
+                - /url: /our-products?family=health
+        - link "All Products" [ref=f46e462] [cursor=pointer]:
+          - /url: /our-products
+    - region [ref=f46e465]:
+      - generic [ref=f46e467]:
+        - generic [ref=f46e468]: Technology
+        - heading "Freshontec Minimal processing. Maximum freshness." [level=2] [ref=f46e469]: FreshontecMinimal processing.Maximum freshness.
+        - paragraph [ref=f46e470]: "No heat pasteurisation. No artificial preservatives. Cold processing, hurdle technology, modified atmosphere packaging. The result: hummus, guacamole, and juices that taste fresh-made with 30–90 day refrigerated shelf life."
+        - list "Freshontec benefits" [ref=f46e471]:
+          - generic [ref=f46e472]: No heat
+          - generic [ref=f46e473]: No preservatives
+          - generic [ref=f46e474]: Clean label
+          - generic [ref=f46e475]: Nutrient retention
+          - generic [ref=f46e476]: Natural colour
+          - generic [ref=f46e477]: Extended shelf life
+        - link "Learn how it works" [ref=f46e478] [cursor=pointer]:
+          - /url: /about-us#technology
+    - region [ref=f46e482]:
+      - generic [ref=f46e483]:
+        - heading "Ready to source, supply, or co-create?" [level=2] [ref=f46e484]
+        - paragraph [ref=f46e485]: Import & export · Distribution · Private label · Supply chain. One conversation starts it all.
+        - generic [ref=f46e486]:
+          - link "Chat on WhatsApp" [ref=f46e487] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services.
+          - link "Send an Enquiry" [ref=f46e491] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f46e494]:
+    - generic [ref=f46e495]:
+      - generic [ref=f46e496]:
+        - generic [ref=f46e497]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f46e498] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f46e499]:
+              - strong [ref=f46e500]: AAA Global Foods
+              - generic [ref=f46e501]: Importer · Distributor · SG
+          - paragraph [ref=f46e502]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f46e503]:
+          - heading "Company & Resources" [level=4] [ref=f46e504]
+          - list [ref=f46e505]:
+            - listitem [ref=f46e506]:
+              - link "About Us" [ref=f46e507] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f46e508]:
+              - link "Our Brands" [ref=f46e509] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f46e510]:
+              - link "Our Products" [ref=f46e511] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f46e512]:
+              - link "Our Services" [ref=f46e513] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f46e514]:
+              - link "Product Catalogue" [ref=f46e515] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f46e516]:
+              - link "Technical Data Sheets" [ref=f46e517] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f46e518]:
+              - link "Certifications" [ref=f46e519] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f46e520]:
+              - link "Freshontec Technology" [ref=f46e521] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f46e522]:
+              - link "FAQ" [ref=f46e523] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f46e524]:
+          - heading "Partnerships & Legal" [level=4] [ref=f46e525]
+          - list [ref=f46e526]:
+            - listitem [ref=f46e527]:
+              - link "Become a Supplier" [ref=f46e528] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f46e529]:
+              - link "Distribution Enquiry" [ref=f46e530] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f46e531]:
+              - link "Private Label" [ref=f46e532] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f46e533]:
+              - link "Food Service" [ref=f46e534] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f46e535]:
+              - link "Retail Listing" [ref=f46e536] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f46e537]:
+              - link "Privacy Policy" [ref=f46e538] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f46e539]:
+              - link "Terms of Use" [ref=f46e540] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f46e541]:
+              - link "Cookie Policy" [ref=f46e542] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f46e543]:
+              - link "Accessibility" [ref=f46e544] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f46e545]:
+        - generic [ref=f46e546]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f46e547]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"

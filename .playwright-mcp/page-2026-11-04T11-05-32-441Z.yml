@@ -1,0 +1,287 @@
+- generic [active] [ref=f54e1]:
+  - navigation "Primary" [ref=f54e2]:
+    - link "AAA Global Foods home" [ref=f54e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f54e4]:
+        - strong [ref=f54e5]: AAA Global Foods
+        - generic [ref=f54e6]: Importer · Distributor · SG
+    - list [ref=f54e7]:
+      - link "Home" [ref=f54e8] [cursor=pointer]:
+        - /url: /
+      - link "About Us" [ref=f54e9] [cursor=pointer]:
+        - /url: /about-us
+      - link "Our Brands" [ref=f54e10] [cursor=pointer]:
+        - /url: /our-brands
+      - link "Our Products" [ref=f54e11] [cursor=pointer]:
+        - /url: /our-products
+      - link "Our Services" [ref=f54e12] [cursor=pointer]:
+        - /url: /our-services
+      - link "Contact Us" [ref=f54e13] [cursor=pointer]:
+        - /url: /contact-us
+    - generic [ref=f54e14]:
+      - button "Search (coming soon)" [ref=f54e15] [cursor=pointer]:
+        - generic [ref=f54e19]: ⌘K
+      - link "WhatsApp" [ref=f54e20] [cursor=pointer]:
+        - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+  - main [ref=f54e23]:
+    - generic [ref=f54e24]:
+      - generic [ref=f54e27]:
+        - generic [ref=f54e28]: Our Brands
+        - heading "One flagship. Five global houses." [level=1] [ref=f54e30]: One flagship.Five global houses.
+        - paragraph [ref=f54e31]: AAA Foods — our own brand built on Freshontec minimal-processing technology. Plus authorised distribution for Nestlé, Mars, Mondelez, PepsiCo, and Bragg across Singapore and regional markets.
+      - generic [ref=f54e34]:
+        - generic [ref=f54e35]:
+          - generic [ref=f54e36]: "19"
+          - generic [ref=f54e37]: Distributed lines
+        - generic [ref=f54e38]:
+          - generic [ref=f54e39]: "5"
+          - generic [ref=f54e40]: Global houses
+        - generic [ref=f54e41]:
+          - generic [ref=f54e42]: "7"
+          - generic [ref=f54e43]: Categories
+        - generic [ref=f54e44]:
+          - generic [ref=f54e45]: 23+
+          - generic [ref=f54e46]: Years in trade
+      - region [ref=f54e47]:
+        - paragraph [ref=f54e49]: We deal in brand-name foodstuffs
+        - generic [aria-hidden] [ref=f54e50]:
+          - generic [ref=f54e51]: KitKat Nestlé
+          - generic [ref=f54e53]: Maggi Nestlé
+          - generic [ref=f54e55]: Carnation Coffee-mate Nestlé
+          - generic [ref=f54e57]: Milo Nestlé
+          - generic [ref=f54e59]: Nescafé Classic Nestlé
+          - generic [ref=f54e61]: Nescafé Original Nestlé
+          - generic [ref=f54e63]: Nescafé Matinal Nestlé
+          - generic [ref=f54e65]: Nescafé Tradição Nestlé
+          - generic [ref=f54e67]: Nescafé 3-in-1 Nestlé
+          - generic [ref=f54e69]: Nescafé RTD Nestlé
+          - generic [ref=f54e71]: Milo RTD Nestlé
+          - generic [ref=f54e73]: Snickers Mars
+          - generic [ref=f54e75]: Bounty Mars
+          - generic [ref=f54e77]: 5 Gum Mars
+          - generic [ref=f54e79]: Orbit Mars
+          - generic [ref=f54e81]: Extra Mars
+          - generic [ref=f54e83]: Pringles Mars
+          - generic [ref=f54e85]: Toblerone Mondelez
+          - generic [ref=f54e87]: Quaker Oats 500g PepsiCo
+          - generic [ref=f54e89]: Bragg ACV Bragg
+          - generic [ref=f54e91]: KitKat Nestlé
+          - generic [ref=f54e93]: Maggi Nestlé
+          - generic [ref=f54e95]: Carnation Coffee-mate Nestlé
+          - generic [ref=f54e97]: Milo Nestlé
+          - generic [ref=f54e99]: Nescafé Classic Nestlé
+          - generic [ref=f54e101]: Nescafé Original Nestlé
+          - generic [ref=f54e103]: Nescafé Matinal Nestlé
+          - generic [ref=f54e105]: Nescafé Tradição Nestlé
+          - generic [ref=f54e107]: Nescafé 3-in-1 Nestlé
+          - generic [ref=f54e109]: Nescafé RTD Nestlé
+          - generic [ref=f54e111]: Milo RTD Nestlé
+          - generic [ref=f54e113]: Snickers Mars
+          - generic [ref=f54e115]: Bounty Mars
+          - generic [ref=f54e117]: 5 Gum Mars
+          - generic [ref=f54e119]: Orbit Mars
+          - generic [ref=f54e121]: Extra Mars
+          - generic [ref=f54e123]: Pringles Mars
+          - generic [ref=f54e125]: Toblerone Mondelez
+          - generic [ref=f54e127]: Quaker Oats 500g PepsiCo
+          - generic [ref=f54e129]: Bragg ACV Bragg
+      - region [ref=f54e131]:
+        - generic [ref=f54e132]:
+          - generic [ref=f54e133]:
+            - generic [ref=f54e134]: Our flagship
+            - heading "AAA Foods — Our Flagship Brand" [level=2] [ref=f54e135]
+            - paragraph [ref=f54e136]: Freshontec minimal processing. No heat. No preservatives. Halal, HACCP, ISO 22000 certified.
+          - article [ref=f54e137]:
+            - generic [ref=f54e138]:
+              - generic [ref=f54e141]:
+                - heading "AAA Foods" [level=3] [ref=f54e142]
+                - paragraph [ref=f54e143]: Own Brand · Est. 2021
+              - paragraph [ref=f54e144]: AAA Foods is our flagship brand offering premium ingredients and ready-to-serve solutions for food service professionals, retailers, and distributors. Every product is crafted using Freshontec technology — a minimal-processing method that preserves freshness, flavour, and nutrition without heat or artificial preservatives.
+              - list "AAA Foods product families" [ref=f54e145]:
+                - link "Hummus (9)" [ref=f54e146] [cursor=pointer]:
+                  - /url: /our-products?family=hummus
+                - link "Avocado & Guacamole (7)" [ref=f54e147] [cursor=pointer]:
+                  - /url: /our-products?family=avocado
+                - link "Cold-Pressed Juices (10)" [ref=f54e148] [cursor=pointer]:
+                  - /url: /our-products?family=juice
+              - list "Certifications" [ref=f54e149]:
+                - generic [ref=f54e150]: Halal (MUIS)
+                - generic [ref=f54e151]: HACCP
+                - generic [ref=f54e152]: ISO 22000
+                - generic [ref=f54e153]: Vegan options
+              - link "View All AAA Foods Products" [ref=f54e154] [cursor=pointer]:
+                - /url: /our-products?brand=aaa-foods
+            - generic [ref=f54e157]: AAA Foods Product Montage9 Hummus · 7 Avocado · 10 Juices26 SKUs · Freshontec Processed
+      - region [ref=f54e159]:
+        - generic [ref=f54e160]:
+          - generic [ref=f54e161]:
+            - generic [ref=f54e162]: Distributed
+            - heading "Brands We Represent" [level=2] [ref=f54e163]
+            - paragraph [ref=f54e164]: Authorised distributor for five global houses. Nineteen product lines across seven categories.
+          - generic [ref=f54e165]:
+            - article [ref=f54e166]:
+              - generic [ref=f54e167]: 11 lines
+              - heading "Nestlé" [level=3] [ref=f54e168]
+              - paragraph [ref=f54e169]: World's largest food and beverage company. We distribute Nestlé's portfolio of chocolate, coffee, culinary, and dairy brands across Singapore and regional markets.
+              - generic [ref=f54e170]:
+                - img "KitKat" [ref=f54e330]
+                - img "Maggi" [ref=f54e331]
+                - img "Milo" [ref=f54e332]
+                - img "NESCAFÉ Classic" [ref=f54e333]
+                - img "NESCAFÉ 3-in-1" [ref=f54e334]
+              - generic [ref=f54e171]:
+                - link "View All Nestlé" [ref=f54e172] [cursor=pointer]:
+                  - /url: /our-products?house=nestle
+                - button "Open Nestlé in Digital Showroom" [ref=f54e175] [cursor=pointer]
+            - article [ref=f54e178]:
+              - generic [ref=f54e179]: 6 lines
+              - heading "Mars" [level=3] [ref=f54e180]
+              - paragraph [ref=f54e181]: Global manufacturer of confectionery, pet care, and food products. We distribute Mars chocolate, gum, and snack brands.
+              - generic [ref=f54e182]:
+                - img "Snickers" [ref=f54e335]
+                - img "Bounty" [ref=f54e336]
+                - img "Orbit" [ref=f54e337]
+                - img "Extra" [ref=f54e338]
+                - img "Pringles" [ref=f54e339]
+              - generic [ref=f54e183]:
+                - link "View All Mars" [ref=f54e184] [cursor=pointer]:
+                  - /url: /our-products?house=mars
+                - button "Open Mars in Digital Showroom" [ref=f54e187] [cursor=pointer]
+            - article [ref=f54e190]:
+              - generic [ref=f54e191]: 1 lines
+              - heading "Mondelez International" [level=3] [ref=f54e192]
+              - paragraph [ref=f54e193]: One of the world's largest snack companies. We distribute Mondelez premium chocolate brands.
+              - img "Toblerone" [ref=f54e340]
+              - generic [ref=f54e195]:
+                - link "View All Mondelez International" [ref=f54e196] [cursor=pointer]:
+                  - /url: /our-products?house=mondelez
+                - button "Open Mondelez International in Digital Showroom" [ref=f54e199] [cursor=pointer]
+            - article [ref=f54e202]:
+              - generic [ref=f54e203]: 1 lines
+              - heading "PepsiCo" [level=3] [ref=f54e204]
+              - paragraph [ref=f54e205]: Global food and beverage leader. We distribute PepsiCo breakfast and grain-based brands.
+              - img "Quaker Oats" [ref=f54e341]
+              - generic [ref=f54e207]:
+                - link "View All PepsiCo" [ref=f54e208] [cursor=pointer]:
+                  - /url: /our-products?house=pepsico
+                - button "Open PepsiCo in Digital Showroom" [ref=f54e211] [cursor=pointer]
+            - article [ref=f54e214]:
+              - generic [ref=f54e215]: 1 lines
+              - heading "Bragg Live Food Products" [level=3] [ref=f54e216]
+              - paragraph [ref=f54e217]: Pioneer in organic health foods since 1912. We distribute Bragg apple cider vinegar and wellness products.
+              - img "Bragg Apple Cider Vinegar" [ref=f54e342]
+              - generic [ref=f54e219]:
+                - link "View All Bragg Live Food Products" [ref=f54e220] [cursor=pointer]:
+                  - /url: /our-products?house=bragg
+                - button "Open Bragg Live Food Products in Digital Showroom" [ref=f54e223] [cursor=pointer]
+      - region [ref=f54e226]:
+        - generic [ref=f54e227]:
+          - generic [ref=f54e228]:
+            - generic [ref=f54e229]: Partnerships
+            - heading "Partnership Enquiries" [level=2] [ref=f54e230]
+            - paragraph [ref=f54e231]: Seeking distribution in Singapore and Southeast Asia? Looking for a private label manufacturer with Freshontec technology? Want to list your brand in our network?
+          - list [ref=f54e232]:
+            - article [ref=f54e233]:
+              - generic [ref=f54e234]: 📦
+              - heading "Distribution Partnership" [level=3] [ref=f54e235]
+              - paragraph [ref=f54e236]: Modern trade, general trade, HORECA, e-commerce across Singapore and SEA.
+              - link "Enquire" [ref=f54e237] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - article [ref=f54e240]:
+              - generic [ref=f54e241]: 🏭
+              - heading "Private Label / Co-Manufacturing" [level=3] [ref=f54e242]
+              - paragraph [ref=f54e243]: Freshontec facility in Noida. Recipe development to commercial scale-up.
+              - link "Enquire" [ref=f54e244] [cursor=pointer]:
+                - /url: /contact-us#private-label
+            - article [ref=f54e247]:
+              - generic [ref=f54e248]: 🤝
+              - heading "Supplier / Principal Representation" [level=3] [ref=f54e249]
+              - paragraph [ref=f54e250]: Become a represented brand in our portfolio. Category-exclusive territories.
+              - link "Enquire" [ref=f54e251] [cursor=pointer]:
+                - /url: /contact-us#supplier
+      - generic [ref=f54e255]:
+        - heading "Ready to partner?" [level=2] [ref=f54e256]
+        - paragraph [ref=f54e257]: Distribution · Private label · Supplier representation. One conversation starts it all.
+        - generic [ref=f54e258]:
+          - link "Chat on WhatsApp" [ref=f54e259] [cursor=pointer]:
+            - /url: https://wa.me/6589103786?text=Hello%20AAA%20Global%20Foods
+          - link "Send an Enquiry" [ref=f54e262] [cursor=pointer]:
+            - /url: /contact-us
+  - contentinfo [ref=f54e265]:
+    - generic [ref=f54e266]:
+      - generic [ref=f54e267]:
+        - generic [ref=f54e268]:
+          - link "AAA Global Foods Importer · Distributor · SG" [ref=f54e269] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f54e270]:
+              - strong [ref=f54e271]: AAA Global Foods
+              - generic [ref=f54e272]: Importer · Distributor · SG
+          - paragraph [ref=f54e273]: Singapore-based importer, exporter and distributor of premium food ingredients and branded consumer products. Freshontec-powered AAA Foods. Authorised distributor for Nestlé, Mars, Mondelez, PepsiCo and Bragg.
+        - generic [ref=f54e274]:
+          - heading "Company & Resources" [level=4] [ref=f54e275]
+          - list [ref=f54e276]:
+            - listitem [ref=f54e277]:
+              - link "About Us" [ref=f54e278] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=f54e279]:
+              - link "Our Brands" [ref=f54e280] [cursor=pointer]:
+                - /url: /our-brands
+            - listitem [ref=f54e281]:
+              - link "Our Products" [ref=f54e282] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f54e283]:
+              - link "Our Services" [ref=f54e284] [cursor=pointer]:
+                - /url: /our-services
+            - listitem [ref=f54e285]:
+              - link "Product Catalogue" [ref=f54e286] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=f54e287]:
+              - link "Technical Data Sheets" [ref=f54e288] [cursor=pointer]:
+                - /url: /our-products#technical
+            - listitem [ref=f54e289]:
+              - link "Certifications" [ref=f54e290] [cursor=pointer]:
+                - /url: /about-us#certifications
+            - listitem [ref=f54e291]:
+              - link "Freshontec Technology" [ref=f54e292] [cursor=pointer]:
+                - /url: /about-us#technology
+            - listitem [ref=f54e293]:
+              - link "FAQ" [ref=f54e294] [cursor=pointer]:
+                - /url: /contact-us#faq
+        - generic [ref=f54e295]:
+          - heading "Partnerships & Legal" [level=4] [ref=f54e296]
+          - list [ref=f54e297]:
+            - listitem [ref=f54e298]:
+              - link "Become a Supplier" [ref=f54e299] [cursor=pointer]:
+                - /url: /our-brands#partnerships
+            - listitem [ref=f54e300]:
+              - link "Distribution Enquiry" [ref=f54e301] [cursor=pointer]:
+                - /url: /contact-us#distribution
+            - listitem [ref=f54e302]:
+              - link "Private Label" [ref=f54e303] [cursor=pointer]:
+                - /url: /our-services#private-label
+            - listitem [ref=f54e304]:
+              - link "Food Service" [ref=f54e305] [cursor=pointer]:
+                - /url: /our-services#food-service
+            - listitem [ref=f54e306]:
+              - link "Retail Listing" [ref=f54e307] [cursor=pointer]:
+                - /url: /contact-us#retail
+            - listitem [ref=f54e308]:
+              - link "Privacy Policy" [ref=f54e309] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f54e310]:
+              - link "Terms of Use" [ref=f54e311] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f54e312]:
+              - link "Cookie Policy" [ref=f54e313] [cursor=pointer]:
+                - /url: /cookies
+            - listitem [ref=f54e314]:
+              - link "Accessibility" [ref=f54e315] [cursor=pointer]:
+                - /url: /accessibility
+      - generic [ref=f54e316]:
+        - generic [ref=f54e317]: © 2026 AAA Global Foods Pte. Ltd.. UEN 200309786E.
+        - generic [ref=f54e318]: "10 Ubi Crescent, #06-51 Lobby C, Ubi Techpark, Singapore 408564"
+  - status [ref=f54e343]:
+    - generic [ref=f54e348]:
+      - text: Static route
+      - button "Hide static indicator" [ref=f54e349] [cursor=pointer]
+  - alert [ref=f54e329]
