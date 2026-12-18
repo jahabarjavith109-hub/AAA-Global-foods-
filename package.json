@@ -12,7 +12,6 @@
     "trace-logo": "python scripts/trace-logo.py"
   },
   "dependencies": {
-    "@supabase/supabase-js": "2.45.6",
     "@types/three": "^0.187.0",
     "clsx": "2.1.1",
     "groq": "^3.37.0",
