@@ -66,6 +66,26 @@ function isDomainNotVerified(message: string | undefined): boolean {
 }
 
 export async function POST(req: NextRequest) {
+  try {
+    return await handlePost(req);
+  } catch (err) {
+    // Never leak a blank 500: report the real cause so the widget can show it.
+    console.error('[chat] session POST failed:', err);
+    const msg = err instanceof Error ? err.message : 'Unexpected server error.';
+    const secretMissing = /CHAT_SECRET/i.test(msg);
+    return NextResponse.json(
+      {
+        error: secretMissing
+          ? 'Server setup incomplete: the CHAT_SECRET environment variable is missing in Vercel. Add it under Settings → Environment Variables, then redeploy.'
+          : 'Something went wrong on our side. Please try again in a few minutes or contact info@aaagf.sg.',
+        code: secretMissing ? 'SECRET_MISSING' : 'SERVER_ERROR',
+      },
+      { status: 500 }
+    );
+  }
+}
+
+async function handlePost(req: NextRequest) {
   const ip = clientIp(req);
 
   const rl = rateLimit(rateKeys.otpRequest(ip), RATE_RULES.otpRequest);

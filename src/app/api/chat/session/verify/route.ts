@@ -72,6 +72,25 @@ function clearOtpCookie(res: NextResponse): void {
 }
 
 export async function POST(req: NextRequest) {
+  try {
+    return await handleVerify(req);
+  } catch (err) {
+    console.error('[chat] verify POST failed:', err);
+    const msg = err instanceof Error ? err.message : 'Unexpected server error.';
+    const secretMissing = /CHAT_SECRET/i.test(msg);
+    return NextResponse.json(
+      {
+        error: secretMissing
+          ? 'Server setup incomplete: the CHAT_SECRET environment variable is missing in Vercel. Add it under Settings → Environment Variables, then redeploy.'
+          : 'Verification is temporarily unavailable. Please try again in a few minutes.',
+        code: secretMissing ? 'SECRET_MISSING' : 'SERVER_ERROR',
+      },
+      { status: 500 }
+    );
+  }
+}
+
+async function handleVerify(req: NextRequest) {
   const ip = clientIp(req);
 
   const rl = rateLimit(rateKeys.otpVerify(ip), RATE_RULES.otpVerify);
