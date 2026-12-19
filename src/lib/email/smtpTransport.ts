@@ -7,6 +7,13 @@ import nodemailer from 'nodemailer';
  */
 export const MAIL_FROM = `"info@aaagf.sg" <${(process.env.GOOGLE_EMAIL || 'aaa.foods.sg@gmail.com').trim()}>`;
 
+/**
+ * Reply-To address. Gmail SMTP forces the real From address to be the
+ * authenticated Gmail account, so without this header replies would go to
+ * aaa.foods.sg@gmail.com instead of the company mailbox.
+ */
+export const REPLY_TO = 'info@aaagf.sg';
+
 interface SmtpConfig {
   host?: string;
   port?: number;

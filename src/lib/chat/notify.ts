@@ -44,7 +44,10 @@ export async function sendFounderAlert({ name, phone, email, country }: {
   try {
     await transporter.sendMail({
       from: FROM_EMAIL,
-      to: email,
+      // The alert must reach the FOUNDER, not the visitor.
+      to: process.env.GOOGLE_TO_EMAIL || 'info@aaagf.sg',
+      // Replying from the inbox reaches the visitor directly.
+      replyTo: email,
       subject: 'Founder contact — AAA Global Foods',
       html,
       text,

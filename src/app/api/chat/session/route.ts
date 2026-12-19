@@ -12,7 +12,7 @@ import { clientIp, generateOtp, hashOtp, signToken, verifyToken } from '@/lib/ch
 import { RATE_RULES, getOtp, putOtp, rateKeys, rateLimit } from '@/lib/chat/store';
 import { detailsSchema } from '@/lib/chat/validation';
 import { buildOtpEmail } from '@/lib/email/otp';
-import { createSMTPTransporter, MAIL_FROM, isSmtpConfigured, getSmtpStatus } from '@/lib/email/smtpTransport';
+import { createSMTPTransporter, MAIL_FROM, REPLY_TO, isSmtpConfigured, getSmtpStatus } from '@/lib/email/smtpTransport';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -38,6 +38,9 @@ async function sendOtpEmail(to: string, name: string, otp: string): Promise<void
   await smtpTransporter.sendMail({
     from: MAIL_FROM,
     to: [to],
+    // Gmail rewrites the real From address, so replies need an explicit
+    // Reply-To to land in the company mailbox.
+    replyTo: REPLY_TO,
     subject: message.subject,
     html: message.html,
     text: message.text,

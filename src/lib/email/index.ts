@@ -10,7 +10,7 @@
  * - buildOtpEmail({to, otp, minutes, name?}) — builds the OTP email template
  * - createSMTPTransporter() — creates the nodemailer transporter
  */
-import { createSMTPTransporter, MAIL_FROM } from '@/lib/email/smtpTransport';
+import { createSMTPTransporter, MAIL_FROM, REPLY_TO } from '@/lib/email/smtpTransport';
 import { EMAIL_LOGO_CID, emailLogoBuffer } from '@/lib/email/assets';
 
 /** Returns true if Google SMTP is configured (both env vars present). */
@@ -184,6 +184,8 @@ Preferred contact: ${data.preferredContact}`;
   await transporter.sendMail({
     from: FROM_EMAIL,
     to: process.env.GOOGLE_TO_EMAIL || 'info@aaagf.sg',
+    // Reply goes straight to the customer who submitted the enquiry.
+    replyTo: data.email,
     subject: `[AAA Global Foods] New ${data.enquiryType} Enquiry`,
     html,
     text,
@@ -209,6 +211,7 @@ export async function sendEnquiryAutoReply(data: EnquiryNotificationData) {
   await transporter.sendMail({
     from: FROM_EMAIL,
     to: data.email,
+    replyTo: REPLY_TO,
     subject: email.subject,
     html: email.html,
     text: email.text,
