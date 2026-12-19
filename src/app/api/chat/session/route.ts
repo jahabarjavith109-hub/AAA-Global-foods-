@@ -8,11 +8,11 @@
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { CHAT_CONFIG } from '@/lib/chat/config';
-import { clientIp, generateOtp, hashOtp } from '@/lib/chat/security';
+import { clientIp, generateOtp, hashOtp, signToken, verifyToken } from '@/lib/chat/security';
 import { RATE_RULES, getOtp, putOtp, rateKeys, rateLimit } from '@/lib/chat/store';
 import { detailsSchema } from '@/lib/chat/validation';
 import { buildOtpEmail } from '@/lib/email/otp';
-import { createSMTPTransporter, MAIL_FROM } from '@/lib/email/smtpTransport';
+import { createSMTPTransporter, MAIL_FROM, isSmtpConfigured, getSmtpStatus } from '@/lib/email/smtpTransport';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -25,6 +25,13 @@ const smtpTransporter = createSMTPTransporter();
  * Throws if email cannot be sent; caller handles the error.
  */
 async function sendOtpEmail(to: string, name: string, otp: string): Promise<void> {
+  // Check if SMTP is configured before attempting to send
+  if (!isSmtpConfigured()) {
+    const status = getSmtpStatus();
+    console.error('[chat] SMTP not configured:', status);
+    throw new Error('SMTP_NOT_CONFIGURED');
+  }
+
   const minutes = Math.round(CHAT_CONFIG.otpTtlMs / 60_000);
   const message = buildOtpEmail({ to, otp, minutes, name });
 
@@ -84,10 +91,16 @@ export async function POST(req: NextRequest) {
 
   // Per-email resend cooldown.
   const existing = getOtp(details.email);
-  if (existing && Date.now() - existing.sentAt < CHAT_CONFIG.otpMinWaitMs) {
-    const waitSec = Math.ceil(
-      (CHAT_CONFIG.otpMinWaitMs - (Date.now() - existing.sentAt)) / 1000
-    );
+  // Serverless fallback: the in-memory Map may be empty on a cold/different
+  // lambda, so also honour the signed pending-OTP cookie.
+  const pending = verifyToken<{ email?: string; sentAt?: number }>(
+    req.cookies.get(CHAT_CONFIG.cookies.otpPending)?.value ?? null
+  );
+  const lastSentAt =
+    (existing && details.email === existing.details.email ? existing.sentAt : undefined) ??
+    (pending?.email === details.email ? pending.sentAt : undefined);
+  if (lastSentAt && Date.now() - lastSentAt < CHAT_CONFIG.otpMinWaitMs) {
+    const waitSec = Math.ceil((CHAT_CONFIG.otpMinWaitMs - (Date.now() - lastSentAt)) / 1000);
     return NextResponse.json(
       { error: `A code was already sent. Wait ${waitSec}s before requesting another.` },
       { status: 429, headers: { 'Retry-After': String(waitSec) } }
@@ -109,6 +122,19 @@ export async function POST(req: NextRequest) {
     await sendOtpEmail(details.email, details.name, otp);
   } catch (err) {
     console.error('[chat] OTP email failed:', err);
+    
+    // Handle missing SMTP configuration
+    if (err instanceof Error && err.message === 'SMTP_NOT_CONFIGURED') {
+      return NextResponse.json(
+        { 
+          error: 'Email verification is temporarily unavailable. Please contact info@aaagf.sg directly or try again later.',
+          code: 'SMTP_NOT_CONFIGURED'
+        }, 
+        { status: 503 }
+      );
+    }
+    
+    // Handle other email sending errors
     const publicMessage =
       err instanceof OtpSendError && err.publicMessage
         ? err.publicMessage
@@ -116,9 +142,34 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: publicMessage }, { status: 502 });
   }
 
-  return NextResponse.json({
+  const cooldownSec = Math.round(CHAT_CONFIG.otpMinWaitMs / 1000);
+  const res = NextResponse.json({
     ok: true,
     email: details.email,
-    cooldownSec: Math.round(CHAT_CONFIG.otpMinWaitMs / 1000),
+    cooldownSec,
   });
+
+  // Serverless-safe: carry the pending OTP in a signed httpOnly cookie so
+  // the /verify lambda (a different instance) can validate it. The in-memory
+  // Map above is kept as a fallback for single-process `next start`/`next dev`.
+  res.cookies.set(
+    CHAT_CONFIG.cookies.otpPending,
+    signToken({
+      email: details.email,
+      hash: hashOtp(otp),
+      ip,
+      details,
+      sentAt: now,
+      expiresAt: now + CHAT_CONFIG.otpTtlMs,
+      attempts: 0,
+    }),
+    {
+      httpOnly: true,
+      sameSite: 'lax',
+      secure: process.env.NODE_ENV === 'production',
+      path: '/',
+      maxAge: Math.round(CHAT_CONFIG.otpTtlMs / 1000),
+    }
+  );
+  return res;
 }

@@ -32,3 +32,26 @@ export function createSMTPTransporter(config: SmtpConfig = {
 
   return transporter;
 }
+
+/**
+ * Check if SMTP credentials are configured.
+ * Returns true if both GOOGLE_EMAIL and GOOGLE_APP_PASSWORD are set.
+ */
+export function isSmtpConfigured(): boolean {
+  const email = process.env.GOOGLE_EMAIL?.replace('<', '').replace('>', '').trim();
+  const pass = process.env.GOOGLE_APP_PASSWORD?.trim();
+  return Boolean(email && pass);
+}
+
+/**
+ * Get SMTP configuration status for debugging.
+ */
+export function getSmtpStatus(): { configured: boolean; email?: string; hasPassword: boolean } {
+  const email = process.env.GOOGLE_EMAIL?.replace('<', '').replace('>', '').trim();
+  const pass = process.env.GOOGLE_APP_PASSWORD?.trim();
+  return {
+    configured: Boolean(email && pass),
+    email: email || undefined,
+    hasPassword: Boolean(pass),
+  };
+}

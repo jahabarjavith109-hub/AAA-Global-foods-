@@ -10,6 +10,7 @@ import {
   otpMatches,
   sessionCookieOptions,
   signToken,
+  verifyToken,
 } from '@/lib/chat/security';
 import {
   RATE_RULES,
@@ -18,12 +19,57 @@ import {
   rateKeys,
   rateLimit,
   updateOtp,
+  type PendingOtp,
 } from '@/lib/chat/store';
 import { verifySchema } from '@/lib/chat/validation';
 import { sendFounderAlert } from '@/lib/chat/notify';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
+
+/** Cookie payload mirrors PendingOtp + the owning email (cross-lambda). */
+type OtpCookieRecord = PendingOtp & {
+  email: string;
+  exp?: number;
+  [key: string]: unknown;
+};
+
+/**
+ * Resolve the pending OTP: prefer the signed httpOnly cookie (works across
+ * Vercel lambdas), fall back to the in-memory Map (single-process dev).
+ */
+function resolveRecord(req: NextRequest, email: string): OtpCookieRecord | null {
+  const fromCookie = verifyToken<OtpCookieRecord>(
+    req.cookies.get(CHAT_CONFIG.cookies.otpPending)?.value ?? null
+  );
+  if (fromCookie && fromCookie.email === email) return fromCookie;
+  const fromMemory = getOtp(email);
+  if (fromMemory) return { ...fromMemory, email };
+  return null;
+}
+
+/** Persist attempt-count changes back into the cookie (serverless path). */
+function setOtpCookie(res: NextResponse, record: OtpCookieRecord): void {
+  const { exp: _exp, ...rest } = record;
+  const maxAge = Math.max(1, Math.round((record.expiresAt - Date.now()) / 1000));
+  res.cookies.set(CHAT_CONFIG.cookies.otpPending, signToken(rest), {
+    httpOnly: true,
+    sameSite: 'lax',
+    secure: process.env.NODE_ENV === 'production',
+    path: '/',
+    maxAge,
+  });
+}
+
+function clearOtpCookie(res: NextResponse): void {
+  res.cookies.set(CHAT_CONFIG.cookies.otpPending, '', {
+    httpOnly: true,
+    sameSite: 'lax',
+    secure: process.env.NODE_ENV === 'production',
+    path: '/',
+    maxAge: 0,
+  });
+}
 
 export async function POST(req: NextRequest) {
   const ip = clientIp(req);
@@ -52,43 +98,54 @@ export async function POST(req: NextRequest) {
   }
   const { email, otp } = parsed.data;
 
-  const record = getOtp(email);
+  const record = resolveRecord(req, email);
   if (!record) {
-    return NextResponse.json(
+    const res = NextResponse.json(
       { error: 'This code is no longer valid. Request a new one.' },
       { status: 400 }
     );
+    clearOtpCookie(res);
+    return res;
   }
   if (record.expiresAt < Date.now()) {
     burnOtp(email);
-    return NextResponse.json(
+    const res = NextResponse.json(
       { error: 'This code has expired. Request a new one.' },
       { status: 400 }
     );
+    clearOtpCookie(res);
+    return res;
   }
   if (record.attempts >= CHAT_CONFIG.otpMaxAttempts) {
     burnOtp(email);
-    return NextResponse.json(
+    const res = NextResponse.json(
       { error: 'Too many incorrect attempts. Request a new code.' },
       { status: 400 }
     );
+    clearOtpCookie(res);
+    return res;
   }
 
   if (!otpMatches(otp, record.hash)) {
     const attempts = record.attempts + 1;
     if (attempts >= CHAT_CONFIG.otpMaxAttempts) {
       burnOtp(email);
-      return NextResponse.json(
+      const res = NextResponse.json(
         { error: 'Too many incorrect attempts. Request a new code.' },
         { status: 400 }
       );
+      clearOtpCookie(res);
+      return res;
     }
     updateOtp(email, { attempts });
     const left = CHAT_CONFIG.otpMaxAttempts - attempts;
-    return NextResponse.json(
+    const res = NextResponse.json(
       { error: `Incorrect code. ${left} attempt${left === 1 ? '' : 's'} remaining.` },
       { status: 401 }
     );
+    // Keep the cross-lambda record in sync with the incremented attempt count.
+    setOtpCookie(res, { ...record, attempts });
+    return res;
   }
 
   // ✅ Verified — burn the OTP (single use) and mint the session.
@@ -116,5 +173,6 @@ export async function POST(req: NextRequest) {
     visitor: { name: visitor.name, country: visitor.country },
   });
   res.cookies.set(CHAT_CONFIG.cookies.session, token, sessionCookieOptions(Math.round(CHAT_CONFIG.sessionTtlMs / 1000)));
+  clearOtpCookie(res);
   return res;
 }

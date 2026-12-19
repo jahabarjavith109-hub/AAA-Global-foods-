@@ -26,6 +26,13 @@ export const CHAT_CONFIG = {
   /** Cookie names (httpOnly). */
   cookies: {
     session: 'aaa_chat_session',
+    /**
+     * Pending OTP record. On serverless (Vercel) /api/chat/session and
+     * /api/chat/session/verify run in SEPARATE lambdas, so the in-memory
+     * OTP Map is not shared between them. This signed cookie carries the
+     * record across instances; the Map stays as a local/dev fallback.
+     */
+    otpPending: 'aaa_chat_otp',
   },
 } as const;
 

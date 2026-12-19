@@ -199,6 +199,11 @@ export function AiChatWidget() {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
+        // Handle SMTP not configured error
+        if (data.code === 'SMTP_NOT_CONFIGURED') {
+          setGateError('Email verification is temporarily unavailable. Please contact info@aaagf.sg directly to continue.');
+          return;
+        }
         setGateError(data.error ?? 'Could not send the code. Please try again.');
         return;
       }
