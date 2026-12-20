@@ -81,7 +81,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 01 — Chocolates & Confectionery
   {
     id: 'kitkat', name: 'KitKat', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle-kitkat.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/kitkat/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Have a break, have a KitKat',
     description:
@@ -91,7 +91,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'snickers', name: 'Snickers', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-snickers.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/snickers/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: "You're not you when you're hungry",
     description:
@@ -101,7 +101,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'bounty', name: 'Bounty', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-bounty.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/bounty/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'A taste of paradise',
     description:
@@ -111,7 +111,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'toblerone', name: 'Toblerone', owner: 'Mondelez', house: 'mondelez',
-    logo: '/brands/mondelez-toblerone.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/toblerone/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'The 2lb triangle',
     description:
@@ -121,7 +121,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'mms', name: 'M&M\'s', owner: 'Mars', house: 'mars',
-    logo: '/brands/mms.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/mms/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Melts in your mouth, not in your hands',
     description:
@@ -131,7 +131,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'ferrero', name: 'Ferrero', owner: 'Ferrero', house: 'ferrero',
-    logo: '/brands/ferrero-rocher.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/ferrero/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Goodness grows',
     description:
@@ -141,7 +141,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'lindt', name: 'Lindt', owner: 'Lindt', house: 'lindt',
-    logo: '/brands/lindt.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/lindt/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Lindor, since 1845',
     description:
@@ -151,7 +151,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'nestle-confectionery', name: 'Nestlé', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle.png', group: 'confectionery',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/nestle/svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Good food, good life',
     description:
@@ -163,7 +163,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 02 — Coffee
   {
     id: 'lavazza', name: 'Lavazza', owner: 'Lavazza', house: 'lavazza',
-    logo: '/brands/lavazza.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/lavazza/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'The art of coffee',
     description:
@@ -173,7 +173,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'maxwell-house', name: 'Maxwell House', owner: 'Kraft', house: 'kraft',
-    logo: '/brands/maxwell-house.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/maxwell-house/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Good to the last drop',
     description:
@@ -183,7 +183,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'moccona', name: 'Moccona', owner: 'Moccona', house: 'moccona',
-    logo: '/brands/moccona.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/moccona/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'The art of fine coffee',
     description:
@@ -193,7 +193,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'oldtown', name: 'OldTown Coffee', owner: 'Fraser & Neave', house: 'oldtown',
-    logo: '/brands/oldtown.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/oldtown/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Old Town White Coffee',
     description:
@@ -203,7 +203,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'jacobs', name: 'Jacobs', owner: 'Jacobs', house: 'jacobs',
-    logo: '/brands/jacobs.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/jacobs/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Jacobs coffee pleasure',
     description:
@@ -213,7 +213,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'nescafe', name: 'NESCAFÉ', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nescafe.png', group: 'coffee',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/nescafe/svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'The best part of waking up',
     description:
@@ -225,7 +225,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 03 — Energy Drinks
   {
     id: 'red-bull', name: 'Red Bull', owner: 'Red Bull', house: 'redbull',
-    logo: '/brands/red-bull.png', group: 'energy-drinks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/redbull/svg', group: 'energy-drinks',
     category: 'Energy Drinks',
     tagline: 'Red Bull gives you wings',
     description:
@@ -235,7 +235,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'monster', name: 'Monster', owner: 'Monster', house: 'monster',
-    logo: '/brands/monster.png', group: 'energy-drinks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/monster/svg', group: 'energy-drinks',
     category: 'Energy Drinks',
     tagline: 'Unleash the beast',
     description:
@@ -247,7 +247,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 04 — Food & Cooking Products
   {
     id: 'maggi', name: 'Maggi', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle-maggi.png', group: 'food',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/maggi/svg', group: 'food',
     category: 'Food & Cooking Products',
     tagline: 'With a little Maggi, magic happens',
     description:
@@ -257,7 +257,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'bragg', name: 'Bragg Apple Cider Vinegar', owner: 'Bragg Live Food Products', house: 'bragg',
-    logo: '/brands/bragg.svg', group: 'natural',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/bragg/svg', group: 'natural',
     category: 'Natural Food Products',
     tagline: 'Since 1912',
     description:
@@ -269,7 +269,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── Remaining brands from original portfolio
   {
     id: 'pringles', name: 'Pringles', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-pringles.png', group: 'snacks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/pringles/svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Once you pop, you can\'t stop',
     description:
@@ -279,7 +279,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: '5-gum', name: '5 Gum', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-5gum.png', group: 'snacks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/5-gum/svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Bold, long-lasting flavour',
     description:
@@ -289,7 +289,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'orbit', name: 'Orbit', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-orbit.png', group: 'snacks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/orbit/svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Fresh breath, always',
     description:
@@ -299,7 +299,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'extra', name: 'Extra', owner: 'Mars', house: 'mars',
-    logo: '/brands/mars-extra.png', group: 'snacks',
+    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/extra/svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Longer lasting flavour',
     description:

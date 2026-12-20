@@ -96,9 +96,7 @@ export default function AboutPageClient() {
         </div>
       </section>
 
-/* --- Company History --- */
-
-      <section className="section" id="company-history" aria-labelledby="company-history-heading">
+<section className="section" id="company-history" aria-labelledby="company-history-heading">
         <div className="container">
           <header className="mb-12 lg:mb-16 reveal">
             <span className="eyebrow">Company History</span>
@@ -126,8 +124,6 @@ export default function AboutPageClient() {
           </div>
         </div>
       </section>
-
-      /* Three capabilities */
 
       <section className="section bg-[var(--color-paper-sunk)] border-y border-[var(--color-hairline)]" id="capabilities" aria-labelledby="capabilities-heading">
         <div className="container">
