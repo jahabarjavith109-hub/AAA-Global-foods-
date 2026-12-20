@@ -291,6 +291,10 @@
     font-weight: 700;
     letter-spacing: -0.01em;
     white-space: nowrap;
+    display: inline-block;
+    overflow: hidden;
+    width: calc(100% - 44px);
+    min-width: 0;
   }
 
   .nav__brand small {
@@ -300,6 +304,36 @@
     letter-spacing: 0.1em;
     color: var(--color-ink-soft);
     white-space: nowrap;
+  }
+
+  /* ── Mobile (max-width: 768px) ───────────────────────────────────── */
+  @media (max-width: 768px) {
+    .nav__brand small {
+      display: none;
+    }
+
+    .nav__search kbd {
+      display: none;
+    }
+
+    .nav__brand strong {
+      width: calc(100% - 44px);
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    /* Show shortened "AAA" name below 380px, full name above */
+    @media (max-width: 380px) {
+      .nav__brand strong {
+        width: 3ch;
+      }
+    }
+
+    /* WhatsApp: text label hidden, icon remains */
+    .nav__actions .btn--wa .wa-text {
+      display: none;
+    }
   }
 
   .nav__links {

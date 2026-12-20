@@ -50,7 +50,7 @@ export function Header() {
               className="btn btn--wa"
             >
               <MessageCircle className="w-4 h-4" aria-hidden="true" />
-              WhatsApp
+              <span className="wa-text">WhatsApp</span>
             </WhatsAppLink>
             <button
               type="button"
