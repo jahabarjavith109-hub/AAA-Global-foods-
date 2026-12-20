@@ -90,6 +90,71 @@ export default function ServicesPageClient() {
         </div>
       </section>
 
+/* Distribution & Wholesale */
+
+      <section className="section" id="distribution-wholesale">
+        <div className="container">
+          <div className="reveal">
+            <h2 className="font-display font-semibold text-4xl lg:text-5xl text-ink mb-6">
+              Distribution & Wholesale
+            </h2>
+            <p className="text-ink-soft leading-relaxed mb-8">
+              B2B distribution network across Singapore and regional markets, providing warehousing,
+              last-mile delivery, and distribution across modern trade, general trade, and food service channels.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="reveal p-6 bg-[var(--color-surface)] border border-[var(--color-hairline)] rounded-lg">
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Temperature-Controlled Warehousing</h3>
+              <ul className="space-y-3 text-ink-soft">
+                <li>Ambient storage</li>
+                <li>Chilled storage</li>
+                <li>Frozen storage</li>
+              </ul>
+            </div>
+            <div className="reveal p-6 bg-[var(--color-surface)] border border-[var(--color-hairline)] rounded-lg">
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Modern Trade</h3>
+              <ul className="space-y-3 text-ink-soft">
+                <li>Supermarkets</li>
+                <li>Hypermarkets</li>
+              </ul>
+            </div>
+            <div className="reveal p-6 bg-[var(--color-surface)] border border-[var(--color-hairline)] rounded-lg">
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">General Trade</h3>
+              <ul className="space-y-3 text-ink-soft">
+                <li>Provision shops</li>
+                <li>Mini-marts</li>
+                <li>Traditional retailers</li>
+              </ul>
+            </div>
+            <div className="reveal p-6 bg-[var(--color-surface)] border border-[var(--color-hairline)] rounded-lg">
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Food Service (HORECA)</h3>
+              <ul className="space-y-3 text-ink-soft">
+                <li>Hotels</li>
+                <li>Restaurants</li>
+                <li>Cafés</li>
+                <li>Catering businesses</li>
+                <li>Airlines</li>
+              </ul>
+            </div>
+            <div className="reveal p-6 bg-[var(--color-surface)] border border-[var(--color-hairline)] rounded-lg">
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Supply Chain Management</h3>
+              <ul className="space-y-3 text-ink-soft">
+                <li>Inventory management</li>
+                <li>Demand forecasting</li>
+                <li>Last-mile delivery</li>
+              </ul>
+            </div>
+          </div>
+          <div className="text-center mt-8 reveal">
+            <Link href="/contact-us" className="btn btn--red text-lg px-8 py-3">
+              Start an Enquiry
+              <ArrowRight className="w-5 h-5" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Service Detail Sections */}
       <section className="section bg-[var(--color-paper-sunk)] border-y border-[var(--color-hairline)]" aria-labelledby="service-details-heading">
         <div className="container">

@@ -15,9 +15,10 @@ const WHATSAPP = `https://wa.me/${COMPANY_INFO.contacts.whatsapp.replace(/\D/g, 
 const COLLECTION_COLORS: Record<CatalogueGroupId, string> = {
   confectionery: 'oklch(30% 0.09 22)',
   coffee: 'oklch(34% 0.08 75)',
+  'energy-drinks': 'oklch(38% 0.12 25)',
   food: 'oklch(32% 0.08 245)',
-  snacks: 'oklch(32% 0.09 340)',
   natural: 'oklch(28% 0.07 155)',
+  snacks: 'oklch(32% 0.09 340)',
 };
 
 function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
@@ -99,7 +100,7 @@ export default function BrandsPageClient() {
             </h1>
             <p className="text-lg lg:text-xl text-ink-soft leading-relaxed">
               AAA Global Foods is Singapore’s import-export and wholesale dealer in brand-name foodstuffs —
-              Nestlé, Mars, Mondelez, PepsiCo and Bragg. Chocolates, coffee, culinary, snacks and natural
+              Nestlé, Mars, Mondelez, Lindt and Bragg. Chocolates, coffee, culinary, snacks and natural
               food products, across retail, food service and export markets.
             </p>
             <div className="flex flex-wrap gap-3 mt-8">
@@ -108,10 +109,22 @@ export default function BrandsPageClient() {
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>
               <WhatsAppLink href={`${WHATSAPP}?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20a%20quote`} className="btn btn--ghost">
-                <MessageCircle className="w-4 h-4" aria-hidden="true" />
-                Request a quote
+                <MessageCircle className="w-4 h-4" aria-hidden="true" /> Request a quote
               </WhatsAppLink>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Brand portfolio introduction */}
+      <section className="section section--white" style={{ paddingTop: '0px', paddingBottom: '32px' }}>
+        <div className="wrap">
+          <div className="max-w-3xl reveal" style={{ maxWidth: '100%' }}>
+            <p className="text-lg text-ink-soft leading-relaxed">
+              Singapore-based importer, exporter and distributor of brand-name foodstuffs. Representing
+              internationally recognised brands including Nestlé, Mars, Mondelez, Lindt and Bragg across
+              chocolate, coffee, culinary, snacks and natural food categories.
+            </p>
           </div>
         </div>
       </section>
@@ -122,7 +135,7 @@ export default function BrandsPageClient() {
           <div className="ledger__grid">
             {[
               { n: String(BRANDS.length), l: 'Brands represented' },
-              { n: '5', l: 'Catalogue categories' },
+              { n: String(CATALOGUE_GROUPS.length), l: 'Catalogue categories' },
               { n: '6+', l: 'Active markets' },
               { n: '23+', l: 'Years in trade' },
             ].map((s) => (
@@ -141,13 +154,13 @@ export default function BrandsPageClient() {
           <p className="marquee__label eyebrow" id="marquee-heading" style={{ justifyContent: 'center' }}>
             Brands we deal in
           </p>
-        </div>
-        <div className="marquee__track" aria-hidden="true">
-          {[...ALL_LOGO_MARQUEE, ...ALL_LOGO_MARQUEE].map((m, i) => (
-            <div key={i} className="marquee__item" style={{ ['--brand' as any]: 'var(--color-accent)' }}>
-              <img src={m.logo} alt="" loading="lazy" />
-            </div>
-          ))}
+          <div className="marquee__track" aria-hidden="true">
+            {[...ALL_LOGO_MARQUEE, ...ALL_LOGO_MARQUEE].map((m, i) => (
+              <div key={i} className="marquee__item" style={{ ['--brand' as any]: 'var(--color-accent)' }}>
+                <img src={m.logo} alt="" loading="lazy" />
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -370,9 +383,8 @@ export default function BrandsPageClient() {
               Send an Enquiry
               <ArrowRight className="w-5 h-5" aria-hidden="true" />
             </Link>
-            <WhatsAppLink href={`${WHATSAPP}?text=Hello%20AAA%20Global%20Foods`} className="btn btn--ghost text-lg px-8 py-3" style={{ borderColor: 'oklch(100% 0 0 / 0.3)', color: 'var(--color-ink-inverse)' }}>
-              <MessageCircle className="w-5 h-5" aria-hidden="true" />
-              Chat on WhatsApp
+            <WhatsAppLink href={`${WHATSAPP}?text=Hello%20AAA%20Global%20Foods`} className="btn btn--ghost text-lg px-8 py_3" style={{ borderColor: 'oklch(100% 0 0 / 0.3)', color: 'var(--color-ink-inverse)' }}>
+              <MessageCircle className="w-5 h-5" aria-hidden="true" /> Chat on WhatsApp
             </WhatsAppLink>
           </div>
         </div>

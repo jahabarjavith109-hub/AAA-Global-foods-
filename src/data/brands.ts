@@ -6,9 +6,10 @@
 export type CatalogueGroupId =
   | 'confectionery'
   | 'coffee'
+  | 'energy-drinks'
   | 'food'
-  | 'snacks'
-  | 'natural';
+  | 'natural'
+  | 'snacks';
 
 export interface CatalogueGroup {
   id: CatalogueGroupId;
@@ -23,7 +24,7 @@ export interface CatalogueBrand {
   id: string;             // 'kitkat'
   name: string;           // 'KitKat'
   owner: string;          // 'Nestlé'
-  house: 'nestle' | 'mars' | 'mondelez' | 'pepsico' | 'bragg';
+  house: string;
   logo: string;           // '/brands/nestle-kitkat.png'
   group: CatalogueGroupId;
   category: string;       // display string
@@ -45,33 +46,33 @@ export const CATALOGUE_GROUPS: CatalogueGroup[] = [
   {
     id: 'coffee',
     index: '02',
-    name: 'Coffee, Beverages & Drink Mixes',
+    name: 'Coffee',
     description:
-      'Nescafé instant coffee, 3-in-1 sachets, RTD coffee, Milo, Coffee-Mate, and PepsiCo beverages — for retail and food service.',
+      'Premium coffee and beverage brands for retail and food service.',
     tags: ['coffee', 'beverages', 'food-service'],
   },
   {
-    id: 'food',
+    id: 'energy-drinks',
     index: '03',
-    name: 'Food & Cooking Products',
+    name: 'Energy Drinks',
     description:
-      'Maggi instant noodles and culinary range; Quaker Oats 500g tins for home kitchens and retail.',
-    tags: ['culinary', 'staples', 'household'],
+      'Leading energy drink brands distributed across retail and food service channels.',
+    tags: ['energy', 'caffeinated', 'retail'],
   },
   {
-    id: 'snacks',
+    id: 'food',
     index: '04',
-    name: 'Snacks & Chewing Gum',
+    name: 'Food & Cooking Products',
     description:
-      'Pringles potato chips and Mars Wrigley’s sugar-free gum portfolio — Five Gum, Orbit and Extra.',
-    tags: ['snacks', 'chewing-gum', 'sugar-free'],
+      'Culinary products and cooking essentials for homes and food service.',
+    tags: ['culinary', 'staples', 'household'],
   },
   {
     id: 'natural',
     index: '05',
     name: 'Natural Food Products',
     description:
-      'Bragg raw, organic apple cider vinegar with "The Mother" — wellness from the shelf to the table.',
+      'Wellness and organic food products from recognized brands.',
     tags: ['wellness', 'organic', 'vinegar'],
   },
 ];
@@ -89,20 +90,10 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: true,
   },
   {
-    id: 'blue-riband', name: 'Blue Riband', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/blue-riband.png', group: 'confectionery',
-    category: 'Chocolates & Confectionery',
-    tagline: 'A real milk chocolate wafer',
-    description:
-      'Blue Riband — chocolate-flavoured wafer biscuits. Four layers of crisp wafer and creamy filling covered in chocolate flavour coating. Distributed in multipack and sharing formats.',
-    lines: ['blue-riband'],
-    isFeatured: false,
-  },
-  {
     id: 'snickers', name: 'Snickers', owner: 'Mars', house: 'mars',
     logo: '/brands/mars-snickers.png', group: 'confectionery',
     category: 'Chocolates & Confectionery',
-    tagline: 'You’re not you when you’re hungry',
+    tagline: "You're not you when you're hungry",
     description:
       'Nougat, caramel and roasted peanuts coated in milk chocolate. Multi-pack and single bar formats.',
     lines: ['snickers-original'],
@@ -128,40 +119,132 @@ export const BRANDS: CatalogueBrand[] = [
     lines: ['toblerone-milk'],
     isFeatured: true,
   },
+  {
+    id: 'mms', name: 'M&M\'s', owner: 'Mars', house: 'mars',
+    logo: '/brands/mms.png', group: 'confectionery',
+    category: 'Chocolates & Confectionery',
+    tagline: 'Melts in your mouth, not in your hands',
+    description:
+      'Colorful candy-coated chocolates — the world\'s leading chocolate confectionery brand.',
+    lines: ['mms-standard'],
+    isFeatured: true,
+  },
+  {
+    id: 'ferrero', name: 'Ferrero', owner: 'Ferrero', house: 'ferrero',
+    logo: '/brands/ferrero-rocher.png', group: 'confectionery',
+    category: 'Chocolates & Confectionery',
+    tagline: 'Goodness grows',
+    description:
+      'Premium chocolate and hazelnut treats — Ferrero Rocher, Tic Tac and Kinder.',
+    lines: ['ferrero-rocher', 'tic-tac'],
+    isFeatured: true,
+  },
+  {
+    id: 'lindt', name: 'Lindt', owner: 'Lindt', house: 'lindt',
+    logo: '/brands/lindt.png', group: 'confectionery',
+    category: 'Chocolates & Confectionery',
+    tagline: 'Lindor, since 1845',
+    description:
+      'Swiss chocolate truffles and bars — premium chocolate with smooth melting centers.',
+    lines: ['lindt-truffle'],
+    isFeatured: true,
+  },
+  {
+    id: 'nestle-confectionery', name: 'Nestlé', owner: 'Nestlé', house: 'nestle',
+    logo: '/brands/nestle.png', group: 'confectionery',
+    category: 'Chocolates & Confectionery',
+    tagline: 'Good food, good life',
+    description:
+      'Broad confectionery portfolio including chocolate, sweets and coffee-related products.',
+    lines: ['kitkat-original'],
+    isFeatured: true,
+  },
 
-  // ── 02 — Coffee, Beverages & Drink Mixes
+  // ── 02 — Coffee
   {
-    id: 'nescafe', name: 'Nescafé', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle-nescafe-classic.png', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'Start every day the right way',
+    id: 'lavazza', name: 'Lavazza', owner: 'Lavazza', house: 'lavazza',
+    logo: '/brands/lavazza.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'The art of coffee',
     description:
-      'Classic, Original, Matinal and Tradição instant coffee; 3-in-1 sachets; and a chilled ready-to-drink range.',
-    lines: ['nescafe-classic', 'nescafe-original', 'nescafe-matinal', 'nescafe-tradicao', 'nescafe-3in1', 'nescafe-rtd'],
+      'Premium Italian coffee beans and ground coffee for retail and food service.',
+    lines: ['lavazza-ground', 'lavazza-beans'],
     isFeatured: true,
   },
   {
-    id: 'milo', name: 'Milo', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle-milo.png', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'Champion of play',
+    id: 'maxwell-house', name: 'Maxwell House', owner: 'Kraft', house: 'kraft',
+    logo: '/brands/maxwell-house.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'Good to the last drop',
     description:
-      'Chocolate malt beverage powder and ready-to-drink formats — fortified with vitamins and minerals.',
-    lines: ['milo-powder', 'milo-rtd'],
+      'Classic American coffee brand — ground coffee and instant coffee.',
+    lines: ['maxwell-house-ground', 'maxwell-house-instant'],
     isFeatured: true,
   },
   {
-    id: 'coffee-mate', name: 'Coffee-mate', owner: 'Nestlé (Carnation)', house: 'nestle',
-    logo: '/brands/nestle-coffee-mate.png', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'Every cup, made better',
+    id: 'moccona', name: 'Moccona', owner: 'Moccona', house: 'moccona',
+    logo: '/brands/moccona.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'The art of fine coffee',
     description:
-      'Non-dairy creamer for coffee and tea — powder and liquid, retail to food service.',
-    lines: ['coffee-mate-original'],
+      'Premium roasted coffee beans and ground coffee for connoisseurs.',
+    lines: ['moccona-beans', 'moccona-ground'],
+    isFeatured: true,
+  },
+  {
+    id: 'oldtown', name: 'OldTown Coffee', owner: 'Fraser & Neave', house: 'oldtown',
+    logo: '/brands/oldtown.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'Old Town White Coffee',
+    description:
+      'Local favorite coffee mix — 3-in-1 coffee, tea and creamer for Southeast Asia.',
+    lines: ['oldtown-3in1'],
+    isFeatured: true,
+  },
+  {
+    id: 'jacobs', name: 'Jacobs', owner: 'Jacobs', house: 'jacobs',
+    logo: '/brands/jacobs.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'Jacobs coffee pleasure',
+    description:
+      'German coffee brand — ground coffee, instant coffee and coffee specialties.',
+    lines: ['jacobs-ground', 'jacobs-instant'],
+    isFeatured: true,
+  },
+  {
+    id: 'nescafe', name: 'NESCAFÉ', owner: 'Nestlé', house: 'nestle',
+    logo: '/brands/nescafe.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'The best part of waking up',
+    description:
+      'Instant coffee, ground coffee and coffee specialties — the world\'s favorite coffee brand.',
+    lines: ['nescafe-classic', 'nescafe-original', 'nescafe-3in1'],
     isFeatured: true,
   },
 
-  // ── 03 — Food & Cooking Products
+  // ── 03 — Energy Drinks
+  {
+    id: 'red-bull', name: 'Red Bull', owner: 'Red Bull', house: 'redbull',
+    logo: '/brands/red-bull.png', group: 'energy-drinks',
+    category: 'Energy Drinks',
+    tagline: 'Red Bull gives you wings',
+    description:
+      'The original energy drink — available in regular, sugar-free and tropical variants.',
+    lines: ['red-bull-standard', 'red-bull-sugarfree'],
+    isFeatured: true,
+  },
+  {
+    id: 'monster', name: 'Monster', owner: 'Monster', house: 'monster',
+    logo: '/brands/monster.png', group: 'energy-drinks',
+    category: 'Energy Drinks',
+    tagline: 'Unleash the beast',
+    description:
+      'Wide range of energy drinks, juices and hybrid beverages in large formats.',
+    lines: ['monster-standard', 'monster-ultra'],
+    isFeatured: true,
+  },
+
+  // ── 04 — Food & Cooking Products
   {
     id: 'maggi', name: 'Maggi', owner: 'Nestlé', house: 'nestle',
     logo: '/brands/nestle-maggi.png', group: 'food',
@@ -173,94 +256,22 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: true,
   },
   {
-    id: 'quaker', name: 'Quaker Oats', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/pepsico-quaker.png', group: 'food',
-    category: 'Food & Cooking Products',
-    tagline: 'Goodness the Quaker way',
+    id: 'bragg', name: 'Bragg Apple Cider Vinegar', owner: 'Bragg Live Food Products', house: 'bragg',
+    logo: '/brands/bragg.svg', group: 'natural',
+    category: 'Natural Food Products',
+    tagline: 'Since 1912',
     description:
-      'Whole grain oats for porridge, baking and cooking, in 500g retail tins.',
-    lines: ['quaker-oats-500g'],
-    isFeatured: false,
+      'Raw, unfiltered, certified organic apple cider vinegar with The Mother.',
+    lines: ['bragg-acv'],
+    isFeatured: true,
   },
 
-  // ── Additional PepsiCo brands
-  {
-    id: 'lays', name: 'Lays', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/lays.svg', group: 'snacks',
-    category: 'Potato chips',
-    tagline: 'Made for sharing',
-    description:
-      'Lay\'s potato chips — the world\'s leading brand of potato chips, distributed in retail and food service packs.',
-    lines: ['lays-classic'],
-    isFeatured: false,
-  },
-  {
-    id: 'doritos', name: 'Doritos', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/doritos.png', group: 'snacks',
-    category: 'Corn chips',
-    tagline: 'For the bold',
-    description:
-      'Doritos tortilla chips — boldly flavored, crunchy chips in a wide range of formats for retail and food service.',
-    lines: ['doritos-coolranch', 'doritos-flamethrower'],
-    isFeatured: false,
-  },
-  {
-    id: 'gatorade', name: 'Gatorade', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/gatorade.svg', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'Hydrate, perform, recover',
-    description:
-      'Gatorade — the original sports drink, formulated for athletes and distributed in retail and bulk formats.',
-    lines: ['gatorade-orange', 'gatorade-fruit-punch'],
-    isFeatured: false,
-  },
-  {
-    id: 'tropicana', name: 'Tropicana', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/tropicana.svg', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'The pure premium orange juice',
-    description:
-      'Tropicana orange juice — premium not-from-concentrate orange juice, distributed in retail and food service containers.',
-    lines: ['tropicana-pulp-free', 'tropicana-with-pulp'],
-    isFeatured: false,
-  },
-  {
-    id: 'pepsi', name: 'Pepsi', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/pepsi.svg', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'For the things that move you',
-    description:
-      'Pepsi — the cola classic, distributed in retail, fountain and export markets.',
-    lines: ['pepsi-cola'],
-    isFeatured: false,
-  },
-  {
-    id: '7up', name: '7UP', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/7up.svg', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'The Uncola',
-    description:
-      '7UP — the original lemon-lime soft drink, distributed in retail and export markets.',
-    lines: ['7up-lemon-lime'],
-    isFeatured: false,
-  },
-  {
-    id: 'mountain-dew', name: 'Mountain Dew', owner: 'PepsiCo', house: 'pepsico',
-    logo: '/brands/mountain-dew.svg', group: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    tagline: 'Do the Dew',
-    description:
-      'Mountain Dew — the citrus-flavored carbonated soft drink, distributed in retail and export markets.',
-    lines: ['mountain-dew-origin'],
-    isFeatured: false,
-  },
-
-  // ── 04 — Snacks & Chewing Gum
+  // ── Remaining brands from original portfolio
   {
     id: 'pringles', name: 'Pringles', owner: 'Mars', house: 'mars',
     logo: '/brands/mars-pringles.png', group: 'snacks',
     category: 'Snacks & Chewing Gum',
-    tagline: 'Once you pop, you can’t stop',
+    tagline: 'Once you pop, you can\'t stop',
     description:
       'Stackable potato crisps in cans. Every chip consistent, every tube recyclable.',
     lines: ['pringles-original'],
@@ -294,18 +305,6 @@ export const BRANDS: CatalogueBrand[] = [
     description:
       'Sugar-free gum with long-lasting flavour — dental-professional recommended.',
     lines: ['extra-peppermint'],
-    isFeatured: true,
-  },
-
-  // ── 05 — Natural Food Products
-  {
-    id: 'bragg', name: 'Bragg Apple Cider Vinegar', owner: 'Bragg Live Food Products', house: 'bragg',
-    logo: '/brands/bragg.svg', group: 'natural',
-    category: 'Natural Food Products',
-    tagline: 'Since 1912',
-    description:
-      'Raw, unfiltered, certified organic apple cider vinegar with The Mother.',
-    lines: ['bragg-acv'],
     isFeatured: true,
   },
 ];

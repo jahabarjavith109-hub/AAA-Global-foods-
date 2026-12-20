@@ -3,7 +3,7 @@
 import React from 'react';
 import { ArrowRight, Ship, Globe, PackageCheck, Shield, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
-import { COMPANY_INFO, MILESTONES, LEADERSHIP, CERTIFICATIONS } from '@/data/company';
+import { COMPANY_INFO, CERTIFICATIONS } from '@/data/company';
 import { MARKETS, TRADE_LANES } from '@/data/markets';
 import { cn } from '@/lib/utils';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
@@ -14,6 +14,7 @@ export default function AboutPageClient() {
   return (
     <div>
       {/* Hero */}
+
       <section className="section bg-[var(--color-paper-sunk)] border-b border-[var(--color-hairline)]">
         <div className="container">
           <div className="max-w-3xl reveal">
@@ -32,6 +33,7 @@ export default function AboutPageClient() {
       </section>
 
       {/* Story */}
+
       <section className="section" id="story" aria-labelledby="story-heading">
         <div className="container">
           <header className="mb-12 lg:mb-16 reveal">
@@ -54,11 +56,11 @@ export default function AboutPageClient() {
               <p className="text-ink-soft leading-relaxed">
                 Today we operate as <strong>AAA Global Foods Pte. Ltd.</strong> from our Singapore headquarters
                 at Ubi Techpark — importing, exporting and distributing the world's most recognised food brands
-                across Singapore, Southeast Asia, the Middle East and Bangladesh.
+                across Singapore, Southeast Asia, the Middle East, and Africa.
               </p>
               <p className="text-ink-soft leading-relaxed">
-                We are a <strong>dealer in brand-name foodstuffs</strong> — Nestlé, Mars, Mondelez, PepsiCo and
-                Bragg — serving retail, HORECA and export markets with genuine product, documented supply
+                We are a <strong>dealer in brand-name foodstuffs</strong> — Nestlé, Mars, Mondelez, and Bragg
+                — serving retail, HORECA and export markets with genuine product, documented supply
                 chains, and the regulatory compliance to match.
               </p>
             </article>
@@ -69,8 +71,6 @@ export default function AboutPageClient() {
                 { icon: Ship, t: 'Import & Export', d: 'Brazil → Singapore, Singapore → Bangladesh, Jordan, GCC' },
 
                 { icon: Globe, t: 'Regional Distribution', d: 'Singapore hub serving SEA and the Middle East' },
-
-                { icon: PackageCheck, t: 'Authorised Dealership', d: 'Nestlé, Mars, Mondelez, PepsiCo, Bragg' },
 
                 { icon: Shield, t: 'Compliant & ACRA-Registered', d: 'UEN 200309786E, Live Company' },
 
@@ -96,7 +96,84 @@ export default function AboutPageClient() {
         </div>
       </section>
 
+/* --- Company History --- */
+
+      <section className="section" id="company-history" aria-labelledby="company-history-heading">
+        <div className="container">
+          <header className="mb-12 lg:mb-16 reveal">
+            <span className="eyebrow">Company History</span>
+            <h2 id="company-history-heading" className="font-display font-semibold text-4xl lg:text-5xl text-ink mt-3">
+              Two decades in food trade
+            </h2>
+          </header>
+          <div className="reveal">
+            <p className="text-ink-soft leading-relaxed mb-6">
+              Founded in 2003 as <strong>AAA Exports Pte. Ltd.</strong>, the company built its reputation
+              as a reliable importer and exporter of brand-name foodstuffs — moving coffee from Brazil,
+              confectionery across the Gulf, and food preparations into South Asia.
+            </p>
+            <p className="text-ink-soft leading-relaxed mb-6">
+              Today, we operate as <strong>AAA Global Foods Pte. Ltd.</strong> from our Singapore headquarters
+              at Ubi Techpark, importing, exporting and distributing the world's most recognised food brands
+              across Southeast Asia, the Middle East, and Africa.
+            </p>
+            <p className="text-ink-soft leading-relaxed">
+              Our journey began with coffee trade from Brazil, expanded into confectionery distribution
+              across the Gulf, and grew to include culinary products, snacks, and natural food categories.
+              We have served retail, HORECA, and international export markets with genuine products,
+              reliable supply chains, and the regulatory compliance required for global distribution.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      /* Three capabilities */
+
+      <section className="section bg-[var(--color-paper-sunk)] border-y border-[var(--color-hairline)]" id="capabilities" aria-labelledby="capabilities-heading">
+        <div className="container">
+          <header className="mb-12 lg:mb-16 reveal">
+            <span className="eyebrow">Three capabilities.</span>
+            <h2 id="capabilities-heading" className="font-display font-semibold text-4xl lg:text-5xl text-ink mt-3">
+              Three capabilities. One accountable partner.
+            </h2>
+          </header>
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="reveal">
+              <div className="w-12 h-12 rounded-xl bg-[var(--color-accent-tint)] flex items-center justify-center mb-6 text-[var(--color-accent)]">
+                <ArrowRight className="w-6 h-6" />
+              </div>
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Import & Export Management</h3>
+              <p className="text-ink-soft leading-relaxed">
+                Professional import and export management for international food brands and business partners.
+                Manage cross-border trade, sourcing, documentation, and regulatory compliance.
+              </p>
+            </div>
+            <div className="reveal">
+              <div className="w-12 h-12 rounded-xl bg-[var(--color-accent-tint)] flex items-center justify-center mb-6 text-[var(--color-accent)]">
+                <Ship className="w-6 h-6" />
+              </div>
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">B2B Distribution Across Every Channel</h3>
+              <p className="text-ink-soft leading-relaxed">
+                End-to-end B2B distribution serving wholesalers, retailers, supermarkets, food service operators,
+                and regional business partners.
+              </p>
+            </div>
+            <div className="reveal">
+              <div className="w-12 h-12 rounded-xl bg-[var(--color-accent-tint)] flex items-center justify-center mb-6 text-[var(--color-accent)]">
+                <Globe className="w-6 h-6" />
+              </div>
+              <h3 className="font-display font-semibold text-2xl text-ink mb-4">Integrated Supply Chain</h3>
+              <p className="text-ink-soft leading-relaxed">
+                Coordinated supply-chain operations covering warehousing, temperature-controlled storage,
+                inventory management, demand forecasting, and distribution.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Trade lanes */}
+
       <section className="section bg-[var(--color-paper-sunk)] border-y border-[var(--color-hairline)]" id="trade" aria-labelledby="trade-heading">
         <div className="container">
           <header className="mb-12 lg:mb-16 reveal">
@@ -122,10 +199,8 @@ export default function AboutPageClient() {
                 <dl className="mt-4 pt-4 border-t border-[var(--color-hairline)] grid grid-cols-2 gap-2 text-xs text-[var(--color-ink-faint)]">
 
                   <div>
-
                     <dt className="font-semibold uppercase tracking-wider">Frequency</dt>
                     <dd>{lane.frequency}</dd>
-
                   </div>
 
                   {lane.volume && (
@@ -144,11 +219,11 @@ export default function AboutPageClient() {
 
             ))}
           </div>
-
         </div>
       </section>
 
       {/* Certifications */}
+
       <section className="section" id="certifications" aria-labelledby="certifications-heading">
         <div className="container">
           <header className="mb-12 lg:mb-16 reveal">
@@ -192,116 +267,8 @@ export default function AboutPageClient() {
         </div>
       </section>
 
-      {/* Milestones */}
-      <section className="section bg-[var(--color-paper-sunk)] border-y border-[var(--color-hairline)]" aria-labelledby="milestones-heading">
-        <div className="container">
-          <header className="mb-12 lg:mb-16 reveal">
-            <span className="eyebrow">Timeline</span>
-            <h2 id="milestones-heading" className="font-display font-semibold text-4xl lg:text-5xl text-ink mt-3">
-              Milestones
-            </h2>
-          </header>
-          <dl className="space-y-4 max-w-3xl" role="list">
-            {MILESTONES.map((milestone) => (
-
-              <div key={milestone.year} className="reveal flex gap-6 items-start">
-
-                <dt className="flex-shrink-0 w-16 font-display font-semibold text-2xl text-[var(--color-accent)] tabular-nums">
-
-                  {milestone.year}
-
-                </dt>
-
-                <dd className="text-ink-soft leading-relaxed pt-1">{milestone.event}</dd>
-
-              </div>
-
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      {/* Leadership */}
-      <section className="section" aria-labelledby="leadership-heading">
-        <div className="container">
-          <header className="mb-12 lg:mb-16 reveal">
-            <span className="eyebrow">Leadership</span>
-            <h2 id="leadership-heading" className="font-display font-semibold text-4xl lg:text-5xl text-ink mt-3">
-              Leadership
-            </h2>
-          </header>
-          <div className="grid md:grid-cols-2 gap-8">
-            {LEADERSHIP.map((leader) => (
-
-              <article key={leader.name} className="reveal card p-6">
-
-                <div className="flex items-start gap-4">
-
-                  <div className="w-16 h-16 rounded-lg bg-[var(--color-surface)] border border-[var(--color-hairline)] flex items-center justify-center flex-shrink-0">
-
-                    <span className="font-display font-semibold text-2xl text-[var(--color-accent)]">
-
-                      {leader.name.charAt(0)}
-
-                    </span>
-
-                  </div>
-
-                  <div>
-
-                    <h3 className="font-display font-semibold text-xl text-ink">{leader.name}</h3>
-                    <p className="font-mono text-xs text-[var(--color-accent)] uppercase tracking-wider mb-2">{leader.role}</p>
-                    <p className="text-sm text-ink-soft">{leader.bio}</p>
-
-                  </div>
-
-                </div>
-
-              </article>
-
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Our Other Businesses */}
-      <section className="section" id="other-businesses" aria-labelledby="other-businesses-heading">
-        <div className="container">
-          <header className="mb-12 lg:mb-16 reveal text-center" style={{ marginInline: 'auto' }}>
-            <span className="eyebrow" style={{ justifyContent: 'center' }}>Our Other Businesses</span>
-            <h2 id="other-businesses-heading" className="font-display font-semibold text-4xl lg:text-5xl text-ink mt-3">
-              Diverse businesses. One shared vision.
-            </h2>
-            <p className="text-lg text-ink-soft mt-3 max-w-2xl mx-auto">
-              Beyond AAA Global Foods, our business portfolio extends across consumer brands
-              and global markets.
-            </p>
-          </header>
-
-          <div className="flex flex-wrap justify-center gap-6" role="list">
-
-            <article className="reveal card p-6 flex flex-col w-full max-w-sm">
-              <div className="flex items-center gap-4 mb-4">
-                <img src="/brands/hmn-global-brands.svg" alt="HMN Global Brands Pte. Ltd." className="h-12 w-auto object-contain max-w-[160px]" />
-              </div>
-              <h3 className="font-display font-semibold text-xl text-ink mb-1">HMN Global Brands Pte. Ltd.</h3>
-              <p className="font-mono text-xs text-[var(--color-accent)] uppercase tracking-wider mb-3">
-                Perfumes, Toiletries & Global FMCG Brands
-              </p>
-              <p className="text-sm text-ink-soft leading-relaxed mb-4 flex-1">
-                Specialising in perfumes, toiletries, and internationally recognised consumer brands.
-              </p>
-              <a href="https://hmn-sg.vercel.app/" target="_blank" rel="noopener noreferrer" className="btn btn--ghost inline-flex">
-                Explore HMN Global Brands
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </a>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
       {/* CTA */}
+
       <section className="section bg-[var(--color-surface-inverse)] text-[var(--color-ink-inverse)] text-center">
         <div className="container">
           <h2 className="font-display font-semibold text-4xl lg:text-5xl mb-4">
