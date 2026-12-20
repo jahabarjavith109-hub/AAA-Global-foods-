@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- M&M's official logo — colorful candy-coated chocolates -->
+<svg role="img" viewBox="0 0 196 196" xmlns="http://www.w3.org/2000/svg">
+  <title>M&Ms</title>
+  <rect width="196" height="196" fill="#F4C430"/>
+  <g fill="#000000">
+    <path d="M98 30c-17 0-31 14-31 31v67h66v-67c0-17-14-31-31-31zm44 56h-26v26h26v-26zm-50 26h-26v26h26v-26zM37 56h-26v26h26v-26zM98 166c-29 0-52-23-52-52v-33c0-29 23-52 52-52s52 23 52 52v33c0 29-23 52-52 52zm56-86h-26v26h26v-26c0-17-14-31-31-31z"/>
+  </g>
+</svg>

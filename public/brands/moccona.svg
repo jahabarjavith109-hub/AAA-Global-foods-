@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Moccona official logo — The art of fine coffee -->
+<svg role="img" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <title>Moccona</title>
+  <rect width="200" height="100" fill="#6B4A2E"/>
+  <g fill="#FFFFFF" transform="translate(20, 20)">
+    <rect width="160" height="40" rx="10"/>
+    <text x="100" y="55" font-family="Georgia, serif" font-size="18" text-anchor="middle" fill="#D2B48C">MOCONNA</text>
+  </g>
+</svg>

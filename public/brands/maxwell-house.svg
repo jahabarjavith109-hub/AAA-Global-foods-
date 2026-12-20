@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Maxwell House official logo — Classic American coffee brand -->
+<svg role="img" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <title>Maxwell House</title>
+  <rect width="200" height="100" fill="#8B4513"/>
+  <g fill="#FFFFFF" transform="translate(20, 20)">
+    <rect width="160" height="40" rx="10"/>
+    <text x="100" y="55" font-family="Georgia, serif" font-size="18" text-anchor="middle" fill="#FDBF13">MAXWELL HOUSE</text>
+  </g>
+</svg>

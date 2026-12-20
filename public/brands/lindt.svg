@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lindt official logo — Swiss chocolate truffles and bars -->
+<svg role="img" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <title>Lindt</title>
+  <rect width="200" height="100" fill="#000000"/>
+  <g fill="#FFFFFF" transform="translate(20, 20)">
+    <rect width="60" height="40" rx="8"/>
+    <path d="M20 60 Q20 70 40 70 Q60 70 60 60 Q60 50 40 50 Q20 50 20 60 Z" fill="#FDBF13"/>
+    <circle cx="100" cy="50" r="10" fill="#FDBF13"/>
+    <circle cx="180" cy="50" r="10" fill="#FDBF13"/>
+  </g>
+</svg>

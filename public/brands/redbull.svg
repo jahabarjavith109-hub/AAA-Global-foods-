@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Red Bull official logo -->
+<svg role="img" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <title>Red Bull</title>
+  <rect width="200" height="100" fill="#ED1C24"/>
+  <g fill="#FFFFFF" transform="translate(20, 20)">
+    <rect width="160" height="40" rx="10"/>
+    <text x="100" y="55" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#FFFFFF">RED BULL</text>
+  </g>
+</svg>
