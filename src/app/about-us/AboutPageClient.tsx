@@ -273,18 +273,32 @@ export default function AboutPageClient() {
           <p className="text-lg mb-8 max-w-2xl mx-auto" style={{ color: 'oklch(80% 0.008 60)' }}>
             Import · Export · Distribution · Wholesale. One conversation starts it all.
           </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/contact-us" className="btn btn--red text-lg px-8 py-3">
-              Send an Enquiry
-              <ArrowRight className="w-5 h-5" aria-hidden="true" />
-            </Link>
-            <WhatsAppLink
-              href={`https://wa.me/${COMPANY_INFO.contacts.whatsapp.replace(/\D/g, '')}?text=Hello%20AAA%20Global%20Foods%2C%20I%20would%20like%20to%20enquire%20about%20your%20products.`}
-              className="btn btn--ghost text-lg px-8 py-3"
-              style={{ borderColor: 'oklch(100% 0 0 / 0.3)', color: 'var(--color-ink-inverse)' }}
-            >
-              <MessageCircle className="w-5 h-5" aria-hidden="true" /> Chat on WhatsApp
-            </WhatsAppLink>
+        </div>
+      </section>
+
+      {/* Other Businesses */}
+      <section className="section" id="other-businesses">
+        <div className="container">
+          <div className="reveal">
+            <h2 className="font-display font-semibold text-4xl lg:text-5xl text-ink mb-8 text-center">Our Other Businesses</h2>
+            <div className="grid md:grid-cols-3 gap-6 justify-center">
+              {/* HMN Card */}
+              <a
+                href="https://hmn-sg.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit HMN website"
+                className="group hover:opacity-90 transition-opacity duration-200">
+                <div className="border border-border rounded-lg shadow-sm hover:border-[var(--color-accent)] hover:shadow-[var(--shadow-2)] p-4 flex flex-col items-center">
+                  <img
+                    src="/brands/hmn-global-brands.png"
+                    alt="HMN"
+                    className="w-24 h-20 object-contain mb-2 transition-transform group-hover:scale-105"
+                    loading="lazy"/>
+                  <span className="text-center text-sm text-[var(--color-ink)]">HMN</span>
+                </div>
+              </a>
+            </div>
           </div>
         </div>
       </section>

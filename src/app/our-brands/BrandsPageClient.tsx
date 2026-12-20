@@ -9,7 +9,7 @@ import { COMPANY_INFO } from '@/data/company';
 import { cn } from '@/lib/utils';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 
-const ALL_LOGO_MARQUEE = BRANDS.map((b) => ({ name: b.name, logo: b.logo }));
+const ALL_LOGO_MARQUEE = BRANDS.map((b) => ({ name: b.name, logo: b.logo, scale: b.scale }));
 const WHATSAPP = `https://wa.me/${COMPANY_INFO.contacts.whatsapp.replace(/\D/g, '')}`;
 
 const COLLECTION_COLORS: Record<CatalogueGroupId, string> = {
@@ -157,7 +157,13 @@ export default function BrandsPageClient() {
           <div className="marquee__track" aria-hidden="true">
             {[...ALL_LOGO_MARQUEE, ...ALL_LOGO_MARQUEE].map((m, i) => (
               <div key={i} className="marquee__item" style={{ ['--brand' as any]: 'var(--color-accent)' }}>
-                <img src={m.logo} alt="" loading="lazy" />
+                <img
+                          src={m.logo}
+                          alt={m.name}
+                          className="h-6 w-auto object-contain"
+                          loading="lazy"
+                          style={{ transform: `scale(${m.scale || 1})` }}
+                        />
               </div>
             ))}
           </div>
@@ -204,6 +210,7 @@ export default function BrandsPageClient() {
                           alt={brand.name}
                           className="h-10 w-auto object-contain object-left max-w-[70%]"
                           loading="lazy"
+                          style={{ transform: `scale(${brand.scale || 1})` }}
                         />
                         <div className="mt-auto">
                           <h4 className="font-display font-semibold text-ink group-hover:text-[var(--color-accent)] transition-colors">{brand.name}</h4>
@@ -294,7 +301,13 @@ export default function BrandsPageClient() {
                         onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDetail(brand); } }}
                         aria-label={`Open ${brand.name} products`}
                       >
-                        <img className="brand-card__logo" src={brand.logo} alt={brand.name} loading="lazy" />
+                        <img
+                          className="brand-card__logo"
+                          src={brand.logo}
+                          alt={brand.name}
+                          loading="lazy"
+                          style={{ transform: `scale(${brand.scale || 1})` }}
+                        />
                         <span className="brand-card__name">{brand.name}</span>
                         <span className="brand-card__hint">View range</span>
                       </div>

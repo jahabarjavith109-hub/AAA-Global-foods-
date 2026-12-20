@@ -32,6 +32,7 @@ export interface CatalogueBrand {
   description: string;
   lines: string[];        // product slugs (products.ts)
   isFeatured: boolean;
+  scale?: number;         // Visual scale factor for equal logo sizing (default 1)
 }
 
 export const CATALOGUE_GROUPS: CatalogueGroup[] = [
@@ -269,7 +270,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── Remaining brands from original portfolio
   {
     id: 'pringles', name: 'Pringles', owner: 'Mars', house: 'mars',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/pringles/svg', group: 'snacks',
+    logo: '', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Once you pop, you can\'t stop',
     description:
@@ -279,7 +280,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: '5-gum', name: '5 Gum', owner: 'Mars', house: 'mars',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/5-gum/svg', group: 'snacks',
+    logo: '', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Bold, long-lasting flavour',
     description:
@@ -289,7 +290,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'orbit', name: 'Orbit', owner: 'Mars', house: 'mars',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/orbit/svg', group: 'snacks',
+    logo: '', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Fresh breath, always',
     description:
@@ -299,7 +300,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'extra', name: 'Extra', owner: 'Mars', house: 'mars',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/extra/svg', group: 'snacks',
+    logo: '', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Longer lasting flavour',
     description:
