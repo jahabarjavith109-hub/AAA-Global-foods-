@@ -81,7 +81,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 01 — Chocolates & Confectionery
   {
     id: 'kitkat', name: 'KitKat', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/kitkat.svg', group: 'confectionery',
+    logo: '/brands/nestle-kit-kat-logo-1.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Have a break, have a KitKat',
     description:
@@ -91,7 +91,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'snickers', name: 'Snickers', owner: 'Mars', house: 'mars',
-    logo: '/brands/snickers.svg', group: 'confectionery',
+    logo: '/brands/snickers-5.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: "You're not you when you're hungry",
     description:
@@ -101,7 +101,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'bounty', name: 'Bounty', owner: 'Mars', house: 'mars',
-    logo: '/brands/bounty.svg', group: 'confectionery',
+    logo: '/brands/bounty-2.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'A taste of paradise',
     description:
@@ -121,7 +121,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'mms', name: 'M&M\'s', owner: 'Mars', house: 'mars',
-    logo: '/brands/mms.svg', group: 'confectionery',
+    logo: '/brands/m-m-s-2.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Melts in your mouth, not in your hands',
     description:
@@ -131,7 +131,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'ferrero', name: 'Ferrero', owner: 'Ferrero', house: 'ferrero',
-    logo: '/brands/ferrero.svg', group: 'confectionery',
+    logo: '/brands/ferrero-rocher.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Goodness grows',
     description:
@@ -141,7 +141,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'lindt', name: 'Lindt', owner: 'Lindt', house: 'lindt',
-    logo: '/brands/lindt.svg', group: 'confectionery',
+    logo: '/brands/lindit.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Lindor, since 1845',
     description:
@@ -151,7 +151,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'nestle-confectionery', name: 'Nestlé', owner: 'Nestlé', house: 'nestle',
-    logo: '/brands/nestle.svg', group: 'confectionery',
+    logo: '/brands/nestle-13.svg', group: 'confectionery',
     category: 'Chocolates & Confectionery',
     tagline: 'Good food, good life',
     description:
@@ -163,7 +163,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 02 — Coffee
   {
     id: 'lavazza', name: 'Lavazza', owner: 'Lavazza', house: 'lavazza',
-    logo: '/brands/lavazza.svg', group: 'coffee',
+    logo: '/brands/lavazza-7.svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'The art of coffee',
     description:
@@ -173,7 +173,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'maxwell-house', name: 'Maxwell House', owner: 'Kraft', house: 'kraft',
-    logo: '/brands/maxwell-house.svg', group: 'coffee',
+    logo: '/brands/maxwell-house-1.svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Good to the last drop',
     description:
@@ -193,7 +193,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'oldtown', name: 'OldTown Coffee', owner: 'Fraser & Neave', house: 'oldtown',
-    logo: '/brands/oldtown.svg', group: 'coffee',
+    logo: '/brands/oldtown_logo.svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Old Town White Coffee',
     description:
@@ -203,7 +203,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'jacobs', name: 'Jacobs', owner: 'Jacobs', house: 'jacobs',
-    logo: '/brands/jacobs.svg', group: 'coffee',
+    logo: '/brands/jacobs-3.svg', group: 'coffee',
     category: 'Coffee',
     tagline: 'Jacobs coffee pleasure',
     description:
@@ -225,7 +225,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 03 — Energy Drinks
   {
     id: 'red-bull', name: 'Red Bull', owner: 'Red Bull', house: 'redbull',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/redbull/svg', group: 'energy-drinks',
+    logo: '/brands/redbullenergydrink.svg', group: 'energy-drinks',
     category: 'Energy Drinks',
     tagline: 'Red Bull gives you wings',
     description:
@@ -235,7 +235,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'monster', name: 'Monster', owner: 'Monster', house: 'monster',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/monster/svg', group: 'energy-drinks',
+    logo: '/brands/monster-energy-beverage-co.svg', group: 'energy-drinks',
     category: 'Energy Drinks',
     tagline: 'Unleash the beast',
     description:
@@ -247,7 +247,7 @@ export const BRANDS: CatalogueBrand[] = [
   // ── 04 — Food & Cooking Products
   {
     id: 'maggi', name: 'Maggi', owner: 'Nestlé', house: 'nestle',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/maggi/svg', group: 'food',
+    logo: '/brands/maggi-logo.svg', group: 'food',
     category: 'Food & Cooking Products',
     tagline: 'With a little Maggi, magic happens',
     description:
@@ -257,7 +257,7 @@ export const BRANDS: CatalogueBrand[] = [
   },
   {
     id: 'bragg', name: 'Bragg Apple Cider Vinegar', owner: 'Bragg Live Food Products', house: 'bragg',
-    logo: 'https://cdn.jsdelivr.net/npm/simple-icons@v5/bragg/svg', group: 'natural',
+    logo: '/brands/bragg.svg', group: 'natural',
     category: 'Natural Food Products',
     tagline: 'Since 1912',
     description:
