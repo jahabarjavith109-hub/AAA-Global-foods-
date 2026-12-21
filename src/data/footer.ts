@@ -8,7 +8,7 @@ export const FOOTER_LINKS: FooterColumn[] = [
     title: 'Company',
     links: [
       { label: 'About Us', href: '/about#brands' },
-      { label: 'About & Brands', href: '/about#brands' },
+      { label: 'Digital Showroom', href: '/about#showroom' },
       { label: 'The Catalogue', href: '/about#catalogue' },
     ],
   },
@@ -18,7 +18,6 @@ export const FOOTER_LINKS: FooterColumn[] = [
       { label: 'Chocolates & Confectionery', href: '/about#catalogue' },
       { label: 'Coffee & Beverages', href: '/about#catalogue' },
       { label: 'Food & Cooking', href: '/about#catalogue' },
-      { label: 'Snacks & Chewing Gum', href: '/about#catalogue' },
       { label: 'Natural Food Products', href: '/about#catalogue' },
     ],
   },

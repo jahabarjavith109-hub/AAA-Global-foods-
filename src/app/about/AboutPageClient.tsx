@@ -1,16 +1,22 @@
 'use client';
 
 import React from 'react';
+import { useState } from 'react';
 import { ArrowRight, Ship, Globe, PackageCheck, Shield, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
 import { COMPANY_INFO, CERTIFICATIONS } from '@/data/company';
 import { MARKETS, TRADE_LANES } from '@/data/markets';
-import { BRANDS } from '@/data/brands';
+import { BRANDS, CATALOGUE_GROUPS } from '@/data/brands';
 import { cn } from '@/lib/utils';
 import { WhatsAppLink } from '@/components/ui/WhatsAppLink';
 
 export default function AboutPageClient() {
   const WHATSAPP = `https://wa.me/${COMPANY_INFO.contacts.whatsapp.replace(/\D/g, '')}`;
+  const [filter, setFilter] = useState<'all' | keyof typeof CATALOGUE_GROUPS | 'energy-drinks'>('all');
+  const [selectedBrandId, setSelectedBrandId] = useState<string | null>(null);
+  const [selectedBrandName, setSelectedBrandName] = useState<string>('');
+  const [selectedBrandDesc, setSelectedBrandDesc] = useState<string>('');
+  const [selectedBrandProducts, setSelectedBrandProducts] = useState<string[]>([]);
 
   /* ── Hero ── */
   const heroHeading = 'Import & Export Worldwide.';
@@ -195,8 +201,27 @@ export default function AboutPageClient() {
             <p>Every line we deal in, grouped by category. Click a brand card to see the exact products we move.</p>
           </header>
 
-          <div className="grid gap-10 md:gap-12">
-            { /* Groups remain, but only brands that belong to each group are shown */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+            {CATALOGUE_GROUPS.filter((g) => g.id !== 'energy-drinks').map((group) => (
+              <div key={group.id} className="reveal">
+                <h3 className="font-display font-semibold text-sm lg:text-base text-[var(--color-accent)] uppercase tracking-wider mb-4">
+                  {group.name}
+                </h3>
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+                  {BRANDS.filter((b) => b.group === group.id && b.isFeatured).map((brand) => (
+                    <div key={brand.id} className="border border-[var(--color-hairline)] rounded-lg p-3 flex flex-col items-center">
+                      <img
+                        src={brand.logo}
+                        alt={brand.name}
+                        className="w-10 h-10 object-contain mb-2"
+                        style={{ objectFit: 'contain' }}
+                      />
+                      <span className="text-xs text-[var(--color-ink-soft)] mt-1">{brand.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
