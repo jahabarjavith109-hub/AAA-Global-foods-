@@ -96,7 +96,7 @@ export function MobileSheet() {
             aria-label="AAA Global Foods — Home"
           >
             <img
-              src="/logo/aaagf-logo.svg"
+              src="/logo/aaagf-logo-original.svg"
               alt=""
               width="32"
               height="40"

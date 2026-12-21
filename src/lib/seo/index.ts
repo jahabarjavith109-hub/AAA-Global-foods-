@@ -112,7 +112,7 @@ export function generateOrganizationJsonLd() {
     name: 'AAA Global Foods Pte. Ltd.',
     legalName: 'AAA Global Foods Pte. Ltd.',
     url: SITE_URL,
-    logo: `${SITE_URL}/logo/aaagf-logo.svg`,
+    logo: `${SITE_URL}/logo/aaagf-logo-original.svg`,
     sameAs: [
       'https://www.linkedin.com/company/aaa-global-foods',
       'https://wa.me/6589103786',

@@ -20,7 +20,7 @@ export function Header() {
       <div className="nav-shell">
         <nav className="nav" aria-label="Primary">
           <Link href="/" className="nav__logo" aria-label="AAA Global Foods home">
-            <img src="/logo/aaa-foods.svg" alt="AAA Global Foods" width="48" height="48" />
+            <img src="/logo/aaagf-logo-original.svg" alt="AAA Global Foods" width="48" height="48" />
             <span className="nav__brand">
               <strong>AAA Global Foods</strong>
               <small>Importer · Distributor · SG</small>

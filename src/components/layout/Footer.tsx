@@ -15,7 +15,7 @@ export function Footer() {
         <div className="footer__grid">
           <div className="footer__brand">
             <Link href="/" className="nav__logo" style={{ color: 'inherit' }}>
-              <img src="/logo/aaa-foods.svg" alt="" height="38" style={{ height: 38, width: 'auto' }} />
+              <img src="/logo/aaagf-logo-original.svg" alt="" height="38" style={{ height: 38, width: 'auto' }} />
               <span className="nav__brand">
                 <strong style={{ color: 'var(--color-ink-inverse)' }}>AAA Global Foods</strong>
                 <small>Importer · Distributor · SG</small>

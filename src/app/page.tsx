@@ -94,20 +94,8 @@ export default function HomePage() {
           <header className="section-head reveal">
             <span className="eyebrow">Global Presence</span>
             <h2 id="presence-heading">From origin ports to regional shelves.</h2>
-            <p>Documented corridors across Asia, the Middle East and Southeast Asia — moving brand-name foodstuffs from source to shelf.</p>
+            <p>Documented corridors across Asia, the Middle East, Southeast Asia and Africa — moving brand-name foodstuffs from source to shelf.</p>
           </header>
-          <div className="presence__grid">
-            {TRADE_LANES.map((lane) => (
-              <article key={lane.id} className="presence__lane reveal">
-                <h3 className="font-display font-semibold">{lane.from} <span style={{ color: 'var(--color-ink-inverse)' }}>→</span> {lane.to}</h3>
-                <p className="mt-2">{lane.products.join(' · ')}</p>
-                <p className="mt-2" style={{ opacity: 0.75 }}>
-                  {lane.frequency}
-                  {lane.volume ? ` · ${lane.volume}` : ''}
-                </p>
-              </article>
-            ))}
-          </div>
         </div>
       </section>
 

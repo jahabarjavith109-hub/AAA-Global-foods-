@@ -9,7 +9,7 @@
  * Source: original company logo (VTracer SVG -> PNG, 400x503).
  */
 
-/** 400x503 PNG of the AAA logo (public/logo/aaagf-logo-email.png). */
+/** 400x503 PNG of the AAA logo (public/logo/aaagf-logo-original.svg). */
 export const EMAIL_LOGO_BASE64 =
   'iVBORw0KGgoAAAANSUhEUgAAAZAAAAH3CAMAAACikPkcAAAAVFBMVEX9/f37+vrKSlrd3t5zdnn09PRtcXT+/v5r' +
   'b3K+Hi/u7OyipKatr7Hk5eWBhYfExce4uruNkJLOz9B5fH/X19jBKDmYm53y0tbVc3/gmqGUUFq8PEvcYNDGAAAA' +

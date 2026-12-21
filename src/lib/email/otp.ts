@@ -47,7 +47,7 @@ export function buildOtpEmail(input: OtpEmailInput): OtpEmailMessage {
 
   // Original company logo as CID inline image (Gmail strips data: URIs;
   // CID multipart/related images render reliably).
-  const logoUri = `cid:${EMAIL_LOGO_CID}`;
+  const logoUri = 'https://aaa-global-foods.vercel.app/logo/aaagf-logo-original.svg';
 
   const html = `
 <!DOCTYPE html>
@@ -65,8 +65,8 @@ export function buildOtpEmail(input: OtpEmailInput): OtpEmailMessage {
           <!-- Header with original company logo (CID inline image) -->
           <tr>
             <td style="background:#12293F;padding:24px 32px;text-align:center;">
-              <img src="${logoUri}" alt="AAA Global Foods Pte. Ltd."
-                   width="64" style="display:block;margin:0 auto 10px;border:0;height:80px;width:auto;" />
+              <img src="${logoUri}" alt="AAA Global Foods"
+                   width="64" height="80" style="display:block;margin:0 auto 10px;border:0;height:80px;width:auto;" />
               <div style="font-size:13px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#C9A227;">AAA Global Foods</div>
             </td>
           </tr>
