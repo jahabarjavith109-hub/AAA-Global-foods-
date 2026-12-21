@@ -86,7 +86,7 @@ export function buildOtpEmail({
         </p>
 
         <p>Deals in Brand Name Foodstuffs<br/>
-          <a href="https://aaagf.sg" style="color:#12293F;">https://aaagf.sg</a>
+          <a href="https://aaa-global-foods.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:#12293F;">https://aaagf.sg</a>
         </p>
 
         <p style="font-size:12px;color:#888;margin-top:24px;">

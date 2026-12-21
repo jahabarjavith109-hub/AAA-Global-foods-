@@ -281,7 +281,7 @@ export default function AboutPageClient() {
         <div className="container">
           <div className="reveal">
             <h2 className="font-display font-semibold text-4xl lg:text-5xl text-ink mb-8 text-center">Our Other Businesses</h2>
-            <div className="grid md:grid-cols-3 gap-6 justify-center">
+            <div className="flex flex-wrap justify-center gap-6">
               {/* HMN Card */}
               <a
                 href="https://hmn-sg.vercel.app/"
@@ -292,10 +292,13 @@ export default function AboutPageClient() {
                 <div className="border border-border rounded-lg shadow-sm hover:border-[var(--color-accent)] hover:shadow-[var(--shadow-2)] p-4 flex flex-col items-center">
                   <img
                     src="/brands/hmn-global-brands.png"
-                    alt="HMN"
+                    alt="HMN Global Brands Pte. Ltd"
                     className="w-24 h-20 object-contain mb-2 transition-transform group-hover:scale-105"
+                    style={{ filter: 'brightness(0) saturate(100%)' }}
                     loading="lazy"/>
-                  <span className="text-center text-sm text-[var(--color-ink)]">HMN</span>
+                  <span className="text-center text-sm font-semibold text-[var(--color-ink)] hover:text-[var(--color-accent)] underline decoration-transparent hover:decoration-[var(--color-accent)] transition-colors">
+                    HMN Global Brands Pte. Ltd
+                  </span>
                 </div>
               </a>
             </div>

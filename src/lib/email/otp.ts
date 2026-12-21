@@ -121,7 +121,7 @@ export function buildOtpEmail(input: OtpEmailInput): OtpEmailMessage {
                     <div style="font-weight:700;color:#12293F;">AAA Global Foods Pte. Ltd.</div>
                     <div>Singapore</div>
                     <div style="margin-top:8px;">Deals in Brand Name Foodstuffs</div>
-                    <a href="https://aaagf.sg" style="color:#BE1E30;text-decoration:none;">https://aaagf.sg</a>
+                    <a href="https://aaa-global-foods.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:#BE1E30;text-decoration:none;">https://aaagf.sg</a>
                   </td>
                 </tr>
               </table>
