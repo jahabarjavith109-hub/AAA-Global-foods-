@@ -11,7 +11,6 @@ const KIND_ICON: Record<SearchKind, LucideIcon> = {
   section: Layers,
   brand: Store,
   product: Package,
-  service: Truck,
 };
 
 /**
@@ -264,7 +263,7 @@ export function SearchDialog() {
                 No results for <span className="font-semibold">“{trimmed}”</span>
               </p>
               <p className="mt-1 text-xs text-graphite-light">
-                Try a brand (KitKat, Bragg), a category (coffee), or a service.
+                Try a brand (KitKat, Bragg), a category (coffee).
               </p>
             </div>
           )}

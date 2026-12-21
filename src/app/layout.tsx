@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    'Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg. Chocolates, coffee, culinary, snacks, gum and natural food products. Import, export and wholesale distribution across Asia, the Middle East and Southeast Asia.',
+    'Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, Lindt, Ferrero and Bragg. Chocolates, coffee, culinary, snacks and natural food products. Import, export and wholesale distribution across Asia, the Middle East and Southeast Asia.',
 
   keywords: [
     'food importer',
@@ -54,7 +54,8 @@ export const metadata: Metadata = {
     'Nestlé distributor',
     'Mars distributor',
     'Mondelez distributor',
-    'PepsiCo distributor',
+    'Lindt distributor',
+    'Ferrero distributor',
     'Bragg distributor',
   ],
 

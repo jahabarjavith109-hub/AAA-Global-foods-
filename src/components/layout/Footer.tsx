@@ -23,7 +23,7 @@ export function Footer() {
             </Link>
             <p>
               Singapore-based importer, exporter and distributor of brand-name
-              foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg — chocolate,
+              foodstuffs. Nestlé, Mars, Mondelez, Lindt, Ferrero and Bragg — chocolate,
               coffee, culinary, snacks and natural food products. Import ·
               Export · Distribution.
             </p>

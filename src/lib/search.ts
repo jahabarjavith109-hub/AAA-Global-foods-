@@ -2,17 +2,16 @@
  * Site search — powers the header command palette (⌘K).
  *
  * A single flat index is built once from the same typed data files the pages
- * render from (navigation, brands, products, services), then scored with
+ * render from (navigation, brands, products), then scored with
  * plain substring/word matching. No network, no keyword hard-coding: every
- * page, section, brand, product line and service on the site is searchable.
+ * page, section, brand and product line on the site is searchable.
  */
 
 import { NAV_LINKS } from '@/data/navigation';
 import { BRANDS, CATALOGUE_GROUPS } from '@/data/brands';
 import { PRODUCTS } from '@/data/products';
-import { SERVICES } from '@/data/markets';
 
-export type SearchKind = 'page' | 'section' | 'brand' | 'product' | 'service';
+export type SearchKind = 'page' | 'section' | 'brand' | 'product';
 
 export interface SearchEntry {
   id: string;
@@ -28,7 +27,6 @@ export const KIND_LABEL: Record<SearchKind, string> = {
   section: 'Section',
   brand: 'Brand',
   product: 'Product',
-  service: 'Service',
 };
 
 /* ── Index build ─────────────────────────────────────────────────────── */
@@ -59,34 +57,31 @@ function buildIndex(): SearchEntry[] {
     }
   }
 
-  // Catalogue groups (they also have anchors on /our-brands).
-  // NOTE: ids must not collide with the nav-child section entries above
-  // (both point at /our-brands#<group>), or React duplicate keys will
-  // retain stale rows in the palette.
+  // Catalogue groups — now on /about
   for (const group of CATALOGUE_GROUPS) {
     entries.push({
       id: `group:${group.id}`,
       kind: 'section',
       title: group.name,
-      subtitle: 'Our Brands · Category',
-      href: `/our-brands#${group.id}`,
+      subtitle: 'About & Brands · Category',
+      href: `/about#catalogue`,
       keywords: group.tags,
     });
   }
 
-  // Brands → land on their category block on /our-brands
+  // Brands → land on their category block on /about
   for (const brand of BRANDS) {
     entries.push({
       id: `brand:${brand.id}`,
       kind: 'brand',
       title: brand.name,
       subtitle: `${brand.owner} · ${brand.category}`,
-      href: `/our-brands#${brand.group}`,
+      href: `/about#${brand.group}`,
       keywords: [brand.tagline, brand.description, brand.house, brand.category],
     });
   }
 
-  // Product lines → their family block on /our-brands
+  // Product lines → their family block on /about
   for (const product of PRODUCTS) {
     if (!product.isActive) continue;
     entries.push({
@@ -94,25 +89,13 @@ function buildIndex(): SearchEntry[] {
       kind: 'product',
       title: product.name,
       subtitle: product.category,
-      href: `/our-brands#${product.familyId}`,
+      href: `/about#${product.familyId}`,
       keywords: [
         product.shortDescription,
         product.description,
         product.brandId,
         product.packSizes.join(' '),
       ],
-    });
-  }
-
-  // Services → anchor on /our-services
-  for (const service of SERVICES) {
-    entries.push({
-      id: `service:${service.id}`,
-      kind: 'service',
-      title: service.name,
-      subtitle: service.shortDescription,
-      href: `/our-services#${service.id}`,
-      keywords: [service.description, service.features.join(' ')],
     });
   }
 
@@ -179,7 +162,6 @@ export function searchSite(query: string, limit = 12): SearchEntry[] {
   const kindRank: Record<SearchKind, number> = {
     page: 5,
     brand: 4,
-    service: 3,
     product: 2,
     section: 1,
   };

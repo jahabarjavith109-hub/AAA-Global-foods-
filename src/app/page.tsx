@@ -141,13 +141,9 @@ export default function HomePage() {
             ))}
           </div>
           <div className="mt-10 flex flex-wrap gap-3 reveal">
-            <Link href="/our-brands" className="btn btn--primary">
+            <Link href="/about#brands" className="btn btn--primary">
               <Globe className="w-4 h-4" aria-hidden="true" />
               See the portfolio
-            </Link>
-            <Link href="/our-services" className="btn btn--ghost">
-              Our services
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

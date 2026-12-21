@@ -10,13 +10,13 @@ export const NEWS_ITEMS: NewsItem[] = [
     title: 'AAA Global Foods at Gulfood 2025 — Dubai World Trade Centre',
     slug: 'gulfood-2025',
     excerpt:
-      'Founder & CEO H.M.Noor represented AAA Global Foods at Gulfood 2025, the world\'s largest annual food and beverage trade exhibition. Distributed portfolio: Nestlé, Mars, Mondelez, PepsiCo, Bragg.',
+      'Founder & CEO H.M.Noor represented AAA Global Foods at Gulfood 2025, the world\'s largest annual food and beverage trade exhibition. Distributed portfolio: Nestlé, Mars, Mondelez, Bragg.',
     content: `
       <p>AAA Global Foods Pte. Ltd. participated in <strong>Gulfood 2025</strong> at the Dubai World Trade Centre, represented by Founder &amp; CEO H.M.Noor.</p>
 
       <h3>Highlights</h3>
       <ul>
-        <li>Distributed brand portfolio: <strong>Nestlé, Mars, Mondelez, PepsiCo, Bragg</strong></li>
+        <li>Distributed brand portfolio: <strong>Nestlé, Mars, Mondelez, Bragg</strong></li>
         <li>Met with prospective distributors from <strong>GCC, MENA, Central Asia, and Europe</strong></li>
         <li>Exploring new distribution and agency partnerships for Southeast Asia and the Middle East</li>
       </ul>
@@ -73,7 +73,7 @@ export const NEWS_ITEMS: NewsItem[] = [
         <li><strong>Quality area</strong> — incoming, in-process and outgoing inspection</li>
       </ul>
 
-      <p>The expanded facility supports distribution of <strong>distributed brands</strong> (Nestlé, Mars, Mondelez, PepsiCo, Bragg) across Singapore and export markets.</p>
+      <p>The expanded facility supports distribution of <strong>distributed brands</strong> (Nestlé, Mars, Mondelez, Bragg) across Singapore and export markets.</p>
     `,
     publishDate: '2024-03-22',
     category: 'announcement',
@@ -94,25 +94,3 @@ export const NEWS_ITEMS: NewsItem[] = [
     isPublished: false,
   },
 ];
-
-export function getNewsById(id: string): NewsItem | undefined {
-  return NEWS_ITEMS.find((n) => n.id === id);
-}
-
-export function getNewsBySlug(slug: string): NewsItem | undefined {
-  return NEWS_ITEMS.find((n) => n.slug === slug);
-}
-
-export function getPublishedNews(): NewsItem[] {
-  return NEWS_ITEMS.filter((n) => n.isPublished).sort(
-    (a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime()
-  );
-}
-
-export function getNewsByCategory(category: NewsItem['category']): NewsItem[] {
-  return getPublishedNews().filter((n) => n.category === category);
-}
-
-export function getLatestNews(limit = 3): NewsItem[] {
-  return getPublishedNews().slice(0, limit);
-}

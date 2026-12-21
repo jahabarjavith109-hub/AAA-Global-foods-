@@ -4,9 +4,7 @@ const BASE_URL = 'https://aaagf.sg';
 
 const staticRoutes = [
   '',
-  '/about-us',
-  '/our-brands',
-  '/our-services',
+  '/about',
   '/contact-us',
   '/privacy',
   '/terms',

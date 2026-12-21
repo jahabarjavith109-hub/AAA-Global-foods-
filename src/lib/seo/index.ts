@@ -22,7 +22,7 @@ const DEFAULT_IMAGE = '/og-image.png';
 export function generateMetadata(props: SEOProps = {}): Metadata {
   const {
     title,
-    description = 'AAA Global Foods — Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, PepsiCo and Bragg. Import · Export · Distribution.',
+    description = 'AAA Global Foods — Singapore-based importer, exporter and distributor of brand-name foodstuffs. Nestlé, Mars, Mondelez, Lindt, Ferrero and Bragg. Import · Export · Distribution.',
     path = '/',
     images = [DEFAULT_IMAGE],
     type = 'website',

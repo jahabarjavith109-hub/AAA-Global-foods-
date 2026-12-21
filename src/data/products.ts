@@ -2,7 +2,7 @@ import type { Product } from '@/types/content';
 
 /**
  * Product catalogue — the finalised brand-name foodstuffs we deal in.
- * 21 lines across 5 categories. No own-brand products.
+ * 15 lines across 4 categories. No own-brand products.
  * Specs marked "Available on request" where not publicly documented.
  */
 
@@ -19,6 +19,9 @@ const shared = {
   isActive: true,
   isFeatured: false,
 };
+
+// Valid brandIds after brand pruning: kitkat, snickers, bounty, toblerone, mms, ferrero, lindt, nescafe, maggi, bragg
+const validBrandIds = new Set(['kitkat', 'snickers', 'bounty', 'toblerone', 'mms', 'ferrero', 'lindt', 'nescafe', 'maggi', 'bragg']);
 
 export const PRODUCTS: Product[] = [
   // ── 1. Chocolates & Confectionery ─────────────────────────────
@@ -41,23 +44,6 @@ export const PRODUCTS: Product[] = [
     sortOrder: 1,
     metaTitle: 'KitKat Chocolate Wafer Bars — Singapore Distributor',
     metaDescription: 'Authorised distributor of KitKat chocolate wafer bars. Import, export and wholesale supply across Singapore and regional markets.',
-  },
-  {
-    ...shared,
-    id: 'blue-riband',
-    name: 'Blue Riband — Wafer Biscuits',
-    slug: 'blue-riband',
-    brandId: 'blue-riband',
-    familyId: 'confectionery',
-    category: 'Chocolates & Confectionery',
-    description:
-      'Blue Riband — chocolate-flavoured wafer biscuits. Four layers of crisp wafer and creamy filling covered in chocolate flavour coating. Distributed in multipack and sharing formats.',
-    shortDescription: 'Chocolate-flavoured wafer biscuits.',
-    packSizes: ['6 × 18g multipacks', '12 × 18g multipacks'],
-    images: ['/products/blue-riband.jpg'],
-    primaryImage: '/products/blue-riband.jpg',
-    isFeatured: false,
-    sortOrder: 5,
   },
   {
     ...shared,
@@ -211,55 +197,6 @@ export const PRODUCTS: Product[] = [
     primaryImage: '/products/nescafe-rtd.jpg',
     sortOrder: 15,
   },
-  {
-    ...shared,
-    id: 'milo-powder',
-    name: 'Milo — Malt Beverage',
-    slug: 'milo-powder',
-    brandId: 'milo',
-    familyId: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    description:
-      'Milo — chocolate malt beverage fortified with vitamins and minerals. A household staple across Southeast Asia and Oceania.',
-    shortDescription: 'Chocolate malt beverage powder.',
-    packSizes: ['14g sachets · 200g · 400g · 1kg tins'],
-    images: ['/products/milo-powder.jpg'],
-    primaryImage: '/products/milo-powder.jpg',
-    isFeatured: true,
-    sortOrder: 16,
-  },
-  {
-    ...shared,
-    id: 'milo-rtd',
-    name: 'Milo — Ready-to-Drink',
-    slug: 'milo-rtd',
-    brandId: 'milo',
-    familyId: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    description:
-      'Milo Ready-to-Drink — the same great Milo taste in convenient single-serve cans and cartons, chilled and ambient formats.',
-    shortDescription: 'Ready-to-drink Milo in cans and cartons.',
-    packSizes: ['180ml cans · 300ml bottles · 1L cartons'],
-    images: ['/products/milo-rtd.jpg'],
-    primaryImage: '/products/milo-rtd.jpg',
-    sortOrder: 17,
-  },
-  {
-    ...shared,
-    id: 'coffee-mate-original',
-    name: 'Coffee-Mate — Coffee Creamer',
-    slug: 'coffee-mate-original',
-    brandId: 'coffee-mate',
-    familyId: 'coffee',
-    category: 'Coffee, Beverages & Drink Mixes',
-    description:
-      'Coffee-Mate — non-dairy coffee creamer for coffee and tea. Powder and liquid formats for retail, cafés, hotels and offices.',
-    shortDescription: 'Non-dairy creamer for coffee and tea.',
-    packSizes: ['200g · 400g · 1.25kg powder · liquid 1L'],
-    images: ['/products/coffee-mate-original.jpg'],
-    primaryImage: '/products/coffee-mate-original.jpg',
-    sortOrder: 18,
-  },
 
   // ── 3. Food & Cooking Products ─────────────────────────────────
   {
@@ -279,96 +216,8 @@ export const PRODUCTS: Product[] = [
     isFeatured: true,
     sortOrder: 20,
   },
-  {
-    ...shared,
-    id: 'quaker-oats-500g',
-    name: 'Quaker — Oats 500g Tins',
-    slug: 'quaker-oats-500g',
-    brandId: 'quaker',
-    familyId: 'food',
-    category: 'Food & Cooking Products',
-    description:
-      'Quaker Oats — whole grain oats for porridge, baking and cooking. Distributed in 500g tins for retail and household consumption.',
-    shortDescription: 'Whole grain oats, 500g tins.',
-    packSizes: ['500g tins'],
-    images: ['/products/quaker-oats-500g.jpg'],
-    primaryImage: '/products/quaker-oats-500g.jpg',
-    sortOrder: 21,
-  },
 
-  // ── 4. Snacks & Chewing Gum ────────────────────────────────────
-  {
-    ...shared,
-    id: 'pringles-original',
-    name: 'Pringles — Potato Chips',
-    slug: 'pringles-original',
-    brandId: 'pringles',
-    familyId: 'snacks',
-    category: 'Snacks & Chewing Gum',
-    description:
-      'Pringles — stackable potato crisps in the iconic tubular can. Consistent flavour in every chip, across the flavour range.',
-    shortDescription: 'Stackable potato chips in tubs.',
-    packSizes: ['40g · 107g · 165g cans'],
-    images: ['/products/pringles-original.jpg'],
-    primaryImage: '/products/pringles-original.jpg',
-    isFeatured: true,
-    sortOrder: 30,
-  },
-  {
-    ...shared,
-    id: '5-gum-peppermint',
-    name: '5 Gum — Chewing Gum',
-    slug: '5-gum-peppermint',
-    brandId: '5-gum',
-    familyId: 'snacks',
-    category: 'Snacks & Chewing Gum',
-    description:
-      '5 Gum — sugar-free chewing gum with intense, long-lasting flavour. Peppermint and other variants in slim 33-count sleeves.',
-    shortDescription: 'Sugar-free gum with intense flavour.',
-    packSizes: ['33-count sleeves'],
-    certifications: ['Sugar-free'],
-    images: ['/products/5-gum-peppermint.jpg'],
-    primaryImage: '/products/5-gum-peppermint.jpg',
-    sortOrder: 31,
-  },
-  {
-    ...shared,
-    id: 'orbit-spearmint',
-    name: 'Orbit — Chewing Gum',
-    slug: 'orbit-spearmint',
-    brandId: 'orbit',
-    familyId: 'snacks',
-    category: 'Snacks & Chewing Gum',
-    description:
-      'Orbit — sugar-free gum promoting fresh breath. Spearmint and multi-flavour range in bottles and sleeves.',
-    shortDescription: 'Sugar-free gum, fresh breath range.',
-    packSizes: ['14-count sleeves · 46-count bottles'],
-    certifications: ['Sugar-free', 'ADA-accepted (where applicable)'],
-    images: ['/products/orbit-spearmint.jpg'],
-    primaryImage: '/products/orbit-spearmint.jpg',
-    isFeatured: true,
-    sortOrder: 32,
-  },
-  {
-    ...shared,
-    id: 'extra-peppermint',
-    name: 'Extra — Chewing Gum',
-    slug: 'extra-peppermint',
-    brandId: 'extra',
-    familyId: 'snacks',
-    category: 'Snacks & Chewing Gum',
-    description:
-      'Extra Chewing Gum — long-lasting flavour, sugar-free. Widely recommended for oral care. Peppermint and other variants.',
-    shortDescription: 'Long-lasting sugar-free gum.',
-    packSizes: ['14-count sleeves · 46-count bottles'],
-    certifications: ['Sugar-free'],
-    images: ['/products/extra-peppermint.jpg'],
-    primaryImage: '/products/extra-peppermint.jpg',
-    isFeatured: true,
-    sortOrder: 33,
-  },
-
-  // ── 5. Natural Food Products ────────────────────────────────────
+  // ── 4. Natural Food Products ────────────────────────────────────
   {
     ...shared,
     id: 'bragg-acv',

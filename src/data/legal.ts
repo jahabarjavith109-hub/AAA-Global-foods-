@@ -122,7 +122,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocumentData> = {
       {
         heading: '2. Trade marks and third-party brands',
         paragraphs: [
-          'Brand names and logos shown on the Website — including Nestlé, KitKat, Nescafé, Milo, Maggi, Coffee-mate, Mars, Snickers, Bounty, Pringles, Orbit, Extra, Five, Mondelez, Toblerone, PepsiCo, Quaker, Lay’s, Doritos, Gatorade, Tropicana, Pepsi, 7UP, Mountain Dew and Bragg — are the property of their respective owners. They are shown to describe the products we deal in. Their display does not imply endorsement, sponsorship or an unqualified agency relationship unless we state so in writing.',
+          'Brand names and logos shown on the Website — including Nestlé, KitKat, Nescafé, Milo, Maggi, Mars, Snickers, Bounty, Mondelez, Toblerone, Lindt, Ferrero and Bragg — are the property of their respective owners. They are shown to describe the products we deal in. Their display does not imply endorsement, sponsorship or an unqualified agency relationship unless we state so in writing.',
           'The AAA Global Foods name, logo and Website content are owned by or licensed to us and may not be copied, modified or used commercially without our prior written permission.',
         ],
       },

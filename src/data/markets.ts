@@ -54,7 +54,7 @@ export const MARKETS: Market[] = [
     countries: ['UAE', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman', 'Bahrain'],
     description:
       'Growing distribution network across the GCC through Jebel Ali and regional partners. Halal-certified lines preferred for market access.',
-    keyProducts: ['Nestlé', 'Mars', 'Mondelez', 'PepsiCo', 'Bragg'],
+    keyProducts: ['Nestlé', 'Mars', 'Mondelez', 'Bragg'],
     isActive: true,
   },
   {
@@ -102,7 +102,7 @@ export const TRADE_LANES: TradeLane[] = [
     id: 'singapore-gcc-distribution',
     from: 'Singapore',
     to: 'UAE (Jebel Ali) → GCC redistribution',
-    products: ['Nestlé', 'Mars', 'Mondelez', 'PepsiCo', 'Bragg'],
+    products: ['Nestlé', 'Mars', 'Mondelez', 'Bragg'],
     frequency: 'Monthly consolidated',
     description:
       'Jebel Ali as gateway for GCC redistribution. Full brand portfolio. Halal-certified lines preferred for market access.',
@@ -120,7 +120,7 @@ export const SERVICES: Service[] = [
       'Full-cycle import/export — sourcing, docs, customs, freight, compliance.',
     icon: 'ship',
     features: [
-      'Multi-origin sourcing (Nestlé, Mars, Mondelez, PepsiCo, Bragg)',
+      'Multi-origin sourcing (Nestlé, Mars, Mondelez, Bragg)',
       'Customs brokerage (Singapore, Brazil, Africa, Jordan, GCC)',
       'Freight management (ocean, air, land — FCL/LCL)',
       'Regulatory compliance (SFA, FSSAI, FDA, Halal, GCC standards)',
