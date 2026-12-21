@@ -115,7 +115,7 @@ export default function HomePage() {
               },
               {
                 n: '02', t: 'Reliable supply',
-                d: 'Verified lanes from Brazil to Singapore, Singapore to Africa, Jordan and the GCC.',
+                d: 'Verified lanes from North / South America, Europe, Asia, Middle East and Africa',
               },
               {
                 n: '03', t: 'Compliant & certified',
