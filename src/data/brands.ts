@@ -76,6 +76,14 @@ export const CATALOGUE_GROUPS: CatalogueGroup[] = [
       'Wellness and organic food products from recognized brands.',
     tags: ['wellness', 'organic', 'vinegar'],
   },
+  {
+    id: 'snacks',
+    index: '06',
+    name: 'Snacks & Chewing Gum',
+    description:
+      'Snack and chewing gum brands distributed across retail channels.',
+    tags: ['snacks', 'chewing gum', 'retail'],
+  },
 ];
 
 export const BRANDS: CatalogueBrand[] = [
@@ -222,6 +230,26 @@ export const BRANDS: CatalogueBrand[] = [
     lines: ['nescafe-classic', 'nescafe-original', 'nescafe-3in1'],
     isFeatured: true,
   },
+  {
+    id: 'milo', name: 'Milo', owner: 'PepsiCo', house: 'pepsico',
+    logo: '/brands/milo-1.svg', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'Chocolate malt beverage',
+    description:
+      'Milo — chocolate malt beverage fortified with vitamins and minerals. A household staple across Southeast Asia and Oceania.',
+    lines: ['milo-powder', 'milo-rtd'],
+    isFeatured: true,
+  },
+  {
+    id: 'carnation-coffeemate', name: 'Carnation Coffeemate', owner: 'PepsiCo', house: 'pepsico',
+    logo: '/brands/Coffee-mate-Logo.png', group: 'coffee',
+    category: 'Coffee',
+    tagline: 'Coffee creamer',
+    description:
+      'Carnation Coffeemate — non-dairy coffee creamer for coffee and tea. Powder and liquid formats.',
+    lines: ['coffee-mate-original'],
+    isFeatured: false,
+  },
 
   // ── 03 — Energy Drinks
   {
@@ -257,6 +285,16 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: true,
   },
   {
+    id: 'quaker', name: 'Quaker Oats', owner: 'PepsiCo', house: 'pepsico',
+    logo: '/brands/quaker-2.svg', group: 'food',
+    category: 'Food & Cooking Products',
+    tagline: 'Oats for breakfast',
+    description:
+      'Quaker Oats — whole grain oats for porridge, baking and cooking. Distributed in 500g tins.',
+    lines: ['quaker-oats-500g'],
+    isFeatured: true,
+  },
+  {
     id: 'bragg', name: 'Bragg Apple Cider Vinegar', owner: 'Bragg Live Food Products', house: 'bragg',
     logo: '/brands/bragg.svg', group: 'natural',
     category: 'Natural Food Products',
@@ -269,8 +307,8 @@ export const BRANDS: CatalogueBrand[] = [
 
   // ── Remaining brands from original portfolio
   {
-    id: 'pringles', name: 'Pringles', owner: 'Mars', house: 'mars',
-    logo: '', group: 'snacks',
+    id: 'pringles', name: 'Pringles', owner: 'PepsiCo', house: 'mars',
+    logo: '/brands/pringles-original-flavour.svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Once you pop, you can\'t stop',
     description:
@@ -279,8 +317,8 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: true,
   },
   {
-    id: '5-gum', name: '5 Gum', owner: 'Mars', house: 'mars',
-    logo: '', group: 'snacks',
+    id: '5-gum', name: '5 Gum', owner: 'PepsiCo', house: 'mars',
+    logo: '/brands/5Gum.svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Bold, long-lasting flavour',
     description:
@@ -289,8 +327,8 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: false,
   },
   {
-    id: 'orbit', name: 'Orbit', owner: 'Mars', house: 'mars',
-    logo: '', group: 'snacks',
+    id: 'orbit', name: 'Orbit', owner: 'PepsiCo', house: 'mars',
+    logo: '/brands/orbit.svg', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Fresh breath, always',
     description:
@@ -299,13 +337,23 @@ export const BRANDS: CatalogueBrand[] = [
     isFeatured: true,
   },
   {
-    id: 'extra', name: 'Extra', owner: 'Mars', house: 'mars',
-    logo: '', group: 'snacks',
+    id: 'extra', name: 'Extra', owner: 'PepsiCo', house: 'mars',
+    logo: '/brands/330px-Extra_gum_brand_logo.png', group: 'snacks',
     category: 'Snacks & Chewing Gum',
     tagline: 'Longer lasting flavour',
     description:
       'Sugar-free gum with long-lasting flavour — dental-professional recommended.',
     lines: ['extra-peppermint'],
+    isFeatured: true,
+  },
+  {
+    id: 'lays', name: 'Lays', owner: 'PepsiCo', house: 'pepsico',
+    logo: '/brands/lays-logo-1.svg', group: 'snacks',
+    category: 'Snacks & Chewing Gum',
+    tagline: 'The crisp that refreshes',
+    description:
+      "Lay's — potato chips in the iconic red and blue bag. The crisp that refreshes.",
+    lines: ['lays-original'],
     isFeatured: true,
   },
 ];

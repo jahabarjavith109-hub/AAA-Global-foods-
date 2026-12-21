@@ -25,7 +25,7 @@ export const NAV_LINKS: NavLink[] = [
       { label: 'Chocolates & Confectionery', href: '/our-brands#confectionery' },
       { label: 'Coffee & Beverages', href: '/our-brands#coffee' },
       { label: 'Food & Cooking', href: '/our-brands#food' },
-      { label: 'Snacks & Gum', href: '/our-brands#snacks' },
+      { label: 'Snacks & Chewing Gum', href: '/our-brands#snacks' },
       { label: 'Natural Foods', href: '/our-brands#natural' },
     ],
   },
