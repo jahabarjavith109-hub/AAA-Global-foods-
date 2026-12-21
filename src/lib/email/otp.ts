@@ -8,7 +8,6 @@
  * so it renders in Gmail, Outlook and Apple Mail without depending on the
  * public site being reachable. Gmail strips data: URIs, so CID is required.
  */
-import { EMAIL_LOGO_CID, emailLogoBuffer } from './assets';
 
 export interface OtpEmailInput {
   /** Recipient email address. */
@@ -25,7 +24,8 @@ export interface OtpEmailMessage {
   subject: string;
   html: string;
   text: string;
-  attachments: { content: Buffer; filename: string; cid: string; contentType: string }[];
+  /** Optional inline attachments (no longer used — logo is a public URL). */
+  attachments?: { content: Buffer; filename: string; cid: string; contentType: string }[];
 }
 
 function escapeHtml(value: string): string {
@@ -45,9 +45,8 @@ function escapeHtml(value: string): string {
 export function buildOtpEmail(input: OtpEmailInput): OtpEmailMessage {
   const { otp } = input;
 
-  // Original company logo as CID inline image (Gmail strips data: URIs;
-  // CID multipart/related images render reliably).
-  const logoUri = 'https://aaa-global-foods.vercel.app/logo/aaagf-logo-original.svg';
+  // Original company logo hosted at a public URL (renders in all mail clients).
+  const logoUri = 'https://aaa-global-foods.vercel.app/logo/aaagf-logo-original.png';
 
   const html = `
 <!DOCTYPE html>
@@ -171,15 +170,5 @@ export function buildOtpEmail(input: OtpEmailInput): OtpEmailMessage {
     subject: `Your AAA verification code: ${otp}`,
     html,
     text,
-    // Original company logo attached inline via CID (multipart/related) —
-    // Gmail renders CID images reliably, data: URIs are stripped.
-    attachments: [
-      {
-        content: emailLogoBuffer(),
-        filename: 'aaagf-logo.png',
-        cid: EMAIL_LOGO_CID,
-        contentType: 'image/png',
-      },
-    ],
   };
 }

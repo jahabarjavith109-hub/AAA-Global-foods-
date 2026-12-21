@@ -68,7 +68,7 @@ export default function AboutPageClient() {
             <aside className="reveal reveal-delay-1 space-y-4">
               {[
 
-                { icon: Ship, t: 'Import & Export', d: 'Brazil → Singapore, Singapore → Bangladesh, Jordan, GCC' },
+                { icon: Ship, t: 'Import & Export', d: 'Brazil → Singapore, Singapore → Africa, Jordan, GCC' },
 
                 { icon: Globe, t: 'Regional Distribution', d: 'Singapore hub serving SEA and the Middle East' },
 

@@ -67,7 +67,7 @@ export default function AboutPageClient() {
               <p className="text-ink-soft leading-relaxed">
                 Today we operate as <strong>AAA Global Foods Pte. Ltd.</strong> from our Singapore headquarters
                 at Ubi Techpark — importing, exporting and distributing the world’s most recognised food brands
-                across Singapore, Southeast Asia, the Middle East and Bangladesh.
+                across Singapore, Southeast Asia, the Middle East and Africa.
               </p>
               <p className="text-ink-soft leading-relaxed">
                 We are a <strong>dealer in brand-name foodstuffs</strong> — Nestlé, Mars, Mondelez, PepsiCo and
@@ -78,7 +78,7 @@ export default function AboutPageClient() {
 
             <aside className="reveal reveal-delay-1 space-y-4">
               {[
-                { icon: Ship, t: 'Import & Export', d: 'Brazil → Singapore, Singapore → Bangladesh, Jordan, GCC' },
+                { icon: Ship, t: 'Import & Export', d: 'Brazil → Singapore, Singapore → Africa, Jordan, GCC' },
                 { icon: Globe, t: 'Regional Distribution', d: 'Singapore hub serving SEA and the Middle East' },
                 { icon: PackageCheck, t: 'Authorised Dealership', d: 'Nestlé, Mars, Mondelez, PepsiCo, Bragg' },
                 { icon: Shield, t: 'Compliant & ACRA-Registered', d: 'UEN 200309786E, Live Company' },

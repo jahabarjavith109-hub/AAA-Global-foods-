@@ -33,7 +33,7 @@ export default function ServicesPageClient() {
             </h1>
             <p className="text-lg lg:text-xl text-ink-soft leading-relaxed">
               Import &amp; export management · B2B distribution across every channel ·
-              Integrated supply chain. Singapore HQ, verified lanes to GCC, Southeast Asia and Bangladesh.
+              Integrated supply chain. Singapore HQ, verified lanes to GCC, Southeast Asia and Africa.
             </p>
           </div>
         </div>

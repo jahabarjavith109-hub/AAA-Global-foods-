@@ -44,10 +44,6 @@ async function sendOtpEmail(to: string, name: string, otp: string): Promise<void
     subject: message.subject,
     html: message.html,
     text: message.text,
-    // Google SMTP doesn't support CID attachments (embedded logo via content_id).
-    // The OTP email will deliver without the inline AAA logo (logo can be added later
-    // as a regular attachment or hosted image URL if desired).
-    attachments: message.attachments,
   });
 }
 

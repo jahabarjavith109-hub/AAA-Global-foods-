@@ -28,7 +28,7 @@ The Digital Showroom on `/our-brands` shows original brand logos; click a brand 
 ## Verified Trade Lanes
 
 - **Brazil → Singapore** — instant coffee (Nescafé Matinal & Tradição). 20+ shipments 2022–2025, ~$1.77M.
-- **Singapore → Bangladesh** — food preparations (HS 210690) & confectionery (HS 170490), ~$142K (2022).
+- **Singapore → Africa** — food products, confectionery & coffee and beverages (periodic).
 - **Singapore → Jordan, Aqaba** — branded food products.
 - **Singapore → GCC** via Jebel Ali — consolidated redistribution.
 

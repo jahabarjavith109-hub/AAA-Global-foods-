@@ -11,7 +11,6 @@
  * - createSMTPTransporter() — creates the nodemailer transporter
  */
 import { createSMTPTransporter, MAIL_FROM, REPLY_TO } from '@/lib/email/smtpTransport';
-import { EMAIL_LOGO_CID, emailLogoBuffer } from '@/lib/email/assets';
 
 /** Returns true if Google SMTP is configured (both env vars present). */
 export function isEmailConfigured(): boolean {
@@ -26,7 +25,7 @@ const transporter = createSMTPTransporter();
 /** Base from‑address used for all outgoing mail (display name: info@aaagf.sg). */
 const FROM_EMAIL = MAIL_FROM;
 
-/** Build the OTP email {subject, html, text, attachments}. */
+/** Build the OTP email {subject, html, text}. */
 export function buildOtpEmail({
   to,
   otp,
@@ -40,9 +39,8 @@ export function buildOtpEmail({
 }) {
   const minutesLabel = `${minutes} minutes`;
 
-  // Original company logo embedded as a CID inline image (multipart/related).
-  // Gmail renders CID attachments reliably; data: URIs are stripped by Gmail.
-  const logoUri = 'https://aaa-global-foods.vercel.app/logo/aaagf-logo-original.svg';
+  // Original company logo hosted at a public URL (renders in all mail clients).
+  const logoUri = 'https://aaa-global-foods.vercel.app/logo/aaagf-logo-original.png';
 
   const html = `
     <div style="max-width:600px;margin:0 auto;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;">
@@ -127,14 +125,6 @@ https://aaagf.sg
     subject: `Your AAA verification code: ${otp}`,
     html,
     text,
-    attachments: [
-      {
-        content: emailLogoBuffer(),
-        filename: 'aaagf-logo.png',
-        cid: EMAIL_LOGO_CID,
-        contentType: 'image/png',
-      },
-    ],
   };
 }
 
@@ -215,7 +205,6 @@ export async function sendEnquiryAutoReply(data: EnquiryNotificationData) {
     subject: email.subject,
     html: email.html,
     text: email.text,
-    attachments: email.attachments,
   });
 
   return { success: true };

@@ -39,7 +39,7 @@ interface ChatMessage {
 
 const COUNTRIES = [
   'Singapore', 'Malaysia', 'Indonesia', 'Philippines', 'Thailand', 'Vietnam',
-  'Myanmar', 'Cambodia', 'India', 'Sri Lanka', 'Bangladesh', 'Pakistan',
+  'Myanmar', 'Cambodia', 'India', 'Sri Lanka', 'Africa', 'Pakistan',
   'Nepal', 'China', 'Japan', 'South Korea', 'Taiwan', 'Hong Kong',
   'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Oman',
   'Bahrain', 'Jordan', 'Lebanon', 'Turkey', 'Israel', 'Brazil', 'United States',

@@ -28,14 +28,13 @@ export const MARKETS: Market[] = [
     isActive: true,
   },
   {
-    id: 'bangladesh',
-    name: 'Bangladesh',
-    region: 'asia',
-    countries: ['Bangladesh'],
+    id: 'africa',
+    name: 'Africa',
+    region: 'africa',
+    countries: [],
     description:
-      'Export market for food preparations and confectionery. Verified trade lane: Singapore → Bangladesh, 4 export shipments in 2022, ~$142K trade value. Buyers: Brothers International, M/s Miracle Trading.',
-    tradeVolume: '$142K (2022)',
-    keyProducts: ['Food preparations (HS 210690)', 'Potato preparations (HS 200520)', 'Sugar confectionery (HS 170490)'],
+      'Export destination for distributed brand products — food products, confectionery, and coffee & beverages shipped periodically from the Singapore hub.',
+    keyProducts: ['Food products', 'Confectionery', 'Coffee & beverages'],
     isActive: true,
   },
   {
@@ -82,18 +81,13 @@ export const TRADE_LANES: TradeLane[] = [
       'Primary inbound lane for Nestlé instant coffee. Multiple Brazilian ports to Singapore. Bertolucci & Cia Ltda and Dorte Distribuidora are key suppliers. HS 210111.',
   },
   {
-    id: 'singapore-bangladesh-foodprep',
+    id: 'singapore-africa-foods',
     from: 'Singapore',
-    to: 'Bangladesh (Chattogram)',
-    products: [
-      'Food preparations NEC (HS 210690)',
-      'Potato preparations (HS 200520)',
-      'Sugar confectionery (HS 170490)',
-    ],
-    frequency: 'Quarterly',
-    volume: '~$142K total (2022)',
+    to: 'Africa',
+    products: ['Food products', 'Confectionery', 'Coffee & beverages'],
+    frequency: 'Periodic',
     description:
-      'Export of distributed brand products and food preparations to Bangladesh buyers Brothers International and M/s Miracle Trading.',
+      'Export corridor from the Singapore hub to African markets for distributed brand products, confectionery, and coffee & beverages.',
   },
   {
     id: 'singapore-jordan-foods',
@@ -121,13 +115,13 @@ export const SERVICES: Service[] = [
     name: 'Import & Export',
     slug: 'import-export',
     description:
-      'End-to-end import and export management for food and beverage products. We handle sourcing, documentation, customs clearance, freight forwarding, and regulatory compliance across Singapore, Brazil, Bangladesh, Jordan, and the GCC.',
+      'End-to-end import and export management for food and beverage products. We handle sourcing, documentation, customs clearance, freight forwarding, and regulatory compliance across Singapore, Brazil, Africa, Jordan, and the GCC.',
     shortDescription:
       'Full-cycle import/export — sourcing, docs, customs, freight, compliance.',
     icon: 'ship',
     features: [
       'Multi-origin sourcing (Nestlé, Mars, Mondelez, PepsiCo, Bragg)',
-      'Customs brokerage (Singapore, Brazil, Bangladesh, Jordan, GCC)',
+      'Customs brokerage (Singapore, Brazil, Africa, Jordan, GCC)',
       'Freight management (ocean, air, land — FCL/LCL)',
       'Regulatory compliance (SFA, FSSAI, FDA, Halal, GCC standards)',
       'Trade finance coordination (LCs, documentary collections)',
