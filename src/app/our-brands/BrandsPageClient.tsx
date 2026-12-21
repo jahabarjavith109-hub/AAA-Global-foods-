@@ -100,7 +100,7 @@ export default function BrandsPageClient() {
             </h1>
             <p className="text-lg lg:text-xl text-ink-soft leading-relaxed">
               AAA Global Foods is Singapore’s import-export and wholesale dealer in brand-name foodstuffs —
-              Nestlé, Mars, Mondelez, Lindt and Bragg. Chocolates, coffee, culinary, snacks and natural
+              Nestlé, Mars, Mondelez, PepsiCo and Bragg. Chocolates, coffee, culinary, snacks and natural
               food products, across retail, food service and export markets.
             </p>
             <div className="flex flex-wrap gap-3 mt-8">
@@ -122,7 +122,7 @@ export default function BrandsPageClient() {
           <div className="max-w-3xl reveal" style={{ maxWidth: '100%' }}>
             <p className="text-lg text-ink-soft leading-relaxed">
               Singapore-based importer, exporter and distributor of brand-name foodstuffs. Representing
-              internationally recognised brands including Nestlé, Mars, Mondelez, Lindt and Bragg across
+              internationally recognised brands including Nestlé, Mars, Mondelez, PepsiCo and Bragg across
               chocolate, coffee, culinary, snacks and natural food categories.
             </p>
           </div>

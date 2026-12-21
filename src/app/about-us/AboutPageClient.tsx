@@ -59,7 +59,7 @@ export default function AboutPageClient() {
                 across Singapore, Southeast Asia, the Middle East, and Africa.
               </p>
               <p className="text-ink-soft leading-relaxed">
-                We are a <strong>dealer in brand-name foodstuffs</strong> — Nestlé, Mars, Mondelez, and Bragg
+                We are a <strong>dealer in brand-name foodstuffs</strong> — Nestlé, Mars, Mondelez, PepsiCo, and Bragg
                 — serving retail, HORECA and export markets with genuine product, documented supply
                 chains, and the regulatory compliance to match.
               </p>

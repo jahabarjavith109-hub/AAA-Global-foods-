@@ -38,7 +38,7 @@ export const COMPANY_INFO: CompanyInfo = {
 
 export const COMPANY_STATS = [
   { label: 'Years in Operation', value: '23', suffix: '+' },
-  { label: 'Brand Lines', value: '25', suffix: '' },
+  { label: 'Brand Lines', value: '26', suffix: '' },
   { label: 'Catalogue Categories', value: '6', suffix: '' },
   { label: 'Active Markets', value: '6', suffix: '+' },
   { label: 'Trade Lanes', value: '4', suffix: '+' },
