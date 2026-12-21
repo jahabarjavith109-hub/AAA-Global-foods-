@@ -20,6 +20,8 @@ const nextConfig = {
       { source: '/our-products', destination: '/our-brands#catalogue', permanent: true },
       { source: '/our-products/:path*', destination: '/our-brands#catalogue', permanent: true },
       { source: '/services', destination: '/', permanent: true },
+      { source: '/about-us', destination: '/about', permanent: true },
+      { source: '/our-brands', destination: '/about#brands', permanent: true },
       { source: '/brands', destination: '/about#brands', permanent: true },
     ];
   },
